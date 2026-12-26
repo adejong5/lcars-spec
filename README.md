@@ -52,4 +52,4 @@ repository; rules that are about Duotronic LCARS's components and site file stay
 
 ## License
 
-No license has been chosen yet. Until one is added, the text is all rights reserved.
+lcars-spec is [MIT licensed](LICENSE).
