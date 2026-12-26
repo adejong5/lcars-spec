@@ -4,11 +4,14 @@ An unofficial, implementation-agnostic specification of the LCARS design languag
 
 ## Disclaimer
 
-This project is unofficial. It is not endorsed by, sponsored by or affiliated with
-CBS Studios, Paramount or the Star Trek franchise. LCARS was designed by Michael Okuda
-for *Star Trek: The Next Generation*; Star Trek and related marks belong to their
-owners. This repository holds written rules and measurements only. It contains no
-screen graphics, fonts or other assets from the productions.
+This project is a non-commercial fan production. Star Trek and all related
+marks, logos, and characters are solely owned by CBS Studios Inc. This fan
+production is not endorsed by, sponsored by, nor affiliated with CBS,
+Paramount Pictures, or any other Star Trek franchise.
+
+No commercial exhibition or distribution is permitted. No alleged independent
+rights will be asserted against CBS or Paramount Pictures. This work is
+intended for personal and recreational use only.
 
 ## What this is
 
