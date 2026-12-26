@@ -57,7 +57,7 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 
 | Work | Author | License | Used for |
 |---|---|---|---|
-| [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary; rule structure |
+| [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary |
 | [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary |
 | [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary |
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary |
