@@ -27,11 +27,12 @@ what none of them does.
 
 ## Status
 
-Early. The repository holds the survey of existing work and nothing normative yet.
+Early. The repository holds the survey of existing work and the first chapter, the vocabulary.
 
 | Part | State |
 |---|---|
 | [Survey of existing specifications](existing-specs/README.md) | First pass, 26 December 2026 |
+| [Vocabulary](spec/vocabulary.md) | Draft, with open questions |
 | Typography | Drafted in [dlcars issue 132](https://github.com/adejong5/dlcars/issues/132), not yet moved here |
 | Everything else | Not started |
 
@@ -39,16 +40,32 @@ Early. The repository holds the survey of existing work and nothing normative ye
 
 ```text
 README.md            this file
+spec/                the specification, one chapter per file
 existing-specs/      one file per existing guide or spec, and the master table
 ```
-
-Specification chapters will sit beside `existing-specs/` as they are written.
 
 ## Relation to Duotronic LCARS
 
 [Duotronic LCARS](https://github.com/adejong5/dlcars) is one implementation. Its design
 docs are surveyed here like any other source. Rules that are about LCARS belong in this
 repository; rules that are about Duotronic LCARS's components and site file stay there.
+
+## Attributions
+
+This specification builds on the work of other projects. Their terms and ideas are
+credited where they are used, and each is described in [`existing-specs/`](existing-specs/README.md).
+
+| Work | Author | License | Used for |
+|---|---|---|---|
+| [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary; rule structure |
+| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary |
+| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary |
+| [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary |
+| [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary |
+| [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary |
+
+If the rulebook's author chooses different terms, or declines, the material drawn from it
+will be changed to match or removed.
 
 ## License
 
