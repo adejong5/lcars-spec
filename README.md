@@ -28,6 +28,7 @@ what none of them does.
 ## Status
 
 Early. The repository holds the survey of existing work and the first chapter, the vocabulary.
+The [roadmap](ROADMAP.md) lists what is still needed.
 
 | Part | State |
 |---|---|
@@ -40,6 +41,7 @@ Early. The repository holds the survey of existing work and the first chapter, t
 
 ```text
 README.md            this file
+ROADMAP.md           what is still needed, and in what order
 spec/                the specification, one chapter per file
 existing-specs/      one file per existing guide or spec, and the master table
 ```
