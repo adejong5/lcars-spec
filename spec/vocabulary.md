@@ -3,6 +3,8 @@
 The words this specification uses for the parts of an LCARS screen, and what other
 projects call the same things. Every other chapter uses these terms and no others.
 
+This specification uses American English spellings.
+
 ## How terms were chosen
 
 1. A term that Duotronic LCARS and LCARdS both use is the term.
@@ -22,7 +24,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 
 | Term | How this spec uses it | Duotronic LCARS | LCARdS | HA-LCARS | Other sources |
 |---|---|---|---|---|---|
-| **Frame** | The fixed coloured structure around a screen's content: elbows, bars and a sidebar | frame | frame | header, middle and footer cards | ESP32: standard frame. Web: frame. Rulebook: frame, chrome. R: box |
+| **Frame** | The fixed colored structure around a screen's content: elbows, bars and a sidebar | frame | frame | header, middle and footer cards | ESP32: standard frame. Web: frame. Rulebook: frame, chrome. R: box |
 | **Elbow** | One 90° turn, where a horizontal bar meets a vertical one with a curved outer and inner corner | elbow | elbow | – | ESP32, Web, Rulebook, SDK, CSS, Modern: elbow |
 | **Sweep** | One continuous band made of bars joined by one or more elbows | – | sweep | – | R: sweep |
 | **Bar** | A straight band of the frame, horizontal unless said otherwise | bar | bar | header bar, footer bar | ESP32: top bar, bottom bar. Rulebook: header bar, footer bar, rail. SDK, CSS: bar. Modern: header bar |
@@ -31,13 +33,13 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Outer curve** | The radius of an elbow's outside corner | outer curve | `outer_curve` | – | Web, Rulebook: outer radius. ESP32: elbow radius |
 | **Inner curve** | The radius of an elbow's inside corner | inner curve | `inner_curve` | – | Web: inner radius |
 | **Sidebar** | The vertical part of the frame, a column of blocks down one edge | sidebar | sidebar | side bar (`middle-left`) | ESP32, Rulebook, Modern: sidebar. Web: column. R: side panel |
-| **Block** | One coloured rectangle in a sidebar or a column | block | block | `button-small` | SDK, Rulebook: block. ESP32: segment. Web: column block. Modern: sidebar block |
+| **Block** | One colored rectangle in a sidebar or a column | block | block | `button-small` | SDK, Rulebook: block. ESP32: segment. Web: column block. Modern: sidebar block |
 | **Code** | The short number or letters set on a block or pill to identify it | the block's number | code (code block) | – | Rulebook: block number |
-| **Segmented bar** | A bar split along its length into pieces of different colour | bar row | segmented bar | – | – |
+| **Segmented bar** | A bar split along its length into pieces of different color | bar row | segmented bar | – | – |
 | **Segment** | One piece of a segmented bar | segment | segment | – | ESP32, Rulebook: segment |
 | **Cap** | The rounded end of a bar or pill | end cap | cap | capped (`button-capped`) | ESP32: cap, pill cap. SDK: cap. Rulebook: end-cap |
-| **Gap** | The black space between two neighbouring parts | gap | gap | – | ESP32: gap. Web: gap. Rulebook: frame gap. Modern: seam |
-| **Divider** | A thin black line that splits one coloured part in two | divider | – | – | CSS: divider |
+| **Gap** | The black space between two neighboring parts | gap | gap | – | ESP32: gap. Web: gap. Rulebook: frame gap. Modern: seam |
+| **Divider** | A thin black line that splits one colored part in two | divider | – | – | CSS: divider |
 | **Content area** | The space inside the frame, where everything that is not frame goes | content | canvas | – | ESP32: content area |
 | **Main display** | The largest single display in the content area | – | main display | – | – |
 | **Bezel** | A smaller frame of elbows around a group inside the content area | bezel | frame | a stack of `header-*`, `middle-*` and `footer-*` cards | Rulebook: thin-line frame |
@@ -58,15 +60,15 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Label** | The secondary text on a component: its state, value or code | label | label | – | – |
 | **Data cascade** | Columns of changing numbers used as texture or as readings | data cascade | number cascade | – | ESP32: data cascade |
 
-## Colour
+## Color
 
 | Term | How this spec uses it | Duotronic LCARS | LCARdS | HA-LCARS | Other sources |
 |---|---|---|---|---|---|
-| **Palette** | The full set of named colours, each with a fixed value | palette | palette | – | ESP32, Web, Rulebook, R: palette |
-| **Role** | A job a colour does on a screen, such as the frame, text, the accent or an alert | role | role | `lcars-ui-*` and `lcars-card-*` variables | ESP32: colour role. Rulebook: meaning |
-| **Theme** | An assignment of palette colours to roles | theme | theme | theme | ESP32, SDK, R: theme |
-| **Look** | The style of one production era, covering proportions and density as well as colour | – | look | – | ESP32: series. Web: era |
-| **Level colours** | The colours that grade a value as cool, warm or alert, the same in every theme | level colours | state colours | – | Rulebook: alert colours |
+| **Palette** | The full set of named colors, each with a fixed value | palette | palette | – | ESP32, Web, Rulebook, R: palette |
+| **Role** | A job a color does on a screen, such as the frame, text, the accent or an alert | role | role | `lcars-ui-*` and `lcars-card-*` variables | ESP32: color role. Rulebook: meaning |
+| **Theme** | An assignment of palette colors to roles | theme | theme | theme | ESP32, SDK, R: theme |
+| **Look** | The style of one production era, covering proportions and density as well as color | – | look | – | ESP32: series. Web: era |
+| **Level colors** | The colors that grade a value as cool, warm or alert, the same in every theme | level colors | state colors | – | Rulebook: alert colors |
 
 ## Screens
 
@@ -78,11 +80,11 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Layout** | A whole-screen arrangement of frame and content area | layout | screen archetype | – | Web, Modern: layout pattern |
 | **Pattern** | A reusable arrangement of components that fills part of a screen | pattern | pattern | – | Rulebook: pattern |
 
-## Behaviour
+## Behavior
 
 | Term | How this spec uses it | Duotronic LCARS | LCARdS | HA-LCARS | Other sources |
 |---|---|---|---|---|---|
-| **Alert mode** | A state of the whole screen, such as red alert, that recolours it | alert mode | alert mode | red alert theme | Web: alert mode, red alert |
+| **Alert mode** | A state of the whole screen, such as red alert, that recolors it | alert mode | alert mode | red alert theme | Web: alert mode, red alert |
 | **Blink** | Repeated dimming to a reduced opacity, usually 0–40%, at around 0.5–1 Hz | blink | blink | – | Web: blink, as a hard on and off. ESP32: blinking indicator |
 | **Strobe** | Repeated dimming to a reduced opacity, usually 0%, at around 5–10 Hz | strobe | strobe | – | – |
 | **Pulse** | Repeated increase in brightness, optionally with a very small increase in size, at around 0.5–1 Hz | pulse | pulse | – | – |
@@ -91,7 +93,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 
 | Thing | Term chosen | From | The other term | Why |
 |---|---|---|---|---|
-| A bar split into coloured pieces | Segmented bar | LCARdS | bar row | Both projects already call the pieces segments |
+| A bar split into colored pieces | Segmented bar | LCARdS | bar row | Both projects already call the pieces segments |
 | The rounded end of a bar | Cap | LCARdS | end cap | Shorter, and "endcap" names a different, slanted part in LCARS SDK |
 | One full view | Screen | LCARdS | page | A page is a web idea, and this spec is not tied to the web |
 | A frame around a group | Bezel | Duotronic LCARS | frame | Keeps "frame" for the screen's own frame |
@@ -122,7 +124,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
       turn in it. Confirm, or drop "sweep".
 - [ ] **Name and label.** Taken from the typography draft. Check that LCARdS's name and
       label fields mean the same two things.
-- [ ] **Level colours.** LCARdS's "state colours" cover on, off and unavailable as well as
+- [ ] **Level colors.** LCARdS's "state colors" cover on, off and unavailable as well as
       graded levels. Decide whether one term covers both.
 - [ ] **Blink transition.** A blink is now defined by its depth and rate, not by how it moves
       between the two levels. LCARS Web Design switches hard on and off. Decide whether the

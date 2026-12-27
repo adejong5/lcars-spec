@@ -38,7 +38,7 @@ Sources that are short, unread or lost are in [Minor and unread sources](minor-a
 
 ## Master table: the look
 
-| Source | Principles | Eras | Frame geometry | Grid and spacing | Colour values | Colour roles | Typography | Components | Screen layouts |
+| Source | Principles | Eras | Frame geometry | Grid and spacing | Color values | Color roles | Typography | Components | Screen layouts |
 |---|---|---|---|---|---|---|---|---|---|
 | LCARS rulebook and app guide | ● | ○ | ● | ◐ | ● | ● | ● | ◐ | ● |
 | LCARdS design guide | ◐ | ● | ◐ | ● | ○ | ● | ◐ | ◐ | ● |
@@ -56,13 +56,13 @@ Sources that are short, unread or lost are in [Minor and unread sources](minor-a
 - **Eras:** how the look differs between productions (TNG, Nemesis, Lower Decks, Picard).
 - **Frame geometry:** elbows, bars and curves, with sizes or ratios.
 - **Grid and spacing:** units, gaps, and how parts line up.
-- **Colour values:** a palette with stated values.
-- **Colour roles:** what each colour is for.
+- **Color values:** a palette with stated values.
+- **Color roles:** what each color is for.
 - **Typography:** typeface, case, sizes and placement.
-- **Components:** a catalogue of parts and what each looks like.
+- **Components:** a catalog of parts and what each looks like.
 - **Screen layouts:** whole-screen arrangements to start from.
 
-## Master table: behaviour and use
+## Master table: behavior and use
 
 | Source | Information design | Density | Motion | Alerts and states | Sound | Accessibility | Sizing by distance or device |
 |---|---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Sources that are short, unread or lost are in [Minor and unread sources](minor-a
 - **Motion:** what may move, how, and how much.
 - **Alerts and states:** alert levels, alert modes, and the on, off and unavailable states.
 - **Sound:** what sounds mean and when they play.
-- **Accessibility:** contrast, colour vision, reduced motion, touch sizes.
+- **Accessibility:** contrast, color vision, reduced motion, touch sizes.
 - **Sizing by distance or device:** how sizes follow the screen and where it is read from.
 
 ## Master table: the document itself
@@ -132,7 +132,7 @@ Sources that are short, unread or lost are in [Minor and unread sources](minor-a
 | Gaps | LCARdS: one gap size across a screen. Duotronic LCARS: three tokens. LCARS-ESP32: a table of spacings by context. |
 | Decoration | The rulebook removes anything that carries no data. LCARdS treats numbers as texture and fills empty space with structure. |
 | Easing | LCARS Web Design: motion snaps, with no easing. Modern LCARS: spring easing throughout. |
-| Flatness | Most sources: flat colour, no gradients. Modern LCARS: glass, glow and gradients on purpose. |
+| Flatness | Most sources: flat color, no gradients. Modern LCARS: glass, glow and gradients on purpose. |
 | Elbow curves | LCARS Web Design: elliptical radii. LCARS-ESP32 and the rulebook: circular radii. |
 | Typeface | Most use Antonio. HA-LCARS prefers Tungsten. Project RITOS uses Oswald. Modern LCARS uses three other faces. |
 | Case | Most: capitals everywhere. Modern LCARS and the app guide allow mixed case for long text. |

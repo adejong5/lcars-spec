@@ -8,25 +8,25 @@
 ## What it is
 
 Two documentation pages for LCARdS, a card system for Home Assistant dashboards. The first
-is a guide to making a screen look like LCARS. The second is a catalogue of about thirty
+is a guide to making a screen look like LCARS. The second is a catalog of about thirty
 layout patterns with configuration to copy. The pages describe themselves as guidelines to
 pick from.
 
 ## What it has
 
-- **Two looks.** Thin, dark Picard screens and thick, colourful classic screens, with how
-  they differ in structure, colour, buttons and main display.
-- **Colour roles.** Main structure, secondary, dark structure, accent, data, alert and text,
-  and when to set colour by entity state or by hand.
+- **Two looks.** Thin, dark Picard screens and thick, colorful classic screens, with how
+  they differ in structure, color, buttons and main display.
+- **Color roles.** Main structure, secondary, dark structure, accent, data, alert and text,
+  and when to set color by entity state or by hand.
 - **Structure rules.** Black canvas, sweeps and elbows forming frames, segmented bars, one
   gap size, label and title placement, and filling empty space with structure.
 - **Scale and density, with numbers.** Small parts per screen, the share of a screen that
   is black, typical block sizes, title and label sizes relative to the screen, and edge
   column widths, measured at one screen width.
 - **Motion and alerts.** Keep a screen mostly still, animate entrances once, and let an
-  alert recolour the whole screen.
+  alert recolor the whole screen.
 - **Screen archetypes.** Eleven whole-screen shapes, each with a grid sketch and an example.
-- **A pattern catalogue.** Frames and headers, controls, readings and space fillers, with
+- **A pattern catalog.** Frames and headers, controls, readings and space fillers, with
   sizing and rules for how sweeps, gutters and curves meet.
 - **A checklist** of targets to review a screen against.
 - **Its sources.** An analysis of hundreds of reference screens, production panels from
@@ -34,7 +34,7 @@ pick from.
 
 ## What it is missing
 
-- **Colour values.** Roles are named. The palette is left to the theme.
+- **Color values.** Roles are named. The palette is left to the theme.
 - **Typography.** Condensed capitals, right-aligned labels and letter height relative to a
   block. No typeface, scale or fitting rules.
 - **Frame geometry.** Sweeps and elbows are described, without radii or ratios.
