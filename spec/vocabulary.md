@@ -3,6 +3,8 @@
 The words this specification uses for the parts of an LCARS screen, and what other
 projects call the same things. Every other chapter uses these terms and no others.
 
+This specification uses American English spellings.
+
 ## How terms were chosen
 
 1. A term that Duotronic LCARS and LCARdS both use is the term.
