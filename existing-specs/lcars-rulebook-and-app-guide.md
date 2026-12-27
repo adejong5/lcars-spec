@@ -25,7 +25,7 @@ pointed to from those projects.
 - **Frame rules.** One C-shaped frame per screen, no closed boxes, two frame weights, fixed
   places, and rules for insets. Frame sizes are given per display in a table: sidebar,
   header, footer, both radii, gap and margins.
-- **Colour with meaning.** A palette with values and a role for each colour, including how
+- **Color with meaning.** A palette with values and a role for each color, including how
   often each is used.
 - **Typography and numbers.** Antonio in capitals with fixed-width digits, units in labels,
   update rates for changing digits, precision, countdown format, one time axis for plots.
@@ -43,7 +43,7 @@ pointed to from those projects.
 ## What it is missing
 
 - **Eras.** One look only. Nothing on how TNG, Nemesis, Lower Decks or Picard screens differ.
-- **A component catalogue of the classic parts.** Pills, bars, caps and sweeps are used but
+- **A component catalog of the classic parts.** Pills, bars, caps and sweeps are used but
   not listed with their shapes and sizes.
 - **Grid and spacing as a system.** There is a frame gap and per-display sizes, not a unit grid.
 - **Density targets.** A graphic must earn its area, but there are no counts or shares.
@@ -53,7 +53,7 @@ pointed to from those projects.
 - **A conformance checklist.** The guide says to check a screen against every rule, without a list.
 - **A license.**
 - **Independence from its apps.** Many rules cite the author's own panels as evidence, and
-  the palette appendix is one app's colour table.
+  the palette appendix is one app's color table.
 
 ## Worth carrying over
 

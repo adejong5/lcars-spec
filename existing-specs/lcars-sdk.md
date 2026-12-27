@@ -27,9 +27,9 @@ geometry.
 
 - **Principles and written design rules.** The wiki documents the kit, not the design.
 - **Sizes as numbers in the docs.** They are in the stylesheet and the vector files.
-- **Colour roles.** Colours are numbered classes.
+- **Color roles.** Colors are numbered classes.
 - **Eras.**
-- **Everything about behaviour and use.**
+- **Everything about behavior and use.**
 - **Rule ids, a checklist and sources.**
 
 ## Worth carrying over

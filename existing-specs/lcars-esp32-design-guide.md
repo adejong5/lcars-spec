@@ -18,14 +18,14 @@ on embedded hardware. It is the most complete single document on the look itself
 - **Eras.** A table of how the look changed from TNG through Lower Decks.
 - **Geometry.** Elbows in four orientations with their anatomy, bars, sidebars and the
   standard frame, with drawings.
-- **Colour.** Three palettes with values, and a role for each colour.
+- **Color.** Three palettes with values, and a role for each color.
 - **A theme structure** and how to write a theme.
 - **Typography.** The typeface and why, a seven-step size scale with a use for each step,
   automatic capitals, and alignment.
 - **Layout.** Frame dimensions, the content area for two displays, and a table of vertical
   spacings by context.
 - **Animation.** A boot sequence, screen transitions, easing and continuous animations.
-- **Sound.** Principles and a catalogue of beeps.
+- **Sound.** Principles and a catalog of beeps.
 - **Widgets.** Label, value with label, progress bar, status row, separator, donut gauge,
   pill button, data cascade, blinking indicator and number formatting.
 - **Quick-reference tables** of layout constants, timings, spacings and font sizes.
@@ -35,12 +35,12 @@ on embedded hardware. It is the most complete single document on the look itself
 
 - **Information design.** Nothing on what to show, where, or how screens relate.
 - **Density.**
-- **Accessibility.** No contrast, colour vision or touch guidance.
+- **Accessibility.** No contrast, color vision or touch guidance.
 - **Sizing by distance.** All sizes are pixels for screens 320 pixels wide.
 - **More than one layout.** The standard frame only.
 - **Alert levels.** A blinking indicator, without a system of states.
 - **Rule ids and a checklist.**
-- **Independence.** The geometry is explained through one drawing library, and colour
+- **Independence.** The geometry is explained through one drawing library, and color
   values are in that hardware's 16-bit format.
 
 ## Worth carrying over
@@ -48,7 +48,7 @@ on embedded hardware. It is the most complete single document on the look itself
 - The link from production constraints to visual rules, as a way to state principles.
 - Elbow anatomy with named parts.
 - A size scale where each step has a named use.
-- A sound catalogue.
+- A sound catalog.
 - Quick-reference tables at the end.
 
 ## How it was read
