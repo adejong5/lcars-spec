@@ -83,9 +83,9 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | Term | How this spec uses it | Duotronic LCARS | LCARdS | HA-LCARS | Other sources |
 |---|---|---|---|---|---|
 | **Alert mode** | A state of the whole screen, such as red alert, that recolours it | alert mode | alert mode | red alert theme | Web: alert mode, red alert |
-| **Blink** | A slow dim and return | blink | blink | – | Web: blink, as a hard on and off. ESP32: blinking indicator |
-| **Strobe** | A fast flash to nothing and back | strobe | strobe | – | – |
-| **Pulse** | A slow, slight growth and brightening, and return | pulse | pulse | – | – |
+| **Blink** | Repeated dimming to a reduced opacity, usually 0–40%, at around 0.5–1 Hz | blink | blink | – | Web: blink, as a hard on and off. ESP32: blinking indicator |
+| **Strobe** | Repeated dimming to a reduced opacity, usually 0%, at around 5–10 Hz | strobe | strobe | – | – |
+| **Pulse** | Repeated increase in brightness, optionally with a very small increase in size, at around 0.5–1 Hz | pulse | pulse | – | – |
 
 ## Where Duotronic LCARS and LCARdS differ
 
@@ -124,8 +124,8 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
       label fields mean the same two things.
 - [ ] **Level colours.** LCARdS's "state colours" cover on, off and unavailable as well as
       graded levels. Decide whether one term covers both.
-- [ ] **Blink.** In Duotronic LCARS's site file and in LCARdS a blink dims and returns. In
-      Duotronic LCARS's component library and in LCARS Web Design it is a hard on and off.
-      One meaning has to win.
+- [ ] **Blink transition.** A blink is now defined by its depth and rate, not by how it moves
+      between the two levels. LCARS Web Design switches hard on and off. Decide whether the
+      spec requires a hard switch or a fade, or allows both.
 - [ ] **Upper and lower.** Whether the two bars and two elbows of a frame are called upper
       and lower, as in Duotronic LCARS, or top and bottom.
