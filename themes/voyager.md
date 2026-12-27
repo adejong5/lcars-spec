@@ -1,8 +1,8 @@
 # Voyager
 
-**Values from:** the [TheLCARS.com colour page](https://www.thelcars.com/colors.php), read on 27 December 2026. No source image is named.
+**Values from:** the [TheLCARS.com color page](https://www.thelcars.com/colors.php), read on 27 December 2026. No source image is named.
 
-## Colours
+## Colors
 
 ![Voyager swatches](swatches/voyager.svg)
 
@@ -28,5 +28,5 @@
 
 ## Where the sources differ
 
-[htmlcars](https://xiphoseer.de/htmlcars/colors.html) has a different Voyager palette of ten colours, credited
+[htmlcars](https://xiphoseer.de/htmlcars/colors.html) has a different Voyager palette of ten colors, credited
 to gtjlcars.de. It shares no value with this one.

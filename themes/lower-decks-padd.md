@@ -1,8 +1,8 @@
 # Lower Decks PADD
 
-**Values from:** the [TheLCARS.com colour page](https://www.thelcars.com/colors.php), read on 27 December 2026. No source image is named.
+**Values from:** the [TheLCARS.com color page](https://www.thelcars.com/colors.php), read on 27 December 2026. No source image is named.
 
-## Colours
+## Colors
 
 ![Lower Decks PADD swatches](swatches/lower-decks-padd.svg)
 

@@ -1,10 +1,10 @@
 # Nemesis Blue
 
-**Values from:** the [TheLCARS.com colour page](https://www.thelcars.com/colors.php), read on 27 December 2026.
+**Values from:** the [TheLCARS.com color page](https://www.thelcars.com/colors.php), read on 27 December 2026.
 [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32/blob/main/LCARS_DESIGN_GUIDE.md) says the palette comes from
 *Star Trek: Nemesis* (2002). No source names a scene.
 
-## Colours
+## Colors
 
 ![Nemesis Blue swatches](swatches/nemesis-blue.svg)
 
@@ -33,7 +33,7 @@
 
 ## Where the sources differ
 
-A dash means the source has no colour of that name.
+A dash means the source has no color of that name.
 
 | Name | This file | LCARS-ESP32 | HA-LCARS |
 |---|---|---|---|

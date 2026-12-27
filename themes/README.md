@@ -1,16 +1,16 @@
 # Themes
 
-One file per theme. Each lists the theme's colours by name, their values, and the source
-images each colour is seen in.
+One file per theme. Each lists the theme's colors by name, their values, and the source
+images each color is seen in.
 
-The [vocabulary](../spec/vocabulary.md#colour) calls such a list a palette, and a theme the
-assignment of its colours to roles. These files hold the colours only. No roles are assigned yet.
+The [vocabulary](../spec/vocabulary.md#color) calls such a list a palette, and a theme the
+assignment of its colors to roles. These files hold the colors only. No roles are assigned yet.
 
-**No colour here has been matched to a source image yet.** Every value was copied from another
-project's palette, and none of those projects says which image a colour came from. "Seen in"
+**No color here has been matched to a source image yet.** Every value was copied from another
+project's palette, and none of those projects says which image a color came from. "Seen in"
 therefore reads "Unsourced" throughout.
 
-| Theme | Colours | Values from | Matched to an image |
+| Theme | Colors | Values from | Matched to an image |
 |---|---|---|---|
 | [TNG 2357](tng-2357.md) | 9 | trekcolors | 0 |
 | [TNG 2369](tng-2369.md) | 8 | trekcolors | 0 |
@@ -27,12 +27,12 @@ therefore reads "Unsourced" throughout.
 
 | Column | What it holds |
 |---|---|
-| **Name** | The name the source gives the colour. The same name can have another value in another theme |
+| **Name** | The name the source gives the color. The same name can have another value in another theme |
 | **Hex, RGB** | The value in sRGB. The hex value is the one copied; every other column is worked out from it |
 | **HSL** | Hue in degrees, saturation, lightness |
-| **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colours that look alike |
+| **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colors that look alike |
 | **RGB565** | The 16-bit value for embedded displays |
-| **Seen in** | The ids of the [source images](source-images.md) that show the colour, each with where in the picture and the value measured there. "Unsourced" means none is known |
+| **Seen in** | The ids of the [source images](source-images.md) that show the color, each with where in the picture and the value measured there. "Unsourced" means none is known |
 
 ## Adding a sighting
 
@@ -45,11 +45,11 @@ therefore reads "Unsourced" throughout.
    tape, the grade and the compression, so a measured value differs from the one the artist
    chose. Record both.
 
-A colour is matched only by looking at the image. A project saying that a palette belongs to
+A color is matched only by looking at the image. A project saying that a palette belongs to
 a show is not a sighting.
 
 ## Left out
 
-- **Palettes without colour names.** trekcolors also has First Contact, Nemesis, NX-01, 23rd
+- **Palettes without color names.** trekcolors also has First Contact, Nemesis, NX-01, 23rd
   and 29th century, red alert and Cardassian palettes, as values only.
 - **HA-LCARS's themes.** They assign one shared palette to roles and cite no source images.

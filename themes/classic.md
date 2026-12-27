@@ -8,7 +8,7 @@ names a source image.
 
 ## TheLCARS.com
 
-From the [TheLCARS.com colour page](https://www.thelcars.com/colors.php), read on 27 December 2026. The page says some colours
+From the [TheLCARS.com color page](https://www.thelcars.com/colors.php), read on 27 December 2026. The page says some colors
 were changed for version 26 of its template and may differ from earlier versions.
 
 ![Classic swatches](swatches/classic.svg)
