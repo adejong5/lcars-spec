@@ -14,17 +14,17 @@ and the themes.
 
 ## What it has
 
-- **What LCARS is.** Framing elbows, flat categorical colour, dense labelled readouts,
+- **What LCARS is.** Framing elbows, flat categorical color, dense labeled readouts,
   pills and caps, thin black gaps, and a black background.
 - **Two dashboard layouts.** Standard, for a wall console, and PADD, for a handheld.
-- **A component catalogue** with a picture of each part, and a house rule: bezels for
+- **A component catalog** with a picture of each part, and a house rule: bezels for
   primary grouping, bars for secondary.
 - **A vocabulary table** that maps its terms to the nearest ones in LCARdS and HA-LCARS.
 - **Layout strategies.** Group by area or by function, matched to the question a screen answers.
 - **An information hierarchy.** A page frame, then sections, with rules against nesting frames.
 - **Read against act.** Tables from each kind of entity to a suitable component, and a
   rule that read-only values are never drawn as buttons.
-- **Colour roles** shared with HA-LCARS and LCARdS, and a rule that level and alert colours
+- **Color roles** shared with HA-LCARS and LCARdS, and a rule that level and alert colors
   never change with the theme.
 - **A contrast rule for text on fills** in generated themes.
 - **Animations reserved for attention,** at three rates, stilled under reduced motion.
@@ -34,7 +34,7 @@ and the themes.
 - **Typography.** Drafted in issue 132, not yet in the docs.
 - **Published numbers.** Dimensions, gaps and radii exist as stylesheet variables. The
   palette is shown as a picture.
-- **Eras as design.** Themes are named and change colour only.
+- **Eras as design.** Themes are named and change color only.
 - **Density.**
 - **More than two layouts.**
 - **Sound guidance.**
@@ -46,7 +46,7 @@ and the themes.
 - Layout strategies tied to the question a screen answers.
 - The split between reading and acting, with a table from data kind to component.
 - A vocabulary table across projects.
-- Colours that carry meaning held fixed across themes.
+- Colors that carry meaning held fixed across themes.
 
 ## How it was read
 

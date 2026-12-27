@@ -8,20 +8,20 @@
 
 An LCARS theme for Home Assistant's own screens. Its README is installation and
 configuration, not a design guide. It is included because two other projects take their
-colour roles and theme names from it, which makes its theme file a shared reference.
+color roles and theme names from it, which makes its theme file a shared reference.
 
 ## What it has
 
 - **About twenty themes** by era and setting, each in light and dark.
-- **Colour roles.** A small set of named roles that every theme assigns from a shared
-  palette, each with a text colour.
+- **Color roles.** A small set of named roles that every theme assigns from a shared
+  palette, each with a text color.
 - **A font order.** Tungsten, then Antonio, then system faces.
 - **Named classes for the parts of a page.** Header, middle and footer bars, and four
   button shapes: lozenge, bullet, capped and barrel.
 - **A note on contrast.** Light modes exist because panels from the productions do not
   always meet current contrast standards.
 - **Optional sound** for buttons and taps.
-- **A credit** to thelcars.com for its colour codes and font choice.
+- **A credit** to thelcars.com for its color codes and font choice.
 
 ## What it is missing
 
@@ -36,7 +36,7 @@ colour roles and theme names from it, which makes its theme file a shared refere
 ## Worth carrying over
 
 - A small fixed set of roles that every theme must assign.
-- A text colour paired with every fill.
+- A text color paired with every fill.
 - Names for the button shapes.
 
 ## How it was read

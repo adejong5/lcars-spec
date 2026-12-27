@@ -15,13 +15,13 @@ things stated as such.
 
 - **A statement of the look** and where hierarchy comes from.
 - **Structural rules.** Where tokens are defined, breakpoints, and the frame's geometry.
-- **A palette with values and one job per colour.**
-- **A contrast matrix** against black, with pass marks, and a rule that one colour is
+- **A palette with values and one job per color.**
+- **A contrast matrix** against black, with pass marks, and a rule that one color is
   decorative only.
 - **Typography.** Three faces with one role each, weights and letter spacing.
 - **Eight component patterns,** each with markup and a usage rule.
 - **Motion.** Named animations with durations, and a reduced-motion rule that replicators
-  must honour.
+  must honor.
 - **A list of what not to do.**
 - **Port recipes** for three styling approaches.
 - **A statement on attribution, copyright and trademarks.**
@@ -32,7 +32,7 @@ things stated as such.
 - **Grid and spacing.**
 - **Information design and density.**
 - **Sound.**
-- **Interaction, keyboard and screen-reader behaviour.**
+- **Interaction, keyboard and screen-reader behavior.**
 - **A token export** beyond examples.
 - **A license** for the text and the stylesheet.
 
@@ -40,7 +40,7 @@ things stated as such.
 
 - Normative wording: must, should, and a list of prohibitions.
 - A contrast matrix published with the palette.
-- One job per colour, stated so that mixing jobs is an error.
+- One job per color, stated so that mixing jobs is an error.
 - A section on attribution and trademark posture.
 - Values that are authored for replicators flagged apart from values taken from the code.
 

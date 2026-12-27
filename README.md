@@ -74,3 +74,7 @@ will be changed to match or removed.
 ## License
 
 lcars-spec is [MIT licensed](LICENSE).
+
+## Spelling
+
+This specification uses American English spellings.

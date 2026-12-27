@@ -14,11 +14,11 @@ where the look could go, not a description of what was on screen.
 ## What it has
 
 - **Ranked design principles,** led by clarity under pressure.
-- **A comparison of classic and modern** for elbows, sidebar blocks, header bar, colour
+- **A comparison of classic and modern** for elbows, sidebar blocks, header bar, color
   blocking and typography.
-- **Rules for the visual language.** Minimum radii, how colour flows across a screen, gaps
+- **Rules for the visual language.** Minimum radii, how color flows across a screen, gaps
   as panel seams, case by text kind, and three states for every interactive element.
-- **A colour architecture** in tiers, starting with departments.
+- **A color architecture** in tiers, starting with departments.
 - **Typography** with three faces, size tokens and fixed-width digits.
 - **Layout.** A grid, and new layout patterns such as a split frame.
 - **Components,** new and enhanced.
