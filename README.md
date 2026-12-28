@@ -28,7 +28,7 @@ what none of them does.
 ## Status
 
 Early. The repository holds the survey of existing work and the first chapter, the vocabulary.
-The [roadmap](ROADMAP.md) lists what is still needed.
+What is still needed is tracked in the [milestones](https://github.com/adejong5/lcars-spec/milestones).
 
 | Part | State |
 |---|---|
@@ -42,7 +42,6 @@ The [roadmap](ROADMAP.md) lists what is still needed.
 
 ```text
 README.md            this file
-ROADMAP.md           what is still needed, and in what order
 spec/                the specification, one chapter per file
 library/             the stills and clips the specification is checked against
 themes/              one file per theme: color names, values and source images

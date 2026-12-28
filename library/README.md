@@ -22,19 +22,29 @@ None yet.
 |---|---|---|---|---|---|---|---|---|---|
 
 What is measured from a clip goes in the motion chapter, under
-[milestone 4](../ROADMAP.md#4-motion).
+[the motion milestone](https://github.com/adejong5/lcars-spec/milestone/4).
 
 ## Filling in an entry
 
 - **Id:** series, episode title and a number, such as `voy-the-swarm-1`. A clip's number starts
   with c: `voy-the-swarm-c1`. The file has the id as its name.
-- **Grade:** A for a frame or clip from a show, B for a production panel or production art,
-  C for licensed print, D for fan work. See the [roadmap](../ROADMAP.md#1-ground-rules).
+- **Grade:** A, B, C or D, from [Grades](#grades).
 - **Time:** the position in the episode, as hours, minutes and seconds.
 - **What it shows:** in the words of the [vocabulary](../spec/vocabulary.md), so that a reader
   without the file can follow it.
 - **Captured from:** the disc or stream, and how: a direct frame grab, a screen capture or a
   photograph of a TV.
+
+## Grades
+
+Fan work must never pass for the show, so every entry says what kind of evidence it is.
+
+| Grade | Evidence | Good for |
+|---|---|---|
+| A | A frame or clip from an episode or film | What was seen: color as shown, layout, motion |
+| B | A surviving production panel, or production art | Shapes, proportions, text. Color only if the lighting is known |
+| C | Licensed print, such as the *Technical Manual* | Layout and naming |
+| D | A fan recreation or fan palette | Leads to check, never proof |
 
 ## Capturing stills
 
