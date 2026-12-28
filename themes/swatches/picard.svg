@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 942 216" role="img" aria-label="Swatches of the Picard colors" font-family="Antonio, 'Arial Narrow', Arial, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#000"/>
+<rect x="6" y="6" width="150" height="64" fill="#37A6D1"/><text x="149" y="46" text-anchor="end" fill="#000">BLUE</text><text x="149" y="62" text-anchor="end" fill="#000">#37A6D1</text>
+<rect x="162" y="6" width="150" height="64" fill="#41C4F7"/><text x="305" y="46" text-anchor="end" fill="#000">BRIGHT-BLUE</text><text x="305" y="62" text-anchor="end" fill="#000">#41C4F7</text>
+<rect x="318" y="6" width="150" height="64" fill="#1C3C55"/><text x="461" y="46" text-anchor="end" fill="#FFF">DARK-BLUE</text><text x="461" y="62" text-anchor="end" fill="#FFF">#1C3C55</text>
+<rect x="474" y="6" width="150" height="64" fill="#2F3749"/><text x="617" y="46" text-anchor="end" fill="#FFF">DARK-GRAY</text><text x="617" y="62" text-anchor="end" fill="#FFF">#2F3749</text>
+<rect x="630" y="6" width="150" height="64" fill="#D2D5DF"/><text x="773" y="46" text-anchor="end" fill="#000">GHOST-GRAY</text><text x="773" y="62" text-anchor="end" fill="#000">#D2D5DF</text>
+<rect x="786" y="6" width="150" height="64" fill="#9EA5BA"/><text x="929" y="46" text-anchor="end" fill="#000">LIGHT-GRAY</text><text x="929" y="62" text-anchor="end" fill="#000">#9EA5BA</text>
+<rect x="6" y="76" width="150" height="64" fill="#FF6753"/><text x="149" y="116" text-anchor="end" fill="#000">LIGHT-ORANGE-RED</text><text x="149" y="132" text-anchor="end" fill="#000">#FF6753</text>
+<rect x="162" y="76" width="150" height="64" fill="#2A7193"/><text x="305" y="116" text-anchor="end" fill="#FFF">MEDIUM-DARK-BLUE</text><text x="305" y="132" text-anchor="end" fill="#FFF">#2A7193</text>
+<rect x="318" y="76" width="150" height="64" fill="#52596E"/><text x="461" y="116" text-anchor="end" fill="#FFF">MEDIUM-DARK-GRAY</text><text x="461" y="132" text-anchor="end" fill="#FFF">#52596E</text>
+<rect x="474" y="76" width="150" height="64" fill="#E7442A"/><text x="617" y="116" text-anchor="end" fill="#000">ORANGE-RED</text><text x="617" y="132" text-anchor="end" fill="#000">#E7442A</text>
+<rect x="630" y="76" width="150" height="64" fill="#FF977B"/><text x="773" y="116" text-anchor="end" fill="#000">PALE-ORANGE-RED</text><text x="773" y="132" text-anchor="end" fill="#000">#FF977B</text>
+<rect x="786" y="76" width="150" height="64" fill="#6D748C"/><text x="929" y="116" text-anchor="end" fill="#FFF">PRIMARY-GRAY</text><text x="929" y="132" text-anchor="end" fill="#FFF">#6D748C</text>
+<rect x="6" y="146" width="150" height="64" fill="#F3F4F7"/><text x="149" y="186" text-anchor="end" fill="#000">STARLIGHT</text><text x="149" y="202" text-anchor="end" fill="#000">#F3F4F7</text>
+</svg>

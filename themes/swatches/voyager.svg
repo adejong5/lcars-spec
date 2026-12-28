@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 942 216" role="img" aria-label="Swatches of the Voyager colors" font-family="Antonio, 'Arial Narrow', Arial, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#000"/>
+<rect x="6" y="6" width="150" height="64" fill="#55A7FF"/><text x="149" y="46" text-anchor="end" fill="#000">ANDORIAN-BLUE</text><text x="149" y="62" text-anchor="end" fill="#000">#55A7FF</text>
+<rect x="162" y="6" width="150" height="64" fill="#FB9004"/><text x="305" y="46" text-anchor="end" fill="#000">AUTUMN-LEAVES</text><text x="305" y="62" text-anchor="end" fill="#000">#FB9004</text>
+<rect x="318" y="6" width="150" height="64" fill="#FFBB33"/><text x="461" y="46" text-anchor="end" fill="#000">COMMAND-GOLD</text><text x="461" y="62" text-anchor="end" fill="#000">#FFBB33</text>
+<rect x="474" y="6" width="150" height="64" fill="#CC9966"/><text x="617" y="46" text-anchor="end" fill="#000">FLAT-DARK-EARTH</text><text x="617" y="62" text-anchor="end" fill="#000">#CC9966</text>
+<rect x="630" y="6" width="150" height="64" fill="#99CCFF"/><text x="773" y="46" text-anchor="end" fill="#000">FROST</text><text x="773" y="62" text-anchor="end" fill="#000">#99CCFF</text>
+<rect x="786" y="6" width="150" height="64" fill="#E6F2FF"/><text x="929" y="46" text-anchor="end" fill="#000">FROZEN-POND</text><text x="929" y="62" text-anchor="end" fill="#000">#E6F2FF</text>
+<rect x="6" y="76" width="150" height="64" fill="#94B300"/><text x="149" y="116" text-anchor="end" fill="#000">GREEN-APPLE</text><text x="149" y="132" text-anchor="end" fill="#000">#94B300</text>
+<rect x="162" y="76" width="150" height="64" fill="#BEC2CF"/><text x="305" y="116" text-anchor="end" fill="#000">LUNA</text><text x="305" y="132" text-anchor="end" fill="#000">#BEC2CF</text>
+<rect x="318" y="76" width="150" height="64" fill="#74788B"/><text x="461" y="116" text-anchor="end" fill="#000">PEWTER</text><text x="461" y="132" text-anchor="end" fill="#000">#74788B</text>
+<rect x="474" y="76" width="150" height="64" fill="#FFE1CA"/><text x="617" y="116" text-anchor="end" fill="#000">PUMPKIN-SEED</text><text x="617" y="132" text-anchor="end" fill="#000">#FFE1CA</text>
+<rect x="630" y="76" width="150" height="64" fill="#FF3300"/><text x="773" y="116" text-anchor="end" fill="#000">RED-ALERT</text><text x="773" y="132" text-anchor="end" fill="#000">#FF3300</text>
+<rect x="786" y="76" width="150" height="64" fill="#994400"/><text x="929" y="116" text-anchor="end" fill="#FFF">RUST</text><text x="929" y="132" text-anchor="end" fill="#FFF">#994400</text>
+<rect x="6" y="146" width="150" height="64" fill="#E98181"/><text x="149" y="186" text-anchor="end" fill="#000">SALMON</text><text x="149" y="202" text-anchor="end" fill="#000">#E98181</text>
+<rect x="162" y="146" width="150" height="64" fill="#2288FF"/><text x="305" y="186" text-anchor="end" fill="#000">SCIENCE-BLUE</text><text x="305" y="202" text-anchor="end" fill="#000">#2288FF</text>
+<rect x="318" y="146" width="150" height="64" fill="#828CAD"/><text x="461" y="186" text-anchor="end" fill="#000">SILVER</text><text x="461" y="202" text-anchor="end" fill="#000">#828CAD</text>
+<rect x="474" y="146" width="150" height="64" fill="#70B5FF"/><text x="617" y="186" text-anchor="end" fill="#000">SKY</text><text x="617" y="202" text-anchor="end" fill="#000">#70B5FF</text>
+<rect x="630" y="146" width="150" height="64" fill="#585A68"/><text x="773" y="186" text-anchor="end" fill="#FFF">SMOKE</text><text x="773" y="202" text-anchor="end" fill="#FFF">#585A68</text>
+</svg>

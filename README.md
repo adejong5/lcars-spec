@@ -34,6 +34,7 @@ The [roadmap](ROADMAP.md) lists what is still needed.
 |---|---|
 | [Survey of existing specifications](existing-specs/README.md) | First pass, 26 December 2026 |
 | [Vocabulary](spec/vocabulary.md) | Draft, with open questions |
+| [Themes](themes/README.md) | Ten themes with color values. No color matched to a source image yet |
 | Typography | Drafted in [dlcars issue 132](https://github.com/adejong5/dlcars/issues/132), not yet moved here |
 | Everything else | Not started |
 
@@ -44,6 +45,7 @@ README.md            this file
 ROADMAP.md           what is still needed, and in what order
 spec/                the specification, one chapter per file
 library/             the stills and clips the specification is checked against
+themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```
 
@@ -62,10 +64,12 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 |---|---|---|---|
 | [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary |
 | [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary |
-| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary |
+| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, theme colors |
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary |
 | [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary |
 | [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary |
+| [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |
+| [TheLCARS.com](https://www.thelcars.com/colors.php) | TheLCARS.com | Not checked | Theme colors |
 
 If the rulebook's author chooses different terms, or declines, the material drawn from it
 will be changed to match or removed.
