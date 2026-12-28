@@ -32,18 +32,35 @@ therefore reads "Unsourced" throughout.
 | **HSL** | Hue in degrees, saturation, lightness |
 | **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colors that look alike |
 | **RGB565** | The 16-bit value for embedded displays |
-| **Seen in** | The ids of the [source images](source-images.md) that show the color, each with where in the picture and the value measured there. "Unsourced" means none is known |
+| **Seen in** | The ids of the [source images](source-images.md) that show the color, each with where in the picture and the approximate value measured there. "Unsourced" means none is known |
 
 ## Adding a sighting
 
 1. Give the image a row in [`source-images.md`](source-images.md).
 2. Measure a flat, evenly lit part of the block, away from its edges, and take the median of
    the pixels.
-3. Write it in "Seen in" as the image's id, the part and the measured value:
-   `voy-the-swarm-1`, upper elbow, `#RRGGBB`.
-4. Leave the listed value alone. A screengrab is changed by the set's lighting, the film or
-   tape, the grade and the compression, so a measured value differs from the one the artist
-   chose. Record both.
+3. Find the theme color it stands for, as described under
+   [What counts as a match](#what-counts-as-a-match).
+4. Write it in "Seen in" as the image's id, the part and the measured value, marked as
+   approximate: `voy-the-swarm-1`, upper elbow, about `#RRGGBB`.
+5. Leave the theme's own value alone. A measured value never replaces it.
+
+### What counts as a match
+
+A match is approximate. The lighting of the scene, the camera, the grade, the compression and
+the TV or monitor it was captured from all shift a color, so a measured value is not expected
+to equal the theme's.
+
+- **Compare hue first.** Lightness and chroma shift most with lighting and display. The OKLCH
+  column makes the comparison easier.
+- **Compare the colors of one image with each other.** Lighting tends to shift a whole screen
+  the same way. If every block is a little warm or dim, allow for that before matching.
+- **Pick the nearest color in the theme.** If two are about as near, list the sighting under
+  both and add "or" and the other's name.
+- **If nothing in the theme is near,** record no match. Note the color in the image's row in
+  `source-images.md`, since it may be one the theme is missing.
+
+There is no numeric limit for "near" yet. One can be set once there are images to test it on.
 
 A color is matched only by looking at the image. A project saying that a palette belongs to
 a show is not a sighting.
