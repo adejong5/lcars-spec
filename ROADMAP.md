@@ -166,8 +166,9 @@ A monitor's own scan rate must not be mistaken for a blink.
 **Flash safety.** A 5–10 Hz strobe is above the limit of three flashes in any one second in
 [WCAG 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html),
 unless the flashing area stays small: under a quarter of any 10° of the visual field.
-Saturated red has a test of its own, which matters for red alert. Proposed rule: strobe small
-parts only, never a whole screen or a large red area.
+Saturated red has a test of its own, which matters for red alert. The rule is
+settled: strobe small parts only, never a whole screen or a large red area. What is left is to say
+how large a small part may be.
 
 **Done when** each defined motion has a rate, depth and transition backed by three clips, or
 is marked as this spec's own invention.
