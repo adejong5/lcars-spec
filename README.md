@@ -43,6 +43,7 @@ The [roadmap](ROADMAP.md) lists what is still needed.
 README.md            this file
 ROADMAP.md           what is still needed, and in what order
 spec/                the specification, one chapter per file
+library/             the stills and clips the specification is checked against
 existing-specs/      one file per existing guide or spec, and the master table
 ```
 
