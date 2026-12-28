@@ -86,7 +86,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 |---|---|---|---|---|---|
 | **Alert mode** | A state of the whole screen, such as red alert, that recolors it | alert mode | alert mode | red alert theme | Web: alert mode, red alert |
 | **Blink** | Repeated dimming to a reduced opacity, usually 0–40%, at around 0.5–1 Hz | blink | blink | – | Web: blink, as a hard on and off. ESP32: blinking indicator |
-| **Strobe** | Repeated dimming to a reduced opacity, usually 0%, at around 5–10 Hz | strobe | strobe | – | – |
+| **Strobe** | Repeated dimming to a reduced opacity, usually 0%, at around 5–10 Hz. Used on small parts only, never on a whole screen or a large red area | strobe | strobe | – | – |
 | **Pulse** | Repeated increase in brightness, optionally with a very small increase in size, at around 0.5–1 Hz | pulse | pulse | – | – |
 
 ## Where Duotronic LCARS and LCARdS differ

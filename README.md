@@ -28,6 +28,7 @@ what none of them does.
 ## Status
 
 Early. The repository holds the survey of existing work and the first chapter, the vocabulary.
+What is still needed is tracked in the [milestones](https://github.com/adejong5/lcars-spec/milestones).
 
 | Part | State |
 |---|---|
@@ -42,6 +43,7 @@ Early. The repository holds the survey of existing work and the first chapter, t
 ```text
 README.md            this file
 spec/                the specification, one chapter per file
+library/             the stills and clips the specification is checked against
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```
