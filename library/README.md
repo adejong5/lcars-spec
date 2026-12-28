@@ -3,8 +3,9 @@
 The stills and clips this specification is checked against: what each one is, where it comes
 from and what it shows. Colors, components, layouts and motion all cite entries here by id.
 
-The images belong to the owners of the shows. This file describes and cites them. Where the
-files themselves are kept is not settled yet.
+The images belong to the owners of the shows, so this repository describes and cites them and
+does not hold them. The files are kept privately, in the project's own files, under
+`library/stills/` and `library/clips/`. Each is named by its id.
 
 ## Stills
 

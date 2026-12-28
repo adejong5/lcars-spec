@@ -63,7 +63,7 @@ The largest gap. No surveyed source was found to publish the images behind its r
 
 - **2.1 One library for all evidence.** [`library/README.md`](library/README.md) lists every
   still and clip and says how to capture them. Colors, components, motion and layouts all
-  cite it. Move the contents of `themes/source-images.md` into it.
+  cite it. The files are kept outside this repository. Move the contents of `themes/source-images.md` into it.
 - **2.2 Find the images.** Work through the coverage table until each cell has at least
   two images from different episodes, or a note that none was found.
 
@@ -290,8 +290,6 @@ How a working screen behaves, apart from how it looks.
 
 ## Open questions
 
-- [ ] **Where do the captured files live?** The library describes and cites them. The images are
-      copyrighted, so keeping them out of this repository is proposed.
 - [ ] **Which productions count?** Proposed: TNG, DS9, Voyager, the films from *Generations* to
       *Nemesis*, Lower Decks and Picard. Discovery, Strange New Worlds, Enterprise and the original
       series use other designs and would be left out.
