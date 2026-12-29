@@ -19,6 +19,7 @@ Does one thing when pressed.
 
 - A pill that does nothing when pressed, among pills that do.
 - Text that runs into the round end.
+- A word for the state, such as ON ([B2](README.md#showing-the-state)).
 
 **Shown in:** [`tng-descent-p2`](../../library/stills/tng-descent-p2.md).
 

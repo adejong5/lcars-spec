@@ -18,6 +18,6 @@ Compares several readings of the same kind at a glance.
 **Avoid**
 
 - Readings of different kinds in one bank, such as a temperature beside a percentage.
-- A gauge that stands out only by its color. The number carries it too ([C7](../color.md#c7-color-is-never-the-only-sign)).
+- A gauge that stands out only by its color. The number carries it too ([C7](../color.md#c7-on-a-readout-color-is-never-the-only-sign)).
 
 **From:** LCARdS. The single scale is this specification's own.

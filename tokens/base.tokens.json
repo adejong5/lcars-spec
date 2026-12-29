@@ -145,7 +145,7 @@
     },
     "contrast-min": {
       "$value": 4.5,
-      "$description": "C8. Least contrast of text with what is behind it, to 1"
+      "$description": "C8. Least contrast of a usable control's text with what is behind it, to 1"
     },
     "touch-min-mm": {
       "$value": 8,

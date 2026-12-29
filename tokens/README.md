@@ -63,7 +63,7 @@ the rule too.
 | `ratio.text.distance-least` | 229 | Viewing distance divided by this gives the least cap height | [T5](../spec/typography.md#t5-text-is-never-smaller-than-its-reader-can-see) |
 | `ratio.text.distance-preferred` | 172 | Viewing distance divided by this gives the preferred cap height | [T5](../spec/typography.md#t5-text-is-never-smaller-than-its-reader-can-see) |
 | `ratio.text.antonio-cap-height` | 0.859 | Cap height of Antonio, as a share of its font size | [T1](../spec/typography.md#t1-a-text-height-is-its-cap-height) |
-| `ratio.contrast-min` | 4.5 | Least contrast of text with what is behind it, to 1 | [C8](../spec/color.md#c8-text-has-a-contrast-of-at-least-45-to-1) |
+| `ratio.contrast-min` | 4.5 | Least contrast of a usable control's text with what is behind it, to 1 | [C8](../spec/color.md#c8-usable-controls-have-a-contrast-of-at-least-45-to-1) |
 | `ratio.touch-min-mm` | 8 | Least width and height of a touch area, in millimeters on the real screen | [B5](../spec/components/README.md#size-to-press) |
 | `ratio.blink-dim-min` | 0.15 | Least brightness of a blink while dim, as a share of normal | [M2](../spec/motion.md#m2-a-blink-stays-readable-while-dim) |
 | `ratio.blink-dim-max` | 0.4 | Greatest brightness of a blink while dim | [M2](../spec/motion.md#m2-a-blink-stays-readable-while-dim) |

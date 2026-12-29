@@ -46,9 +46,11 @@ Give its link, its author, its license and the commit you read. Add it to the ta
 ## An example image
 
 A still from an episode or film, or a photograph of a production panel, can go in the library as an
-example. Add the file, and a row to the [library](library/README.md) that
-says where the picture is from and what it demonstrates. Its source must be confirmed: name the episode
-or film, or link to where the owner published it. The image is not covered by the MIT license.
+example. Add the file and a page for it to `library/stills/`, both named by its id, and a row to the
+[library](library/README.md) that says where the picture is from and what it demonstrates. The page
+shows the picture at the top, with a caption that names the owner of the copyright. Its source must be
+confirmed: name the episode or film, or link to where the owner published it. The image is not covered
+by the MIT license.
 
 When its page is ready and the rules it shows are linked, run `python3 tools/reviews.py --done` with
 its id. That records which wording of each rule it was checked against.

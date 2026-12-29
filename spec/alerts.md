@@ -57,10 +57,10 @@ stay until the alert is over.
   specification's own.
 - **Standing:** Adopted.
 
-### A5. An alert reaches every screen, and ends on every screen
+### A5. An alert shows on every screen
 
-An alert should start and end on all the screens of a set together. A screen that is opened during
-an alert must show it. Ending an alert must take a deliberate act, or the end of its cause.
+An alert should show on all the screens of a set together, and end on all of them together. A screen
+that is opened during an alert must show it.
 
 - **Why:** two screens that disagree are worse than none.
 - **From:** LCARdS and Duotronic for all the screens at once. In both, a screen opened during an
@@ -80,13 +80,15 @@ and its unit. It must not show zero, or the last value with nothing to mark it.
 
 ### A7. A screen that has lost its source says so
 
-When a screen no longer receives values, it must say so over the whole screen within a few seconds,
+When a screen no longer receives values, it should say so over the whole screen within a few seconds,
 and clear the notice by itself when the values return. LCARdS waits 2.5 seconds, so that a short
-break passes unseen. Controls must not appear to work in the meantime.
+break passes unseen. Controls should not appear to work in the meantime.
 
 - **Why:** a screen that looks alive and is not is the most dangerous state of all.
 - **From:** LCARdS. The last sentence is this specification's own.
 - **Standing:** Adopted.
+- **Note:** this rule is helpful, but the shows do not support it. There are many cases where a control
+  is visible as usual, and only when it is pressed does the crew find that the item is "not responding".
 
 ### A8. An old value is marked
 
@@ -99,7 +101,7 @@ A value that should have changed by now, and has not, should be dimmed and show 
 
 ## All the states together
 
-| State | Color | Word or mark |
+| State | Color | Word or mark on a readout |
 |---|---|---|
 | **On** | The accent | ON, or the state's own word |
 | **Off** | A dim color of the frame | OFF |
@@ -107,3 +109,5 @@ A value that should have changed by now, and has not, should be dimmed and show 
 | **Old** | The value's own color, dimmed | Its age |
 | **Past its limit** | The alert color | The number, and a word such as HIGH |
 | **Whole screen cut off** | A notice over the screen | What was lost |
+
+A pill or other button has no word for its state ([B2](components/README.md#showing-the-state)).

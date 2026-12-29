@@ -23,7 +23,8 @@ Part of a production panel, lit from behind and close up. It may be cropped.
 
 - **Middle:** a tall yellow block with four black windows, and an orange block below it.
 - **Either side:** six rows of pills in yellow, orange, tan, violet and pale gray, with no color kept
-  to a row or a column. Each has a short name in small black letters, low on the left.
+  to a row or a column. Each has a short name in small black letters, low on the left, and
+  no word for a state ([B2](../../spec/components/README.md#showing-the-state)).
 - **Beside the tall block:** at the left, square blocks with their names at the right, each followed
   by a large number as tall as the row. The pills next to a vertical gap are flat on that side.
 

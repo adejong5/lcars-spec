@@ -3,15 +3,13 @@
 What happens when someone uses a screen. How a control looks in each state is in
 [Components](components/README.md#states).
 
-### N1. A press is answered in two steps
+### N1. A press is answered at once
 
-A control must show the press at once ([M9](motion.md#m9-a-press-shows-at-once)), and must show its
-new state when the system reports it ([B2](components/README.md#reported-state)). If the system does
-not answer within a few seconds, the control returns to its old state and says that it failed.
+A control must show the press at once ([M9](motion.md#m9-a-press-shows-at-once)), and then its current
+state ([B2](components/README.md#showing-the-state)).
 
-- **Why:** the first step says *heard*, and the second says *done*. They are not the same.
-- **From:** Web for the first. Duotronic and LCARdS for the second. What happens on a failure is this
-  specification's own.
+- **Why:** the reader knows that the press was felt, and then what it did.
+- **From:** Web for the press. Duotronic and LCARdS for the state.
 - **Standing:** Adopted.
 
 ### N2. A dangerous action asks first
@@ -46,21 +44,18 @@ consoles, each with the screens that its own readers need.
 - **From:** Duotronic.
 - **Standing:** Adopted.
 
-### N5. A slider follows the finger, and acts when let go
+### N5. A slider follows the finger
 
-The fill and the number should follow the finger while it moves. The new value should be sent when
-the finger lifts, or a few times a second if the effect can be seen, such as the brightness of a
-lamp.
+The fill and the number should follow the finger while it moves.
 
-- **Why:** a hundred commands for one movement can leave a device far behind the hand.
+- **Why:** the reader sees the value they are choosing.
 - **From:** This specification.
 - **Standing:** Adopted.
 
-### N6. Nothing depends on hover, a hold or a double press alone
+### N6. The main action is a single press
 
-A control may have more actions on a long or a double press, but its main action must be a single
-press. Anything found only by holding or by hovering must also be reachable another way.
+The main action of a control must be a single press.
 
-- **Why:** a touch screen has no hover, and nothing on the screen shows that a hold will work.
-- **From:** LCARdS for the extra actions. The limit is this specification's own.
+- **Why:** nothing on the screen shows that a hold or a double press will work.
+- **From:** This specification.
 - **Standing:** Adopted.

@@ -19,7 +19,9 @@
     "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"
   },
   "tng-descent-p2": {
-    "spec/components/pill.md": "b032ce9736fb",
+    "spec/components/README.md": "2fd11b2350ae",
+    "spec/components/README.md#showing-the-state": "4d5f66d5a747",
+    "spec/components/pill.md": "4685fdc9c00b",
     "spec/patterns/pill-grid.md": "b47052d88419",
     "spec/spacing.md#s1-two-gap-sizes-narrow-and-wide": "ed7cd6aaddb5",
     "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"

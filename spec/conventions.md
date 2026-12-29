@@ -90,7 +90,7 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | I | [Information](information.md): what goes on a screen and how much |
 | A | [Alerts and states](alerts.md): trouble, and not knowing |
 | N | [Interaction](interaction.md): what happens on a press |
-| X | [Accessibility](accessibility.md): keyboards and screen readers |
+| X | [Accessibility](accessibility.md): what everyone needs to use a screen |
 | U | [Sound](sound.md): what sounds mean |
 
 A new chapter adds its letter here.
