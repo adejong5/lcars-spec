@@ -1,0 +1,173 @@
+# Principles
+
+The rules every other chapter rests on. The first group gives the reasons that outrank other
+rules. The second says what a screen needs to read as LCARS at all.
+
+[Conventions](conventions.md) explains the ids, the standing marks and the short names of the
+sources. No rule has an example image yet, so none has a "Shown in" line.
+
+## Principles that outrank rules
+
+Where a rule in another chapter works against one of these, the principle wins. Where two of
+these conflict, the earlier one wins.
+
+### P1. A control never looks like a readout
+
+A part that acts when pressed must look different from a part that only shows something. A
+readout or a decorative part must never be drawn as a control. Parts that are only decoration,
+such as filler blocks and code numbers, may be used within that limit.
+
+- **Why:** a viewer has to know what can be touched before touching it. A button that does
+  nothing misleads.
+- **From:** Duotronic. LCARdS and Duotronic both use decorative parts.
+- **Standing:** Adopted. Decoration was a [settled conflict](#settled-conflicts). Duotronic also
+  shows sensor states in pills, so shape alone does not tell the two apart. What does is left to
+  the components chapters.
+
+### P2. A screen can be read from where it is used
+
+Text and values must be legible at the distance the screen is read from, against the color
+behind them. When the look and legibility conflict, legibility wins.
+
+- **Why:** the style began as panels that had to read on camera. A screen that cannot be read
+  has lost its purpose.
+- **From:** Web, which tests a screen from 2 meters. ESP32, on why the style looks as it does.
+  Duotronic, which holds text on a generated theme's fills to a contrast of 4.5:1.
+- **Standing:** Adopted, as a combination of the three.
+
+### P3. Color is assigned by role
+
+Each color on a screen should come from a role, such as frame, data, accent or alert. The colors
+that mean an alert or a level must keep that meaning in every theme, and must not be used as
+decoration.
+
+- **Why:** a viewer learns a color once. If it also appears as decoration, it stops telling
+  them anything.
+- **From:** LCARdS, Duotronic, ESP32, Web, HA-LCARS. The fixed alert and level colors
+  are Duotronic's.
+- **Standing:** Adopted. Duotronic lets a designer pick a palette color as decoration, so the
+  first sentence is a *should*, and the bar on decorating with alert colors is this
+  specification's own.
+
+### P4. Motion is kept for what needs attention
+
+A screen at rest should be mostly still, with only small parts moving. Blink, strobe and pulse
+should mark a condition that needs attention.
+
+- **Why:** the eye goes to whatever moves. If everything moves, nothing stands out.
+- **From:** LCARdS, which finds about a twentieth of a screen moving at a time. Duotronic.
+- **Standing:** Adopted.
+
+### P5. One screen does one job
+
+A screen should answer one question or run one system, and fit its console without scrolling.
+
+- **Why:** a console is read at a glance. Content below the edge is content nobody sees.
+- **From:** Duotronic. LCARdS, which composes each screen for its own job.
+- **Standing:** Adopted.
+
+## What makes a screen LCARS
+
+A screen that meets every *must* here reads as LCARS, whatever its theme or layout. The
+*should* rules are what most often separate a convincing screen from an imitation.
+
+### L1. The background is black
+
+The background must be pure black, and content must sit on black, not on colored panels.
+
+- **Why:** every shape is defined by the black around it.
+- **From:** LCARdS, Duotronic, ESP32, Web.
+- **Standing:** Adopted.
+
+### L2. Elbows make the frame
+
+A screen must be framed by at least one elbow, where a horizontal bar turns 90° into a
+vertical one with a curved outer and inner corner. This includes handheld screens, where the
+frame may be narrower.
+
+- **Why:** the elbow is the signature shape of the style.
+- **From:** LCARdS, Duotronic, ESP32, Web.
+- **Standing:** Adopted. Handheld screens were a [settled conflict](#settled-conflicts).
+
+### L3. Black gaps part the pieces
+
+Neighboring blocks, segments and bars must be separated by a black gap, and must never touch.
+Long bars and sidebars should be split into pieces of different lengths.
+
+- **Why:** the gaps make one band read as many parts.
+- **From:** LCARdS, Duotronic, ESP32 for the gap. LCARdS for the varied lengths.
+- **Standing:** Adopted. The size of the gap is left to the measures chapters.
+
+### L4. Color is flat
+
+Frame parts and controls must be filled with one flat color, with no gradient, shadow, bevel
+or glow. A gauge may grade its fill along its scale, because there the change of color is the
+reading.
+
+- **Why:** the original panels were evenly lit film.
+- **From:** Duotronic, ESP32, Web. The gauge is Duotronic's pill gauge.
+- **Standing:** Adopted for frame parts and controls. The exception for a gauge is
+  [open](#where-the-sources-disagree).
+
+### L5. Free ends are round, joined ends are square
+
+The free end of a bar should have a round cap. An end that meets another part, or runs off the
+edge of the screen, should be square.
+
+- **Why:** a round end says the band stops here. A square one says it carries on.
+- **From:** ESP32 and Duotronic for the cap. ESP32 for the joined end. LCARdS for the edge of
+  the screen.
+- **Standing:** Adopted, as a combination of the three.
+
+### L6. Text is condensed capitals
+
+Names, labels and titles must be in capitals, in a condensed typeface. Long running text may
+use mixed case.
+
+- **Why:** condensed capitals fit a readable height into a narrow block, and they carry much
+  of the look.
+- **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R for the exception.
+- **Standing:** Adopted. Long text was a [settled conflict](#settled-conflicts). Units such as mW
+  and kWh are left to the typography chapter.
+
+### L7. Colors come from one named palette
+
+Every color on a screen should come from its theme's palette. A theme changes which color
+plays a role, never what the role means.
+
+- **Why:** a few related colors, repeated, hold a dense screen together.
+- **From:** LCARdS, Duotronic, HA-LCARS, Web.
+- **Standing:** Adopted.
+
+### L8. Many small parts surround one large one
+
+A screen should be built from many small parts of fixed size around one main display that takes
+the remaining space.
+
+- **Why:** LCARdS finds that this matters more than color, and that parts too big and too few
+  are what most often make a screen look fan-made.
+- **From:** LCARdS. Duotronic also asks for dense, labeled readouts.
+- **Standing:** Adopted. LCARdS's counts and sizes are left to the measures chapters.
+
+## Where the sources disagree
+
+Each of these is open until the maintainer chooses.
+
+| Topic | Positions | Affects |
+|---|---|---|
+| Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
+| Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
+| Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | The looks chapter |
+
+Also in conflict, and left to the chapters that cover them: one gap size or several, circular
+or elliptical elbow curves, and hard or eased motion.
+
+## Settled conflicts
+
+The maintainer's choices, with the positions that were considered.
+
+| Topic | Positions | Choice |
+|---|---|---|
+| Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | Allowed, as long as it never looks like a control (P1) |
+| Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | The elbow stays (L2) |
+| Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | Mixed case is allowed for long text. Names, labels and titles stay in capitals (L6) |

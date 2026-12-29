@@ -19,13 +19,15 @@ what none of them does.
 
 ## Status
 
-Early. The repository holds the survey of existing work and the first chapter, the vocabulary.
+Early. The repository holds the survey of existing work, the ground rules and the vocabulary.
 What is still needed is tracked in the [milestones](https://github.com/adejong5/lcars-spec/milestones).
 
 | Part | State |
 |---|---|
 | [Survey of existing specifications](existing-specs/README.md) | First pass, 26 December 2026 |
-| [Vocabulary](spec/vocabulary.md) | Draft, with open questions |
+| [Conventions](spec/conventions.md) | Draft. How rules are written and where they come from |
+| [Principles](spec/principles.md) | Draft. Thirteen ground rules, with the conflicts between sources left open |
+| [Vocabulary](spec/vocabulary.md) | Draft, with one open question |
 | [Themes](themes/README.md) | Ten themes with color values. No example images yet |
 | Typography | Drafted in [dlcars issue 132](https://github.com/adejong5/dlcars/issues/132), not yet moved here |
 | Everything else | Not started |
@@ -49,11 +51,12 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | Work | Author | License | Used for |
 |---|---|---|---|
 | [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary |
-| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary |
-| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, theme colors |
-| [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary |
-| [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary |
-| [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary |
+| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary, principles |
+| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, principles, theme colors |
+| [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary, principles |
+| [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary, principles |
+| [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary, principles |
+| [lcars for R](https://github.com/leonawicz/lcars) | leonawicz | MIT | Principles |
 | [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |
 | [TheLCARS.com](https://www.thelcars.com/colors.php) | Jim Robertus | [TheLCARS.com's own license](https://www.thelcars.com/license/), non-commercial. See [TheLCARS.com's template](#thelcarscoms-template) | Theme colors |
 
