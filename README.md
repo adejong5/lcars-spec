@@ -2,6 +2,9 @@
 
 An unofficial, implementation-agnostic specification of the LCARS design language
 
+> [!NOTE]
+> This specification is an incomplete work in progress.
+
 ## What this is
 
 A written specification of the LCARS look and of how to design working screens in it,
