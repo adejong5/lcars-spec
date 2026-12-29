@@ -6,15 +6,15 @@ names of the sources.
 
 ## Rules
 
-### S1. Like gaps are equal
+### S1. One gap size everywhere
 
-Gaps that do the same job should be the same size across a screen, such as all the gaps between
-the blocks of a sidebar.
+Every gap between blocks, segments, bars and frames on a screen should be the same size. The
+space around text and between lines of content is not a gap in this sense.
 
-- **Why:** an even gap reads as a seam. An uneven one reads as a mistake.
-- **From:** LCARdS, Duotronic, CSS, Web.
-- **Standing:** Adopted. Whether every gap is the same size is
-  [open](#where-the-sources-disagree).
+- **Why:** an even gap reads as a seam running through the whole screen. An uneven one reads as
+  a mistake.
+- **From:** LCARdS.
+- **Standing:** Adopted. The number of sizes was a [settled conflict](#settled-conflicts).
 
 ### S2. Content clears the inner curve
 
@@ -56,9 +56,14 @@ should have the same height and spacing as those rows.
 
 ## Where the sources disagree
 
-Each of these is open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| One gap or several | LCARdS uses one size everywhere on a screen. Duotronic and CSS use a narrow gap and one twice as wide |
 | A unit grid | CSS makes every size a multiple of one unit. The others set sizes one by one |
+
+## Settled conflicts
+
+| Topic | Positions | Choice |
+|---|---|---|
+| One gap or several | LCARdS uses one size everywhere on a screen. Duotronic and CSS use a narrow gap and one twice as wide | One size everywhere (S1) |
