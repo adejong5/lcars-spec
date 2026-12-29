@@ -24,12 +24,13 @@ Everything a sound says must also be shown on the screen.
 
 A viewer must be able to turn off all sound, and should be able to turn off sounds for presses
 without turning off those for alerts. The volume should be adjustable. Each device should keep its
-own setting.
+own setting. At first, sounds for presses must be off, and sounds for alerts must be on.
 
-- **Why:** a kitchen and a bedroom need different answers.
+- **Why:** a kitchen and a bedroom need different answers. An alert should be heard, while a beep at
+  every press is a matter of taste.
 - **From:** LCARdS.
-- **Standing:** Proposed. Whether sound starts on or off is
-  [open](#where-the-sources-disagree).
+- **Standing:** Proposed. Which sounds start on is adopted, and was a
+  [settled conflict](#settled-conflicts).
 
 ### U4. These events have sounds
 
@@ -70,9 +71,16 @@ one.
 
 ## Where the sources disagree
 
-These are open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Sound at first | LCARdS is silent until someone turns sound on. ESP32 and Web sound on every press, unless the maker leaves it out |
 | What the low tone means | ESP32 uses it for moving to another screen. Web uses it for a press that was refused |
+
+## Settled conflicts
+
+The maintainer's choices, with the positions that were considered.
+
+| Topic | Positions | Choice |
+|---|---|---|
+| Sound at first | LCARdS is silent until someone turns sound on. ESP32 and Web sound on every press, unless the maker leaves it out | Off, except for alerts (U3) |
