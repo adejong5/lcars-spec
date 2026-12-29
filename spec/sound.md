@@ -10,7 +10,7 @@ Each sound must have one meaning, and the set should be small.
 
 - **Why:** a short, high tone is heard without being listened to. A long one wears people out.
 - **From:** ESP32 for the range and the single meaning. Web and ESP32 for the length.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### U2. A sound is never the only sign
 
@@ -18,7 +18,7 @@ Everything a sound says must also be shown on the screen.
 
 - **Why:** the sound may be off, the room may be loud, and some people do not hear it.
 - **From:** This specification, to match [C7](color.md#c7-color-is-never-the-only-sign).
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### U3. Sound can be turned off, by kind
 
@@ -29,7 +29,7 @@ own setting. At first, sounds for presses must be off, and sounds for alerts mus
 - **Why:** a kitchen and a bedroom need different answers. An alert should be heard, while a beep at
   every press is a matter of taste.
 - **From:** LCARdS.
-- **Standing:** Proposed. Which sounds start on is adopted, and was a
+- **Standing:** Adopted. Which sounds start on was a
   [settled conflict](#settled-conflicts).
 
 ### U4. These events have sounds
@@ -47,7 +47,7 @@ A tone may stay at one pitch, or fall quickly to about 60% of it. ESP32 does the
 wave. Web does the second, with a softer sine wave.
 
 - **Why:** the pattern carries the meaning. Rising says yes, low says no, and repeated says look.
-- **Standing:** Proposed, as a combination of the two. The meaning of the low tone is adopted, and was
+- **Standing:** Adopted, as a combination of the two. The meaning of the low tone was
   a [settled conflict](#settled-conflicts).
 
 ### U5. Dragging, hovering and changing values are silent
@@ -58,7 +58,7 @@ must be silent.
 - **Why:** a screen with fifty readings would never stop.
 - **From:** LCARdS for the slider, whose own sounds leave the steps silent. The rest is this
   specification's own. LCARdS can also sound on hover.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### U6. An alert sounds when it starts, and then lets people think
 
@@ -68,7 +68,7 @@ one.
 
 - **Why:** people have to talk to each other during an alert.
 - **From:** LCARdS for a sound at the start and the end. The rest is this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ## Settled conflicts
 

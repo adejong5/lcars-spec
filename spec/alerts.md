@@ -19,7 +19,7 @@ A screen must not go to an alert for something that concerns only one part.
 - **Why:** a screen that turns red for a low battery is ignored when it turns red for a fire.
 - **From:** LCARdS and Duotronic for the parts. The three sizes set side by side are this
   specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ## Alerts
 
@@ -33,7 +33,7 @@ A screen must not go to an alert for something that concerns only one part.
 
 - **Why:** the two that matter most should mean the same everywhere.
 - **From:** This specification. The sources give the colors and leave the meanings to the user.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### A3. An alert says what it is in words
 
@@ -43,7 +43,7 @@ may be a large symbol over the screen, or a band across it.
 - **Why:** a red screen says that something is wrong, but not what. It also says nothing to someone
   who cannot see red.
 - **From:** LCARdS and Duotronic for the symbol, the band and the message.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### A4. An alert does not hide the way to act on it
 
@@ -55,7 +55,7 @@ stay until the alert is over.
   rest of the house.
 - **From:** LCARdS, where this is one of several settings, and Duotronic. The rest is this
   specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### A5. An alert reaches every screen, and ends on every screen
 
@@ -65,7 +65,7 @@ an alert must show it. Ending an alert must take a deliberate act, or the end of
 - **Why:** two screens that disagree are worse than none.
 - **From:** LCARdS and Duotronic for all the screens at once. In both, a screen opened during an
   alert shows its colors only if a setting is on. That it must is this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ## Not knowing
 
@@ -76,7 +76,7 @@ and its unit. It must not show zero, or the last value with nothing to mark it.
 
 - **Why:** zero is a reading. A blank looks like a fault in the screen.
 - **From:** Duotronic for the dashes.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### A7. A screen that has lost its source says so
 
@@ -86,7 +86,7 @@ break passes unseen. Controls must not appear to work in the meantime.
 
 - **Why:** a screen that looks alive and is not is the most dangerous state of all.
 - **From:** LCARdS. The last sentence is this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### A8. An old value is marked
 
@@ -95,7 +95,7 @@ A value that should have changed by now, and has not, should be dimmed and show 
 
 - **Why:** a sensor with a flat battery often keeps its last reading for good.
 - **From:** This specification. No source covers it.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ## All the states together
 

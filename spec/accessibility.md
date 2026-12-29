@@ -34,7 +34,7 @@ arrow keys move one step.
 - **From:** LCARdS for the keys on a slider. [WCAG 2.2, success criterion
   2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) for the rest. The order is this
   specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### X2. The chosen control has a white outline
 
@@ -46,7 +46,7 @@ its own color. A white line with a black gap inside it does both.
 - **From:** [WCAG 2.2, success criterion
   2.4.7](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html) for the need. The shape is
   this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### X3. A screen reader gets names and states, and no decoration
 
@@ -55,7 +55,7 @@ codes and cascades must be hidden from it. A drawing needs a sentence that says 
 
 - **Why:** a screen has 50 to 90 parts, and most of the filler would be read aloud as numbers.
 - **From:** Duotronic.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### X4. Alerts are announced
 
@@ -65,7 +65,7 @@ changes of a value should not be.
 - **Why:** the change of color says nothing to someone who cannot see it, and a voice that reads
   every tick is useless.
 - **From:** This specification.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### X5. Capitals are for the eye only
 
@@ -73,4 +73,4 @@ Where a screen reader is in use, text should be stored in ordinary case and draw
 
 - **Why:** some readers spell out words in capitals letter by letter.
 - **From:** This specification.
-- **Standing:** Proposed.
+- **Standing:** Adopted.

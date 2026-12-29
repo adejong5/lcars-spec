@@ -17,7 +17,7 @@ sort the groups inside a screen.
 
 - **Why:** a reader who knows the order knows which screen to open.
 - **From:** Duotronic, which suggests system first and place inside it.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### I2. Readings and controls of one system share a screen
 
@@ -27,7 +27,7 @@ side. They must stay in separate groups
 
 - **Why:** the reader sees the effect of a press without going anywhere.
 - **From:** Duotronic.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### I3. The most used comes first
 
@@ -38,7 +38,7 @@ beside the title.
 - **Why:** the first look and the first reach should find what they came for.
 - **From:** Duotronic for the controls under the banner. LCARdS for readings beside the title. The
   position on a handheld is this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### I4. A color keeps its meaning across screens
 
@@ -50,7 +50,7 @@ this ([P3](principles.md#p3-color-is-assigned-by-role)).
 - **Why:** a reader who has learned the color finds the system faster than any arrangement would
   let them.
 - **From:** Duotronic. Web also gives colors to departments.
-- **Standing:** Proposed. That each theme picks its own colors is
+- **Standing:** Adopted. That each theme picks its own colors is
   [C3](color.md#c3-data-stands-apart-from-the-frame), so a set of screens should keep to one theme.
   Duotronic's own example gives security the color `mars`, which here is kept for alerts.
 
@@ -63,7 +63,7 @@ control. Anything else must be a readout.
 
 - **Why:** a button that does nothing misleads, and a switch drawn as plain text is never found.
 - **From:** Duotronic.
-- **Standing:** Proposed. It applies [P1](principles.md#p1-a-control-never-looks-like-a-readout) to
+- **Standing:** Adopted. It applies [P1](principles.md#p1-a-control-never-looks-like-a-readout) to
   the choice of a part.
 
 | To show | Use | Everyday example |
@@ -94,7 +94,7 @@ largest empty area.
 
 - **Why:** black in small amounts parts the pieces. In one large patch it looks unfinished.
 - **From:** LCARdS, measured from its reference screens.
-- **Standing:** Proposed. The black inside a drawing or behind a list counts as part of that
+- **Standing:** Adopted. The black inside a drawing or behind a list counts as part of that
   drawing or list.
 
 ### I7. An empty area is filled in this order
@@ -106,4 +106,4 @@ more detail for the main display, blocks and bars of the frame, and last a
 - **Why:** filler is allowed, but a reading is worth more.
 - **From:** LCARdS for filling with structure, and for one cascade in a place that readings could
   take. The order is this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.

@@ -12,7 +12,7 @@ not answer within a few seconds, the control returns to its old state and says t
 - **Why:** the first step says *heard*, and the second says *done*. They are not the same.
 - **From:** Web for the first. Duotronic and LCARdS for the second. What happens on a failure is this
   specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### N2. A dangerous action asks first
 
@@ -22,7 +22,7 @@ YES. The button that cancels is as easy to find.
 
 - **Why:** a wall screen gets touched by sleeves, children and cats.
 - **From:** LCARdS for the question. The words on the buttons are this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 Turning on a light needs no question. A question before every press teaches people to answer
 without reading.
@@ -35,7 +35,7 @@ Moving between screens should take one press, from the same place on every scree
 - **Why:** a console is used standing up, and in passing. Nobody should have to go back to a start
   screen.
 - **From:** Duotronic, ESP32 and Web, whose sidebars hold the navigation.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### N4. A large set is split by the job of the console
 
@@ -44,7 +44,7 @@ consoles, each with the screens that its own readers need.
 
 - **Why:** a hallway screen and an engineer's console answer different questions.
 - **From:** Duotronic.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### N5. A slider follows the finger, and acts when let go
 
@@ -54,7 +54,7 @@ lamp.
 
 - **Why:** a hundred commands for one movement can leave a device far behind the hand.
 - **From:** This specification.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### N6. Nothing depends on hover, a hold or a double press alone
 
@@ -63,4 +63,4 @@ press. Anything found only by holding or by hovering must also be reachable anot
 
 - **Why:** a touch screen has no hover, and nothing on the screen shows that a hold will work.
 - **From:** LCARdS for the extra actions. The limit is this specification's own.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
