@@ -21,8 +21,8 @@ such as filler blocks and code numbers, may be used within that limit.
   nothing misleads.
 - **From:** Duotronic. LCARdS and Duotronic both use decorative parts.
 - **Standing:** Adopted. Decoration was a [settled conflict](#settled-conflicts). Duotronic also
-  shows sensor states in pills, so shape alone does not tell the two apart. What does is left to
-  the components chapters.
+  shows sensor states in pills, so shape alone does not tell the two apart. What does is
+  [open](components/README.md#where-the-sources-disagree).
 
 ### P2. A screen can be read from where it is used
 

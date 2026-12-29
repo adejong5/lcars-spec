@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A bracket: two facing pieces above and below the content, open at the sides">
+  <rect width="640" height="260" fill="#000"/>
+  <path d="M120 90V60A40 40 0 0 1 160 20H480A40 40 0 0 1 520 60V90H490V52A20 20 0 0 0 470 32H170A20 20 0 0 0 150 52V90Z" fill="#FFCC66"/>
+  <path d="M120 170V200A40 40 0 0 0 160 240H480A40 40 0 0 0 520 200V170H490V208A20 20 0 0 1 470 228H170A20 20 0 0 1 150 208V170Z" fill="#FFCC66"/>
+  <text x="320" y="142" font-size="34" fill="#FF9900" text-anchor="middle">WARP CORE 98.6 %</text>
+  <text x="552" y="136" font-size="15" fill="#fff" text-anchor="start">OPEN</text>
+  <text x="62" y="136" font-size="15" fill="#fff" text-anchor="start">OPEN</text>
+</svg>

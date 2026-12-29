@@ -1,0 +1,88 @@
+# Components
+
+The parts a screen is built from, one page each. A page brings together the rules that apply to its
+part and adds the few that belong only to it. [Conventions](../conventions.md) explains the ids and
+the short names of the sources.
+
+The drawings are diagrams in the colors of [TNG 2369](../../themes/tng-2369.md), and the dim colors
+are darker shades. They show shape and placement, not a finished screen.
+
+## Frame parts
+
+| Part | Job |
+|---|---|
+| [Elbow](elbow.md) | Turns a horizontal bar into a vertical one |
+| [Sweep](sweep.md) | Frames a large area with one band |
+| [Bar and cap](bar.md) | Carries the frame along an edge |
+| [Segmented bar](segmented-bar.md) | Breaks a long bar into colored pieces |
+| [Sidebar and block](sidebar.md) | Runs down one edge, with navigation |
+| [Bezel](bezel.md) | Boxes a group |
+| [Bracket](bracket.md) | Holds one piece of content between two facing pieces |
+
+## Controls
+
+| Control | Job |
+|---|---|
+| [Pill and button](pill.md) | Does one thing |
+| [Toggle](toggle.md) | Switches one thing on or off |
+| [Slider](slider.md) | Sets a value along a range |
+| [Direction pad](direction-pad.md) | Moves something |
+| [Selector strip](selector-strip.md) | Chooses one of several |
+
+Readouts and patterns are not written yet.
+
+## Rules for every control
+
+### States
+
+**B1.** Every control must show each of these that can happen to it.
+
+| State | Looks like |
+|---|---|
+| **Idle** | Its own color. For a control with no state to show |
+| **Pressed** | Brighter or darker, at once ([M9](../motion.md#m9-a-press-shows-at-once)) |
+| **On** | The accent |
+| **Off** | A dim color of the frame |
+| **Unavailable** | Darker than off, and it does nothing when pressed |
+
+- **Why:** a control that looks the same whatever happens leaves the reader guessing.
+- **From:** LCARdS and Duotronic. The colors are those of
+  [C4](../color.md#c4-on-off-and-unavailable-look-different).
+- **Standing:** Adopted.
+
+### Reported state
+
+**B2.** A control must show the state the system reports, and change when something else changes it.
+
+- **Why:** a light may be switched at the wall, and a command may fail.
+- **From:** Duotronic and LCARdS.
+- **Standing:** Adopted.
+
+### Groups of controls
+
+**B3.** Controls that belong together should share a [bezel](bezel.md) with the name of the group.
+
+- **Why:** the frame says that everything inside it can be pressed.
+- **From:** Duotronic.
+- **Standing:** Adopted.
+
+### Control or readout
+
+[P1](../principles.md#p1-a-control-never-looks-like-a-readout) says that a control must not look like a readout.
+How the two are told apart is [open](#where-the-sources-disagree).
+
+## How a page is laid out
+
+Each page has the part's job, a drawing, a table, a short list of what to avoid, and its sources.
+The table has only the rows that apply: parts, sizes, color, text, states, motion, and how the part
+looks on classic and *Picard* screens. What a page adds beyond the rules it links to is
+**proposed** until the maintainer confirms it.
+
+## Where the sources disagree
+
+Each of these is open until the maintainer chooses.
+
+| Topic | Positions |
+|---|---|
+| Telling a control from a readout | Duotronic draws both as pills, and marks controls by putting them in a bezel of their own. Its filler blocks have no name. Web makes every colored block a button. LCARdS uses the same blocks for controls and for decoration |
+| Smallest size to press | Web asks for at least 32 pixels. LCARdS's example screens have blocks and pills of 24 to 30 pixels. The others give no limit |
