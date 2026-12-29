@@ -79,7 +79,7 @@ A designer who does not know the viewing distance should use the 0.5 m row.
 
 A number or word must be replaced in one step. It must not count up to its new value or fade. It
 should change no more than twice a second. The fill or marker of a gauge may glide to its new
-place, in about a second.
+place, in half a second to a second.
 
 - **Why:** the numbers between the old value and the new one are not readings. A gauge that glides
   shows which way the value went.
