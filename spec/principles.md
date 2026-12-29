@@ -129,7 +129,7 @@ use mixed case.
   of the look.
 - **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R for the exception.
 - **Standing:** Adopted. Long text was a [settled conflict](#settled-conflicts). Units such as mW
-  and kWh are left to the typography chapter.
+  and kWh keep their written case, by [T9](typography.md).
 
 ### L7. Colors come from one named palette
 

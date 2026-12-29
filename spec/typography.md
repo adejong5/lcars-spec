@@ -126,13 +126,21 @@ A short form chosen by the screen's designer comes before steps 1 and 2.
 - **From:** Duotronic's draft.
 - **Standing:** Adopted. Shortening or shrinking was a [settled conflict](#settled-conflicts).
 
+### T9. Units keep their written case
+
+A unit of measure, such as mW, kWh or °C, must keep its usual case, even inside a label that is
+in capitals.
+
+- **Why:** capitals can change the meaning. mW is a milliwatt, and MW is a megawatt.
+- **From:** the maintainer's choice. No source states it.
+- **Standing:** Adopted. The case of units was a [settled conflict](#settled-conflicts).
+
 ## Where the sources disagree
 
 Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open |
 | Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. LCARdS's example uses 60%. Web's title is a little under half |
 | How many sizes | LCARdS uses three or four on a screen, with nothing between large and small. ESP32 has a scale of seven |
 
@@ -145,3 +153,4 @@ drawn on a bar. LCARdS and Duotronic both give it about the full height of the b
 |---|---|---|
 | Which side text sits on | LCARdS and Duotronic put the title at the top right and right-align the text in blocks. R's titles are on the right by default. Web and ESP32 put the title at the left of the upper bar. ESP32 centers button text, and Web right-aligns or centers it | The right (T7) |
 | Text that does not fit | LCARdS shrinks it to 60% of its size, wraps it to two lines, then cuts it with an ellipsis. Duotronic's draft never shrinks it: it drops a word, abbreviates, then cuts it | Shorten it, never shrink it (T8) |
+| Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open | They keep their written case (T9) |
