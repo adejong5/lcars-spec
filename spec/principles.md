@@ -129,7 +129,7 @@ use mixed case.
   of the look.
 - **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R for the exception.
 - **Standing:** Adopted. Long text was a [settled conflict](#settled-conflicts). Units such as mW
-  and kWh are left to the typography chapter.
+  and kWh keep their written case, by [T9](typography.md).
 
 ### L7. Colors come from one named palette
 
@@ -148,7 +148,8 @@ the remaining space.
 - **Why:** LCARdS finds that this matters more than color, and that parts too big and too few
   are what most often make a screen look fan-made.
 - **From:** LCARdS. Duotronic also asks for dense, labeled readouts.
-- **Standing:** Adopted. LCARdS's counts and sizes are left to the measures chapters.
+- **Standing:** Adopted. LCARdS's counts are in [K3](looks.md) and its sizes in the measures
+  chapters.
 
 ## Where the sources disagree
 
@@ -158,7 +159,6 @@ Each of these is open until the maintainer chooses.
 |---|---|---|
 | Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
-| Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | The looks chapter |
 
 Conflicts over sizes are in [Geometry](geometry.md#where-the-sources-disagree) and
 [Spacing](spacing.md#where-the-sources-disagree). Hard or eased motion is left to the motion

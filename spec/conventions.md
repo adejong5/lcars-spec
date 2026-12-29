@@ -20,7 +20,7 @@ are MIT licensed. The version read is given so that a rule can be checked.
 | [Duotronic LCARS](https://github.com/adejong5/dlcars) | Duotronic | `401c9c8` | Any rule |
 | [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | ESP32 | `8162850` | Any rule |
 | [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Web | `4c555b5` | Any rule |
-| [HA-LCARS](https://github.com/th3jesta/ha-lcars) | HA-LCARS | `99fcf0b` | Color roles and theme names |
+| [HA-LCARS](https://github.com/th3jesta/ha-lcars) | HA-LCARS | `99fcf0b` | Color roles, theme names and typefaces |
 | [lcars for R](https://github.com/leonawicz/lcars) | R | `b8d76cf` | Any rule |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | CSS | `2885f10` | Any rule |
 
@@ -73,6 +73,8 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | L | [Principles](principles.md): what makes a screen read as LCARS |
 | G | [Geometry](geometry.md): the shape and size of the frame |
 | S | [Spacing](spacing.md): gaps and alignment |
+| K | [Looks](looks.md): how productions differ beyond color |
+| T | [Typography](typography.md): typeface, size and placement of text |
 
 A new chapter adds its letter here.
 
