@@ -27,7 +27,7 @@ A design that passes may say so, with four things:
    for that rule.
 
 For example: *Follows lcars-spec, Console level, as of 1 January 2027. Classic look, TNG 2369.
-Except U3: its alerts are silent at first.*
+Except U5: its slider clicks at each step.*
 
 This is a statement by the maker. Nobody checks it or approves it.
 
@@ -118,7 +118,6 @@ This is a statement by the maker. Nobody checks it or approves it.
 | | Check | Rule |
 |---|---|---|
 | ☐ | Each sound has one meaning, and is also shown on the screen | [U1](sound.md#u1-sounds-are-short-clean-and-few), [U2](sound.md#u2-a-sound-is-never-the-only-sign) |
-| ☐ | All sound can be turned off. At first, presses are silent and alerts are not | [U3](sound.md#u3-sound-can-be-turned-off-by-kind) |
 | ☐ | Changing values and the steps of a slider are silent | [U5](sound.md#u5-dragging-hovering-and-changing-values-are-silent) |
 | ☐ | Nobody is meant to rely on the screen as a smoke alarm | [U6](sound.md#u6-an-alert-sounds-when-it-starts-and-then-lets-people-think) |
 
