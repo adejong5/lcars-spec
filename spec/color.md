@@ -5,9 +5,10 @@ The values themselves are in [`themes/`](../themes/README.md). The words palette
 level colors and state colors are defined in the [vocabulary](vocabulary.md#color). How to read a
 rule is in [Conventions](conventions.md).
 
-Three rules elsewhere come first. The background is black ([L1](principles.md#l1-the-background-is-black)),
-every color comes from the theme's palette ([L7](principles.md#l7-colors-come-from-one-named-palette)),
-and color is given by role ([P3](principles.md#p3-color-is-assigned-by-role)).
+Three rules elsewhere come first. The background is black
+([L1](principles.md#l1-the-background-is-black)), every color comes from the theme's palette
+([L7](principles.md#l7-colors-come-from-one-named-palette)), and color is given by role
+([P3](principles.md#p3-color-is-assigned-by-role)).
 
 ## Roles
 
@@ -47,15 +48,15 @@ be blue. No color family has a fixed meaning beyond that, and each theme chooses
 - **Why:** the eye can then separate what is measured from what holds it.
 - **From:** ESP32 and Web for blue data on a warm frame. LCARdS, which picks data colors to read
   against the frame.
-- **Standing:** Proposed for frames that are not warm. That each theme chooses is adopted, and was a
-  [settled conflict](#settled-conflicts).
+- **Standing:** Proposed for frames that are not warm. That each theme chooses is adopted, and was
+  a [settled conflict](#settled-conflicts).
 
 ## State and level
 
 ### C4. On, off and unavailable look different
 
-A thing that is on should take the accent. One that is off should take a dimmer color of the
-frame. One that is unavailable should be darker still, and must not look the same as off.
+A thing that is on should take the accent. One that is off should take a dimmer color of the frame.
+One that is unavailable should be darker still, and must not look the same as off.
 
 - **Why:** a sensor that has failed is not a sensor that reads off.
 - **From:** Duotronic and LCARdS.
@@ -66,8 +67,8 @@ frame. One that is unavailable should be darker still, and must not look the sam
 A part tied to a real state must take that state's color, by the same rule on every screen. Other
 parts may mix the second frame colors freely.
 
-- **Why:** most of the classic look comes from mixed colors. They are safe where they mean
-  nothing, and misleading where they seem to.
+- **Why:** most of the classic look comes from mixed colors. They are safe where they mean nothing,
+  and misleading where they seem to.
 - **From:** LCARdS.
 - **Standing:** Adopted. LCARdS recommends it and allows other choices, so the *must* is this
   specification's own.
@@ -75,13 +76,15 @@ parts may mix the second frame colors freely.
 ### C6. Levels run from cool to warm to alert
 
 A graded value should go from a cool color when low or normal, through a warm one, to the alert
-color. Each theme may choose its own three.
+color. Each theme may choose its own three. The colors must change in flat steps, as separate
+blocks, and not blend into each other.
 
 - **Why:** the order carries the meaning. A reader who knows one gauge can read them all.
-- **From:** Duotronic for the order. ESP32 marks good, warning and error the same way, with blue,
-  gold and red.
+- **From:** Duotronic for the order. Web for the flat steps. ESP32 marks good, warning and error
+  the same way, with blue, gold and red.
 - **Standing:** Adopted. Duotronic's guide says its level colors are the same in every theme, but
-  three of its own themes change them.
+  three of its own themes change them. Whether a gauge may blend was a [settled
+  conflict](#settled-conflicts), and Duotronic's pill gauge differs from this specification there.
 
 ### C7. Color is never the only sign
 
@@ -97,8 +100,8 @@ red-orange and pale blue beside lilac are the pairs most easily confused.
 
 ### C8. Text has a contrast of at least 4.5 to 1
 
-Text must have a contrast of at least 4.5:1 with what is behind it. On a color, use black or
-white, whichever is higher. One of the two always passes.
+Text must have a contrast of at least 4.5:1 with what is behind it. On a color, use black or white,
+whichever is higher. One of the two always passes.
 
 - **Why:** a label that blends into its block cannot be read across a room.
 - **From:** Duotronic for the limit and for choosing between black and white. The limit is also
@@ -106,9 +109,9 @@ white, whichever is higher. One of the two always passes.
 - **Standing:** Adopted. ESP32 puts white on its red alert bars, at 3.8:1 on the brighter of its
   two reds. Black gives 5.5:1 there.
 
-The theme files give each color's contrast with black. One number serves both ways round, for
-black text on the color and for text in that color on black. These colors fall short, so they
-need white text and must not be used for text on black:
+The theme files give each color's contrast with black. One number serves both ways round, for black
+text on the color and for text in that color on black. These colors fall short, so they need white
+text and must not be used for text on black:
 
 | Theme | Colors that need white text |
 |---|---|
@@ -125,10 +128,11 @@ need white text and must not be used for text on black:
 
 ### C9. An alert recolors the whole theme
 
-During an alert, the frame, the second frame colors, the accent and the data colors should all
-move to the alert's color, as [C10](#c10-there-are-five-alerts) describes. They should stay different shades, so that the parts can still
-be told apart. Level colors shift too, so a gauge depends on [C7](#c7-color-is-never-the-only-sign)
-during an alert. Text must still meet [C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
+During an alert, the frame, the second frame colors, the accent and the data colors should all move
+to the alert's color, as [C10](#c10-there-are-five-alerts) describes. They should stay different
+shades, so that the parts can still be told apart. Level colors shift too, so a gauge depends on
+[C7](#c7-color-is-never-the-only-sign) during an alert. Text must still meet
+[C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
 
 - **Why:** the alert has to be seen from anywhere in the room, whichever part of the screen is in
   view.
@@ -180,14 +184,6 @@ The four TNG themes come from trekcolors, which is MIT licensed. The others come
 apart from Duotronic's own table in Classic. No independent source was found for those: HA-LCARS,
 ESP32 and Web all credit the same page. The values stay, with their credit.
 
-## Where the sources disagree
-
-Each of these is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| Graded gauges | Duotronic's pill gauge blends its fill from cool to alert. Web forbids gradients everywhere |
-
 ## Settled conflicts
 
 The maintainer's choices, with the positions that were considered.
@@ -197,3 +193,4 @@ The maintainer's choices, with the positions that were considered.
 | What a color family means | ESP32 fixes it by job: warm for the frame, blue for data, purple for the accent. Web fixes it by department, such as gold for command and blue for science. LCARdS, HA-LCARS and Duotronic let each theme choose | Each theme chooses (C3) |
 | What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest | Every color shifts (C9) |
 | Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red | All five (C10) |
+| Graded gauges | Duotronic's pill gauge blends its fill from cool to alert. Web forbids gradients everywhere | Flat steps, with no blend (C6) |
