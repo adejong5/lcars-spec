@@ -19,4 +19,6 @@ Parts the title from the content with two bars, one above the other.
 - More than one gap of space between the two bars. They then read as two frames.
 - Content between the bars and the title that belongs to the main display.
 
+**Shown in:** [`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1).
+
 **From:** LCARdS and Duotronic, whose main layout has this header.

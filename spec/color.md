@@ -86,6 +86,7 @@ not blend into each other.
 - **Standing:** Adopted. The vocabulary says that level colors are fixed across themes. So does
   Duotronic's guide, but three of its own themes change them. Whether a gauge may blend was a [settled
   conflict](#settled-conflicts), and Duotronic's pill gauge differs from this specification there.
+- **Shown in:** [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1), for the flat steps from a cool color to a warm one.
 
 ### C7. Color is never the only sign
 

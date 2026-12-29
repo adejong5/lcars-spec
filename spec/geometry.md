@@ -33,7 +33,7 @@ Both of an elbow's curves must be circular, not elliptical.
 - **Standing:** Adopted. The range and the shape of the curve were
   [settled conflicts](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), and [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
-  with outer curves of about a third.
+  with outer curves of about a third. [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1), with about two thirds.
 
 ### G3. The inner curve is about half the outer curve
 
@@ -43,6 +43,7 @@ An elbow's inner curve should have a radius of about half its outer curve.
 - **From:** LCARdS, Web and CSS for half. Duotronic for 0.38 to 0.46 at most screen sizes.
 - **Standing:** Adopted.
 - **Differs in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), whose inner curve is about 0.7 of the outer one.
+- **Shown in:** [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
 
 ### G4. A thin band keeps its width round the bend
 
@@ -103,7 +104,8 @@ is an exception.
   at the middle and the high end.
 - **Standing:** Adopted. The range was a [settled conflict](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1),
-  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1).
+  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
+  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
 
 ## What the sources use
 

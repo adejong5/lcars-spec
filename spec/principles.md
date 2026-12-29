@@ -79,7 +79,8 @@ The background must be pure black, and content must sit on black, not on colored
 - **From:** LCARdS, Duotronic, ESP32, Web.
 - **Standing:** Adopted.
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1),
-  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1).
+  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
+  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
 
 ### L2. Elbows make the frame
 
@@ -93,7 +94,8 @@ halves.
 - **Standing:** Adopted. Handheld screens and matching halves were
   [settled conflicts](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1),
-  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1).
+  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
+  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
 
 ### L3. Black gaps part the pieces
 
@@ -104,7 +106,8 @@ Long bars and sidebars should be split into pieces of different lengths.
 - **From:** LCARdS, Duotronic, ESP32 for the gap. LCARdS for the varied lengths.
 - **Standing:** Adopted. The size of the gap is left to the measures chapters.
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1),
-  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1).
+  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
+  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
 
 ### L4. Color is flat
 

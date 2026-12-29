@@ -18,6 +18,7 @@ does not hold them. The files are kept privately, in the project's own files, un
 | [`tng-descent-p1`](#tng-descent-p1) | B | *The Next Generation* | "Descent" and "Interface" | – | A sensor display: a planet in a ring, two tables and a banner | Elbow, sidebar, segmented bar, number table, map | Photograph in a [sale listing](https://www.worthpoint.com/worthopedia/screen-used-lcars-okudagram-star-trek-1938265332) | 1385 × 1080 |
 | [`tng-descent-p2`](#tng-descent-p2) | B | *The Next Generation* | "Descent" and "Interface" | – | A grid of pills on both sides of a tall block, with large numbers | Pill, pill grid | The same listing | 1466 × 592 |
 | [`tng-the-big-goodbye-1`](#tng-the-big-goodbye-1) | A | *The Next Generation* | "The Big Goodbye" | Not known | The holodeck control panel | Bezel, text bar, bar, sidebar, title in a bar | Screen grab, marked yourprops.com | 694 × 530 |
+| [`tng-encounter-at-farpoint-1`](#tng-encounter-at-farpoint-1) | A | *The Next Generation* | "Encounter at Farpoint" | Not known | An analysis display among others on a wall | Data screen, split header, segmented bar, sidebar, levels, map | Screen grab | 1436 × 1080 |
 
 The sale listing could not be opened for this specification, so the episodes, and that the colors have
 faded slightly, are as the maintainer reported them.
@@ -49,6 +50,41 @@ pixels wide, so its measures are rough and most of its small text cannot be read
 The picture is redder than [TNG 2357](../themes/tng-2357.md) by 5 to 20 degrees of hue in OKLCH.
 Allowing for that, three of its colors are likely matches: `tanoi`, `neon-carrot` and `lilac`. The
 pinker cream of the upper elbow, about `#FDAA90`, has no clear match.
+
+### `tng-encounter-at-farpoint-1`
+
+A wall of displays, seen from slightly to one side. The middle one is whole, and parts of five others
+show around it. The picture is dark, and sharp enough to measure.
+
+- **Header:** the banner, MAGNETIC FLUX DENSITY ANALYSIS 4077, in lilac at the top right. Under it are
+  two level bars over one scale, from 225 to 725. Each is a row of outlined cells that fill from the
+  left in flat colors: violet, then yellow in an orange outline, then empty cells in a rose outline.
+- **Divider:** a violet elbow above a rose one, each running on as a segmented bar of four or five
+  segments. One segment of the lower bar is thinner than the rest.
+- **Sidebar:** the elbows' sides run on as blocks of different heights in rose, orange and salmon, each
+  with a small code at its right.
+- **Main display:** a map of flat blocks on a grid, dark blue at the edge, then violet, then yellow in
+  the middle, with two crossing scales, nested frames and a caption at the lower right.
+- **Around it:** at the left, square blocks with large numbers in two rows beside them, lined up on the
+  right. At the right, three frames of small named blocks, their names at the right.
+
+| Measured | Here | The rule |
+|---|---|---|
+| Bar width to bar height | 5.8 | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
+| Outer curve to bar width | About 0.67 on the upper elbow, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
+| Inner curve to outer curve | About 0.4 | About 0.5 ([G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
+| Gaps | 2 to 3 pixels between blocks and segments, about 10 between the two bars | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
+| Height of the banner's capitals | About 7.5% of the display | 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |
+
+Two colors of [TNG 2357](../themes/tng-2357.md) are likely matches by hue, though much darker here:
+`lilac` and `neon-carrot`. These have no near match in that theme:
+
+| Color | About |
+|---|---|
+| Violet of the upper elbow | `#704498` |
+| Rose of the lower elbow | `#7D4451` |
+| Salmon of the last sidebar block | `#9F625C` |
+| Yellow of the levels and the map | `#D8C31A`. The nearest is `golden-tanoi`, which is more orange |
 
 ### Colors in the prop photographs
 

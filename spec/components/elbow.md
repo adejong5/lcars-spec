@@ -20,6 +20,7 @@ Turns a horizontal bar into a vertical one. It makes the corner of a frame.
 - A vertical part narrower than the column it meets. It then looks detached.
 - An elbow alone in a corner, joined to nothing.
 
-**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1).
+**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1),
+[`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1).
 
 **From:** LCARdS, Duotronic, ESP32, Web, CSS and R. The inner line and the first and last points to avoid are from LCARdS.
