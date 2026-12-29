@@ -2,6 +2,9 @@
 
 An unofficial, implementation-agnostic specification of the LCARS design language
 
+> [!NOTE]
+> This specification is an incomplete work in progress.
+
 ## What this is
 
 A written specification of the LCARS look and of how to design working screens in it,
@@ -31,6 +34,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 
 ```text
 README.md            this file
+AGENTS.md            rules for AI agents working here
 spec/                the specification, one chapter per file
 library/             the stills and clips the specification is checked against
 themes/              one file per theme: color names, values and source images
@@ -51,7 +55,7 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary |
 | [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary |
 | [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |
-| [TheLCARS.com](https://www.thelcars.com/colors.php) | TheLCARS.com | Not checked | Theme colors |
+| [TheLCARS.com](https://www.thelcars.com/colors.php) | Jim Robertus | [TheLCARS.com's own license](https://www.thelcars.com/license/), non-commercial. See [TheLCARS.com's template](#thelcarscoms-template) | Theme colors |
 
 If the rulebook's author chooses different terms, or declines, the material drawn from it
 will be changed to match or removed.
@@ -70,6 +74,21 @@ intended for personal and recreational use only.
 ## License
 
 lcars-spec is [MIT licensed](LICENSE).
+
+### TheLCARS.com's template
+
+The LCARS Inspired Website Template by Jim Robertus at [TheLCARS.com](https://www.thelcars.com)
+has [its own license](https://www.thelcars.com/license/), and the MIT license here does not
+cover it. In short, and with the linked page as the authority:
+
+- It may be used and changed for non-commercial websites only.
+- Its creator must be credited with a link to the site, and any changes noted.
+- It may not be sold, distributed or retransmitted.
+- Works made from it stay under the same license.
+
+Those terms do not fit with MIT, so this repository holds none of the template's HTML, CSS,
+scripts, images or sounds. The color names and values in [`themes/`](themes/README.md) that
+come from the site's [color page](https://www.thelcars.com/colors.php) are credited in each file.
 
 ## Spelling
 
