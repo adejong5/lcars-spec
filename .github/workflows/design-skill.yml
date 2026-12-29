@@ -20,4 +20,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/skill.py --check
-      - run: git ls-files -z 'spec/*.svg' 'themes/*.svg' | xargs -0 python3 skills/lcars-design/scripts/embed_font.py --check
+      - run: git ls-files -z 'spec/*.svg' 'themes/*.svg' 'badge/*.svg' | xargs -0 python3 skills/lcars-design/scripts/embed_font.py --check
