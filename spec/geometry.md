@@ -76,6 +76,16 @@ area, not to thicker bars or wider blocks.
 - **From:** LCARdS and R.
 - **Standing:** Adopted. Duotronic does the same, with a set of sizes for each range of screens.
 
+### G8. The look decides how thick the frame is
+
+There is no smallest thickness in pixels. A bar's height should follow the share of the screen
+given for its look in [Looks](looks.md#the-two-profiles), and may be thinner.
+
+- **Why:** a pixel count means a different size on every display, and thin frames are part of
+  the *Picard* look.
+- **From:** LCARdS for the sizes of each look.
+- **Standing:** Adopted. A smallest thickness was a [settled conflict](#settled-conflicts).
+
 ## What the sources use
 
 For comparison. Sizes are in each source's own pixels or units.
@@ -95,15 +105,15 @@ ESP32's square outer corner differs from [L2](principles.md), which asks for a c
 
 ## Where the sources disagree
 
-Each of these is open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
 | Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. Duotronic, R and CSS make it about five to nine times as thick. LCARdS's example screens range from two to nine |
-| Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS's example screens go down to 18 for classic bars and 12 for *Picard* ones. Duotronic's bars are 28 on a large screen and go down to 10 |
 
 ## Settled conflicts
 
 | Topic | Positions | Choice |
 |---|---|---|
 | Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones | Circular only (G2) |
+| Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS's example screens go down to 18 for classic bars and 12 for *Picard* ones. Duotronic's bars are 28 on a large screen and go down to 10 | None. The look decides (G8) |
