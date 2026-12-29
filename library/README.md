@@ -8,9 +8,9 @@ or film, as [Conventions](../spec/conventions.md#where-rules-come-from) explains
 stands without an image, and an image does not have to be measured to be useful. If one plainly
 contradicts a rule, note that beside the rule. The rule stays until it is decided otherwise.
 
-The images belong to the owners of the shows, so this repository describes and cites them and
-does not hold them. The files are kept privately, in the project's own files, under
-`library/stills/` and `library/clips/`. Each is named by its id.
+The images belong to their owners and are [not covered by the MIT license](../README.md#images-from-the-shows).
+They are here as examples, each with a confirmed source. Clips are described and cited, and their
+files are not in this repository. Each file is named by its id.
 
 ## Stills
 

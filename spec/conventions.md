@@ -26,8 +26,8 @@ are MIT licensed. The version read is given so that a rule can be checked.
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | CSS | `2885f10` | Any rule |
 
 The [shows and films](#which-productions-count) are a source too. A rule taken from one names the
-episode or film and the time. Its images and clips are cited, and their files stay out of this
-repository.
+episode or film and the time. Example images go in the [library](../library/README.md). Clips are
+cited, and their files stay out of this repository.
 
 These are not sources of rules:
 

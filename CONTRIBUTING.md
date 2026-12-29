@@ -5,7 +5,8 @@ Corrections, rules, sources and example images are welcome. Open an
 you have the text ready.
 
 By contributing, you agree that your work is published under this repository's
-[MIT license](LICENSE).
+[MIT license](LICENSE). Example images from the shows are the exception. They
+[belong to their owners](README.md#images-from-the-shows).
 
 ## A rule
 
@@ -41,9 +42,10 @@ Give its link, its author, its license and the commit you read. Add it to the ta
 
 ## An example image
 
-Images from the shows are cited, not included. Add a row to the [library](library/README.md) that
+A still from an episode or film, or a photograph of a production panel, can go in the library as an
+example. Add the file, and a row to the [library](library/README.md) that
 says where the picture is from and what it demonstrates. Its source must be confirmed: name the episode
-or film, or link to where the owner published it. Do not put the file in a pull request.
+or film, or link to where the owner published it. The image is not covered by the MIT license.
 
 ## A theme or a color
 
@@ -55,7 +57,8 @@ approximate. A color without a source cannot be added.
 
 - Anything from [TheLCARS.com](https://www.thelcars.com)'s template: HTML, CSS, scripts, images or
   sounds, changed or not. [Its license](https://www.thelcars.com/license/) does not fit with MIT.
-- Files from the shows: frames, clips, sounds or logos. Cite the episode or film instead.
+- Clips, sounds or logos from the shows, and images from them outside the library or without a
+  confirmed source. Cite the episode or film instead.
 - Text copied from a project that states no license.
 
 ## Before you open a pull request
