@@ -54,7 +54,6 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | A name that does not fit is shortened, not shrunk | [T8](typography.md#t8-long-labels-are-shortened-never-shrunk) |
 | ☐ | Units keep their usual case | [T9](typography.md#t9-units-keep-their-written-case) |
 | ☐ | The smallest text that carries information can be read from where the screen is used | [P2](principles.md#p2-a-screen-can-be-read-from-where-it-is-used) |
-| ☐ | Text has a contrast of at least 4.5:1 with what is behind it | [C8](color.md#c8-text-has-a-contrast-of-at-least-45-to-1) |
 
 ### Color
 
@@ -106,7 +105,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | | Check | Rule |
 |---|---|---|
 | ☐ | All five alerts and a normal state exist | [C10](color.md#c10-there-are-five-alerts) |
-| ☐ | Text keeps its contrast in every alert | [C9](color.md#c9-an-alert-recolors-the-whole-theme) |
+| ☐ | Controls that can be used keep their contrast in every alert | [C9](color.md#c9-an-alert-recolors-the-whole-theme) |
 | ☐ | The whole screen goes to an alert only for something that concerns everyone | [A1](alerts.md#a1-the-size-of-the-sign-matches-the-size-of-the-trouble) |
 | ☐ | An alert shows its name in words | [A3](alerts.md#a3-an-alert-says-what-it-is-in-words) |
 | ☐ | The alert's symbol is easy to put away, and does not stay over the controls | [A4](alerts.md#a4-an-alert-does-not-hide-the-way-to-act-on-it) |
@@ -121,11 +120,13 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | Changing values and the steps of a slider are silent | [U5](sound.md#u5-dragging-hovering-and-changing-values-are-silent) |
 | ☐ | Nobody is meant to rely on the screen as a smoke alarm | [U6](sound.md#u6-an-alert-sounds-when-it-starts-and-then-lets-people-think) |
 
-### Screen readers, if there is one
+### Accessibility
 
 | | Check | Rule |
 |---|---|---|
-| ☐ | Every control and reading gives a screen reader its name, value and state, and decoration is hidden from it | [X3](accessibility.md#x3-a-screen-reader-gets-names-and-states-and-no-decoration) |
+| ☐ | The text of every control that is active and can be used has a contrast of at least 4.5:1 | [C8](color.md#c8-usable-controls-have-a-contrast-of-at-least-45-to-1) |
+| ☐ | Text shown in capitals is stored in its normal case | [X5](accessibility.md#x5-text-is-stored-in-normal-case-and-drawn-in-capitals) |
+| ☐ | The current control and the current page look different from the others | [X6](accessibility.md#x6-the-current-control-and-page-stand-out) |
 
 ## After the checks
 

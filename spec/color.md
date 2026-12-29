@@ -100,20 +100,22 @@ red-orange and pale blue beside lilac are the pairs most easily confused.
 
 ## Text and contrast
 
-### C8. Text has a contrast of at least 4.5 to 1
+### C8. Usable controls have a contrast of at least 4.5 to 1
 
-Text must have a contrast of at least 4.5:1 with what is behind it. On a color, use black or white,
-whichever is higher. One of the two always passes.
+The text of a control that is active and can be used must have a contrast of at least 4.5:1 with what
+is behind it. Other text should have it too. On a color, use black or white, whichever is higher. One
+of the two always passes.
 
 - **Why:** a label that blends into its block cannot be read across a room.
 - **From:** Duotronic for the limit and for choosing between black and white. The limit is also
-  [WCAG 2.2's](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
+  [WCAG 2.2's](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). The
+  maintainer for where it is a *must*.
 - **Standing:** Adopted. ESP32 puts white on its red alert bars, at 3.8:1 on the brighter of its
   two reds. Black gives 5.5:1 there.
 
 The theme files give each color's contrast with black. One number serves both ways round, for black
-text on the color and for text in that color on black. These colors fall short, so they need white
-text and must not be used for text on black:
+text on the color and for text in that color on black. These colors fall short, so a control
+in one of them needs white text, and they should not be used for text on black:
 
 | Theme | Colors that need white text |
 |---|---|
@@ -133,8 +135,8 @@ text and must not be used for text on black:
 During an alert, the frame, the second frame colors, the accent and the data colors should all move
 to the alert's color, as [C10](#c10-there-are-five-alerts) describes. They should stay different
 shades, so that the parts can still be told apart. Level colors shift too, so a gauge depends on
-[C7](#c7-color-is-never-the-only-sign) during an alert. Text must still meet
-[C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
+[C7](#c7-color-is-never-the-only-sign) during an alert. Controls that can be used must still meet
+[C8](#c8-usable-controls-have-a-contrast-of-at-least-45-to-1).
 
 - **Why:** the alert has to be seen from anywhere in the room, whichever part of the screen is in
   view.

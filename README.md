@@ -40,7 +40,7 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [Information](spec/information.md) | Draft. What goes on a screen, which part to choose, and how full it is |
 | [Alerts and states](spec/alerts.md) | Draft. When to raise an alert, and how to show what is not known |
 | [Interaction](spec/interaction.md) | Draft. Presses, dangerous actions and moving between screens |
-| [Accessibility](spec/accessibility.md) | Draft. Every limit in one table, with screen readers |
+| [Accessibility](spec/accessibility.md) | Draft. Three requirements, and every limit in one table |
 | [Sound](spec/sound.md) | Draft. What sounds mean and when they play |
 | [Conformance](spec/conformance.md) | Draft. Two levels, each with a checklist |
 | [A worked example](spec/example.md) | Draft. One screen, from a question to a drawing |

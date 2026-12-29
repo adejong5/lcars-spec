@@ -35,7 +35,7 @@ an image demonstrates a color, and a color does not need one.
 | **HSL** | Hue in degrees, saturation, lightness |
 | **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colors that look alike |
 | **RGB565** | The 16-bit value for embedded displays |
-| **Contrast** | The contrast ratio with black, rounded down. It is the same for black text on the color and for text in that color on black. Text needs 4.5 ([C8](../spec/color.md#c8-text-has-a-contrast-of-at-least-45-to-1)) |
+| **Contrast** | The contrast ratio with black, rounded down. It is the same for black text on the color and for text in that color on black. The text of a usable control needs 4.5 ([C8](../spec/color.md#c8-usable-controls-have-a-contrast-of-at-least-45-to-1)) |
 | **Seen in** | The ids of the [library images](../library/README.md) that show the color, each with where in the picture and the approximate value measured there. "Unsourced" means none is known |
 
 ## Adding a sighting

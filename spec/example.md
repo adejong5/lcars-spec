@@ -109,7 +109,7 @@ The screen has 68 blocks, pills, bars and lights, within the 50 to 90 of
 of the screen.
 
 A drawing can only show that it passes the *Look* level of [Conformance](conformance.md). A working
-version would also have to pass the *Console* checks, such as showing a press at once and naming every
-part for a screen reader.
+version would also have to pass the *Console* checks, such as showing a press at once and
+storing its names in normal case.
 
 The names, states and numbers are made up.
