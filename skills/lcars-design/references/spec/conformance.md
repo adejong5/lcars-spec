@@ -31,6 +31,23 @@ Except U5: its slider clicks at each step.*
 
 This is a statement by the maker. Nobody checks it or approves it.
 
+## Match percentage
+
+A design may also say how much of its level it meets, as a percentage:
+
+> checks passed ÷ checks that apply × 100, rounded down
+
+- **All the checks of the level count,** and each counts the same. For Console, that is the checks under
+  Look and Console together.
+- **A check that does not apply is left out.** Only a check whose condition is not true, such as those
+  on sound in a silent design, does not apply.
+- **A check that nobody looked at has not passed.**
+- **Only a design that passes every check is at 100%.** At less than that, the statement still names each
+  *must* that is broken. The percentage does not say how much a failed check matters.
+
+For example, a silent console leaves out the three checks on sound. If two of the other 45 fail, it
+passes 43 of 45, a 95% match. A project can show its percentage with a [badge](https://github.com/adejong5/lcars-spec/blob/main/badge/README.md).
+
 ## Look
 
 ### Shape
@@ -143,4 +160,4 @@ the difference:
 
 ## Standing
 
-The levels, and the way to state them, are this specification's own. They are **adopted**.
+The levels, the match percentage and the way to state them are this specification's own. They are **adopted**.
