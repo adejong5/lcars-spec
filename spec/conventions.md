@@ -5,9 +5,10 @@ the sources disagree. The words for the parts of a screen are in the [vocabulary
 
 ## What kind of document this is
 
-A guide, not a record of what was on screen. Its rules come from working LCARS applications,
-whose authors have already interpreted the look. The rules are not derived again from the
-shows. Images illustrate a rule, and a rule stands without one.
+A guide, not a record of what was on screen. Most of its rules come from working LCARS
+applications, whose authors have already interpreted the look, and those are not derived again
+from the shows. A rule can also come from the shows themselves. An image can illustrate any rule,
+and a rule stands without one.
 
 ## Where rules come from
 
@@ -23,6 +24,10 @@ are MIT licensed. The version read is given so that a rule can be checked.
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | HA-LCARS | `99fcf0b` | Color roles, theme names and typefaces |
 | [lcars for R](https://github.com/leonawicz/lcars) | R | `b8d76cf` | Any rule |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | CSS | `2885f10` | Any rule |
+
+The [shows and films](#which-productions-count) are a source too. A rule taken from one names the
+episode or film and the time. Its images and clips are cited, and their files stay out of this
+repository.
 
 These are not sources of rules:
 
@@ -54,7 +59,8 @@ Each rule has:
   after its rule is removed.
 - **The rule,** in one or two sentences.
 - **Why,** the reason. It lets a reader judge a case the rule did not foresee.
-- **From,** the sources that state it, by short name.
+- **From,** the sources that state or show it: an application by short name, or an episode or film
+  with the time.
 - **Standing,** from the table below.
 - **Shown in,** the ids of images in the [library](../library/README.md) that demonstrate it,
   once there are any. A rule with none is still a rule.
@@ -63,7 +69,7 @@ Each rule has:
 
 | Standing | Meaning |
 |---|---|
-| **Adopted** | A source states it and no other source contradicts it, or the maintainer has chosen it |
+| **Adopted** | A source states or shows it and no other source contradicts it, or the maintainer has chosen it |
 | **Proposed** | It combines sources or was written for this specification, and the maintainer has not confirmed it |
 | **Open** | The sources disagree and the maintainer has not chosen. Any wording given is a draft of one position |
 

@@ -3,8 +3,8 @@
 Stills and clips that demonstrate the rules of this specification: what each one is, where it
 comes from and what it shows. Colors, components, layouts and motion can cite entries here by id.
 
-The rules themselves come from existing MIT-licensed LCARS applications, not from these images.
-A rule stands without an image, and an image does not have to be measured to be useful. If one
+Most rules come from existing MIT-licensed LCARS applications. A rule can also come from an episode
+or film, as [Conventions](../spec/conventions.md#where-rules-come-from) explains. A rule stands without an image, and an image does not have to be measured to be useful. If one
 plainly contradicts a rule, note that beside the rule. The rule stays until it is decided otherwise.
 
 The images belong to the owners of the shows, so this repository describes and cites them and
