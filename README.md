@@ -34,6 +34,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 | [Color](spec/color.md) | Draft. Roles, states, contrast and alerts, and the roles in each theme |
 | [Motion](spec/motion.md) | Draft. Blinks, opening a screen, alerts and flash safety |
 | [Components](spec/components/README.md) | Draft. Seven frame parts, five controls and thirteen readouts, with drawings |
+| [Patterns](spec/patterns/README.md) | Draft. Eight arrangements of components, with drawings |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values. No example images yet |
 | Everything else | Not started |
@@ -57,8 +58,8 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | Work | Author | License | Used for |
 |---|---|---|---|
 | [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary |
-| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary, principles, geometry, spacing, typography, looks, motion, color, components |
-| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, principles, geometry, spacing, typography, looks, motion, color, components, theme colors |
+| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary, principles, geometry, spacing, typography, looks, motion, color, components, patterns |
+| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, principles, geometry, spacing, typography, looks, motion, color, components, patterns, theme colors |
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary, principles, typography, color, components |
 | [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary, principles, geometry, spacing, typography, looks, motion, color, components |
 | [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary, principles, geometry, spacing, typography, looks, motion, color, components |

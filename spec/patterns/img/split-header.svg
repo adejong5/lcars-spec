@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="An upper block that turns into a bar, a thin gap, and a lower block that turns out of the next bar. The title is beside the upper block">
+  <rect width="640" height="250" fill="#000"/>
+  <path transform="translate(20 118) scale(1 -1)" d="M0 98V65A65 65 0 0 1 65 0H250V22H162.5A32.5 32.5 0 0 0 130 54.5V98Z" fill="#FFCC66"/>
+  <rect x="276" y="96" width="200" height="22" fill="#FF9966"/>
+  <rect x="482" y="96" width="138" height="22" fill="#CC99CC"/>
+  <path transform="translate(20 124) scale(1 1)" d="M0 106V65A65 65 0 0 1 65 0H250V22H162.5A32.5 32.5 0 0 0 130 54.5V106Z" fill="#9999CC"/>
+  <rect x="276" y="124" width="90" height="22" fill="#CC99CC"/>
+  <rect x="372" y="124" width="248" height="22" fill="#FFCC66"/>
+  <text x="620" y="74" font-size="42" fill="#FF9900" text-anchor="end">BIOMEDICAL STATUS</text>
+  <text x="142" y="58" font-size="18" fill="#000" text-anchor="end">02-471</text>
+  <text x="142" y="218" font-size="18" fill="#000" text-anchor="end">14-306</text>
+  <text x="185" y="196" font-size="15" fill="#fff" text-anchor="start">CONTENT STARTS HERE, BELOW THE LOWER BAR</text>
+</svg>
