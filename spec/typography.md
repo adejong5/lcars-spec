@@ -135,17 +135,29 @@ in capitals.
 - **From:** the maintainer's choice. No source states it.
 - **Standing:** Adopted. The case of units was a [settled conflict](#settled-conflicts).
 
+### T10. Text in a bar is sized by its job
+
+| Text | Cap height | Where it sits |
+|---|---|---|
+| A heading: the title of a screen or section | About the full height of the bar | In a break in the bar, on black, with no bar color above or below it |
+| Large text on an elbow or bar | About 80% of the bar's height | On the bar's color, centered in its height |
+| A small label on an elbow or bar | About 60% of the bar's height | On the bar's color, centered in its height |
+
+- **Why:** a heading has to stand out from the frame. A small label belongs to the frame, and the
+  color around it keeps the bar whole.
+- **From:** LCARdS and Duotronic for the heading. Duotronic's draft for large text. An example in
+  LCARdS's documentation for the small label. Web's title, drawn on its bar, is a little under
+  half the bar's height.
+- **Standing:** Proposed. The split into three follows the maintainer's distinction between small
+  labels and large text or headings.
+
 ## Where the sources disagree
 
 Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. LCARdS's example uses 60%. Web's title is a little under half |
 | How many sizes | LCARdS uses three or four on a screen, with nothing between large and small. ESP32 has a scale of seven |
-
-A title that interrupts a bar, with black on either side of it, is a different case from text
-drawn on a bar. LCARdS and Duotronic both give it about the full height of the bar.
 
 ## Settled conflicts
 
