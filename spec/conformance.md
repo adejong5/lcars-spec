@@ -121,12 +121,10 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | Changing values and the steps of a slider are silent | [U5](sound.md#u5-dragging-hovering-and-changing-values-are-silent) |
 | ☐ | Nobody is meant to rely on the screen as a smoke alarm | [U6](sound.md#u6-an-alert-sounds-when-it-starts-and-then-lets-people-think) |
 
-### Keyboards and screen readers, if the implementation supports either
+### Screen readers, if there is one
 
 | | Check | Rule |
 |---|---|---|
-| ☐ | Every control works from a keyboard | [X1](accessibility.md#x1-every-control-works-from-a-keyboard) |
-| ☐ | The chosen control has an outline that can be seen | [X2](accessibility.md#x2-the-chosen-control-has-a-white-outline) |
 | ☐ | Every control and reading gives a screen reader its name, value and state, and decoration is hidden from it | [X3](accessibility.md#x3-a-screen-reader-gets-names-and-states-and-no-decoration) |
 
 ## After the checks

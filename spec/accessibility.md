@@ -1,8 +1,8 @@
 # Accessibility
 
 What a screen needs so that everyone can use it. Most of these rules live in other chapters, and
-are gathered here so that they can be checked in one pass. This chapter adds the rules for keyboards
-and screen readers.
+are gathered here so that they can be checked in one pass. This chapter adds the rules for screen
+readers.
 
 ## The rules in one place
 
@@ -20,34 +20,10 @@ and screen readers.
 
 An alert changes every color, so contrast must be checked in each alert as well as at rest.
 
-## Keyboards and screen readers
+## Screen readers
 
-Whether a screen has a keyboard or a screen reader is a detail of the implementation, and this
-specification does not require either. These rules apply only where the implementation supports one.
-
-### X1. Every control works from a keyboard
-
-Where a keyboard is supported, every control must be reachable and usable with it. The order should follow the screen:
-sidebar, quick controls, then the content from left to right and top to bottom. On a slider, the
-arrow keys move one step.
-
-- **Why:** some people cannot use a touch screen or a mouse.
-- **From:** LCARdS for the keys on a slider. [WCAG 2.2, success criterion
-  2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) for the rest. The order is this
-  specification's own.
-- **Standing:** Adopted.
-
-### X2. The chosen control has a white outline
-
-Where a keyboard is supported, the control that it is on must have an outline that can be seen against
-black and against its own color. A white line with a black gap inside it does both.
-
-- **Why:** without it, a keyboard user does not know where they are. The accent is already taken, as
-  it means *on*.
-- **From:** [WCAG 2.2, success criterion
-  2.4.7](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html) for the need. The shape is
-  this specification's own.
-- **Standing:** Adopted.
+Whether a screen has a screen reader is a detail of the implementation. These rules apply only where
+there is one. The ids X1 and X2 belonged to rules about keyboards, which were removed.
 
 ### X3. A screen reader gets names and states, and no decoration
 
