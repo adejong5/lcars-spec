@@ -86,9 +86,9 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | Term | How this spec uses it | Duotronic LCARS | LCARdS | HA-LCARS | Other sources |
 |---|---|---|---|---|---|
 | **Alert mode** | A state of the whole screen, such as red alert, that recolors it | alert mode | alert mode | red alert theme | Web: alert mode, red alert |
-| **Blink** | Repeated dimming to a reduced opacity, usually 0–40%, at around 0.5–1 Hz | blink | blink | – | Web: blink, as a hard on and off. ESP32: blinking indicator |
+| **Blink** | Repeated dimming to a reduced opacity, usually 0–40%, by a fade or a hard switch, at around 0.4–1 Hz | blink | blink | – | Web: blink, as a hard on and off. ESP32: blinking indicator |
 | **Strobe** | Repeated dimming to a reduced opacity, usually 0%, at around 5–10 Hz. Used on small parts only, never on a whole screen or a large red area | strobe | strobe | – | – |
-| **Pulse** | Repeated increase in brightness, optionally with a very small increase in size, at around 0.5–1 Hz | pulse | pulse | – | – |
+| **Pulse** | Repeated increase in brightness, optionally with a very small increase in size, at around 0.4–1 Hz | pulse | pulse | – | – |
 
 ## Where Duotronic LCARS and LCARdS differ
 
@@ -126,9 +126,3 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | Do name and label match LCARdS's fields? | Name does. LCARdS splits the secondary text into two fields, `state` and `label`, and both are labels here | LCARdS's `label` holds a code by default, and a code is already one of the things a label can carry |
 | Does one term cover level colors and state colors? | No. Each has its own term | A level grades a value and is fixed across themes. A state is on, off or unavailable and follows the theme |
 | Upper and lower, or top and bottom? | Upper and lower, for a frame's bars and elbows | Duotronic LCARS uses them. Its two elbows can sit one above the other near the top of a screen, where "bottom" would mislead |
-
-## Open questions
-
-- [ ] **Blink transition.** LCARdS fades between the two levels, and Duotronic LCARS's item
-      animations follow it. LCARS Web Design and Duotronic LCARS's component library switch
-      hard. Decide whether the spec requires one, or allows both.
