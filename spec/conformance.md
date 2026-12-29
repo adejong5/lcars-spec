@@ -121,7 +121,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | Changing values and the steps of a slider are silent | [U5](sound.md#u5-dragging-hovering-and-changing-values-are-silent) |
 | ☐ | Nobody is meant to rely on the screen as a smoke alarm | [U6](sound.md#u6-an-alert-sounds-when-it-starts-and-then-lets-people-think) |
 
-### Keyboards and screen readers, if the device has either
+### Keyboards and screen readers, if the implementation supports either
 
 | | Check | Rule |
 |---|---|---|

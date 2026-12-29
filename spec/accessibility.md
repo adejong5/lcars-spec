@@ -22,11 +22,12 @@ An alert changes every color, so contrast must be checked in each alert as well 
 
 ## Keyboards and screen readers
 
-These apply to any screen that runs on a device with either one.
+Whether a screen has a keyboard or a screen reader is a detail of the implementation, and this
+specification does not require either. These rules apply only where the implementation supports one.
 
 ### X1. Every control works from a keyboard
 
-Every control must be reachable and usable with a keyboard. The order should follow the screen:
+Where a keyboard is supported, every control must be reachable and usable with it. The order should follow the screen:
 sidebar, quick controls, then the content from left to right and top to bottom. On a slider, the
 arrow keys move one step.
 
@@ -38,8 +39,8 @@ arrow keys move one step.
 
 ### X2. The chosen control has a white outline
 
-The control that the keyboard is on must have an outline that can be seen against black and against
-its own color. A white line with a black gap inside it does both.
+Where a keyboard is supported, the control that it is on must have an outline that can be seen against
+black and against its own color. A white line with a black gap inside it does both.
 
 - **Why:** without it, a keyboard user does not know where they are. The accent is already taken, as
   it means *on*.
