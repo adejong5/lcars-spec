@@ -1,9 +1,10 @@
 # Badge
 
 A badge for a project's readme. It says that the project was tested against this specification, and how
-well it matches. There are two styles, and both of these are examples with made-up results.
+well it matches. There are two styles, and the whole of each is a
+link to this repository. Both of these are examples with made-up results.
 
-**Plaque,** with every detail and the address of this repository:
+**Plaque,** with every detail:
 
 [![Example plaque: 95% match with lcars-spec, 43 of 45 checks passed, Console level, 1 January 2027](plaque.svg)](https://github.com/adejong5/lcars-spec)
 

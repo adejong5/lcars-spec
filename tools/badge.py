@@ -73,8 +73,8 @@ def cap_right(x, y, end, h, color):
 
 
 def plaque(a):
-    """A small LCARS screen, with every detail and the address of the specification."""
-    width, height, edge, side, bar = 212, 147, 6, 40, 8
+    """A small LCARS screen, with every detail."""
+    width, height, edge, side, bar = 212, 134, 6, 40, 8
     right, bottom, inner, turn = width - edge, height - edge, edge + side, edge + side + 22
     design = f"{a.look}, {a.theme}"
     title = round(right - measure("LCARS spec test", 10) - 5)
@@ -82,8 +82,8 @@ def plaque(a):
         f'<path d="M{turn} {edge}V{edge + bar}H{inner + 10}A10 10 0 0 0 {inner} {edge + bar + 10}V44H{edge}V{edge + 20}'
         f'A20 20 0 0 1 {edge + 20} {edge}Z" fill="{FRAME}"/>',
         rect(edge, 46, side, 14, SECOND),
-        rect(edge, 62, side, 37, THIRD),
-        f'<path d="M{turn} {bottom}V{bottom - bar}H{inner + 10}A10 10 0 0 1 {inner} {bottom - bar - 10}V101H{edge}V{bottom - 20}'
+        rect(edge, 62, side, 24, THIRD),
+        f'<path d="M{turn} {bottom}V{bottom - bar}H{inner + 10}A10 10 0 0 1 {inner} {bottom - bar - 10}V88H{edge}V{bottom - 20}'
         f'A20 20 0 0 0 {edge + 20} {bottom}Z" fill="{FRAME}"/>',
         rect(turn + 2, edge, title - turn - 2, bar, SECOND),
         text("LCARS spec test", right, edge + 5, 10, FRAME),
@@ -93,7 +93,7 @@ def plaque(a):
         text("Match", right, 46.25, 7.5, SECOND),
     ]
     rows = [("Checks passed", f"{a.passed} of {a.applied}"), ("Level", a.level), ("Design", design),
-            ("Tested", a.date.isoformat()), ("Spec", REPOSITORY.removeprefix("https://"))]
+            ("Tested", a.date.isoformat())]
     for i, (name, value) in enumerate(rows):
         parts += [text(name, inner + 14, 63 + 13 * i, 7.5, SECOND, "start"), text(value, right, 63 + 13 * i, 7.5, DATA)]
     return width, height, 6, parts
