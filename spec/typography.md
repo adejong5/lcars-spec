@@ -148,8 +148,8 @@ in capitals.
 - **From:** LCARdS and Duotronic for the heading. Duotronic's draft for large text. An example in
   LCARdS's documentation for the small label. Web's title, drawn on its bar, is a little under
   half the bar's height.
-- **Standing:** Proposed. The split into three follows the maintainer's distinction between small
-  labels and large text or headings.
+- **Standing:** Adopted for large text, which was a [settled conflict](#settled-conflicts). The
+  sizes for headings and small labels are proposed.
 
 ## Where the sources disagree
 
@@ -166,3 +166,4 @@ Each of these is open until the maintainer chooses.
 | Which side text sits on | LCARdS and Duotronic put the title at the top right and right-align the text in blocks. R's titles are on the right by default. Web and ESP32 put the title at the left of the upper bar. ESP32 centers button text, and Web right-aligns or centers it | The right (T7) |
 | Text that does not fit | LCARdS shrinks it to 60% of its size, wraps it to two lines, then cuts it with an ellipsis. Duotronic's draft never shrinks it: it drops a word, abbreviates, then cuts it | Shorten it, never shrink it (T8) |
 | Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open | They keep their written case (T9) |
+| Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. An example in LCARdS's documentation uses 60%, for a small label. Web's title is a little under half | About 80% (T10) |
