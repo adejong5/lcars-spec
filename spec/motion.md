@@ -144,13 +144,14 @@ should not each flash. The frame may pulse, if all of it pulses together and as
 ### M11. Motion can be turned down
 
 Where a viewer or a device can ask for less motion, a screen must follow it. Parts that build up
-appear finished, gauges jump to their value, and scrolling, cascades and decoration stop. No
+appear finished, gauges jump to their value, and scrolling, cascades and decoration stop. Blinks,
+strobes and pulses stop too, unless the designer has marked one as essential, such as an alarm. No
 reading or state may be shown by motion alone.
 
 - **Why:** motion makes some people ill, and they ask for less of it for that reason.
 - **From:** LCARdS, Duotronic and Web.
-- **Standing:** Adopted, except the last sentence, which is proposed. What a blink does then is
-  [open](#where-the-sources-disagree).
+- **Standing:** Adopted, except the last sentence, which is proposed. What a blink does was a
+  [settled conflict](#settled-conflicts).
 
 ## What the sources use
 
@@ -172,7 +173,6 @@ Each of these is open until the maintainer chooses.
 | Topic | Positions |
 |---|---|
 | A pressed control | Web turns it bright. Duotronic darkens it to 80 to 85% |
-| Blinking with reduced motion | Web keeps its blinks, because they carry a state. LCARdS and Duotronic stop them, unless the designer has marked one as essential |
 
 ## Settled conflicts
 
@@ -184,3 +184,4 @@ The maintainer's choices, with the positions that were considered.
 | How fast a blink or pulse is | The vocabulary first said around 0.5 to 1 Hz. LCARdS's default is a little slower, at 0.42 Hz. Duotronic's slow class is 0.29 Hz. Web's fast one is 2 Hz | 0.4 to 1 Hz (M2, M4) |
 | Easing | Web moves everything at a constant speed and forbids easing. ESP32 slows its bars as they arrive. LCARdS and Duotronic ease their pulse | Either. The order and the times are what matter (M8) |
 | The frame in an alert | Web pulses the whole frame at 1 Hz. LCARdS changes the colors and lets the alert symbol move. Duotronic also moves only the symbol | The frame may pulse as one (M10) |
+| Blinking with reduced motion | Web keeps its blinks, because they carry a state. LCARdS and Duotronic stop them, unless the designer has marked one as essential | They stop, unless marked essential (M11) |
