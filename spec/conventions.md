@@ -75,6 +75,7 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | S | [Spacing](spacing.md): gaps and alignment |
 | K | [Looks](looks.md): how productions differ beyond color |
 | T | [Typography](typography.md): typeface, size and placement of text |
+| C | [Color](color.md): roles, states, contrast and alerts |
 | M | [Motion](motion.md): what may move, how fast and how far |
 
 A new chapter adds its letter here.

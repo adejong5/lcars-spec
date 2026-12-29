@@ -100,15 +100,14 @@ Long bars and sidebars should be split into pieces of different lengths.
 
 ### L4. Color is flat
 
-Frame parts and controls must be filled with one flat color, with no gradient, shadow, bevel
-or glow. A gauge may grade its fill along its scale, because there the change of color is the
-reading.
+Every part must be filled with flat color, with no gradient, shadow, bevel or glow. A gauge that
+shows levels uses separate flat blocks.
 
 - **Why:** the original panels were evenly lit film.
-- **From:** Duotronic, ESP32, Web. The gauge is Duotronic's pill gauge.
-- **Standing:** Adopted for frame parts and controls. The exception for a gauge is
-  [open](#where-the-sources-disagree). ESP32's guide asks for flat color, but its own engine
-  shades each elbow slightly from corner to corner.
+- **From:** Duotronic, ESP32, Web.
+- **Standing:** Adopted. Whether a gauge may blend its colors was a
+  [settled conflict](color.md#settled-conflicts). ESP32's guide asks for flat color, but its own
+  engine shades each elbow slightly from corner to corner.
 
 ### L5. Free ends are round, joined ends are square
 
@@ -153,11 +152,10 @@ the remaining space.
 
 ## Where the sources disagree
 
-Each of these is open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions | Affects |
 |---|---|---|
-| Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 
 Conflicts over sizes are in [Geometry](geometry.md#where-the-sources-disagree) and

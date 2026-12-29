@@ -4,7 +4,8 @@ One file per theme. Each lists the theme's colors by name, their values, and the
 images each color is seen in.
 
 The [vocabulary](../spec/vocabulary.md#color) calls such a list a palette, and a theme the
-assignment of its colors to roles. These files hold the colors only. No roles are assigned yet.
+assignment of its colors to roles. These files hold the colors only. The roles are in
+[Color](../spec/color.md#roles-in-each-theme).
 
 **No color here has been matched to a source image yet.** Every value was copied from another
 project's palette, and none of those projects says which image a color came from. "Seen in"
@@ -33,6 +34,7 @@ color does not need one.
 | **HSL** | Hue in degrees, saturation, lightness |
 | **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colors that look alike |
 | **RGB565** | The 16-bit value for embedded displays |
+| **Contrast** | The contrast ratio with black, rounded down. It is the same for black text on the color and for text in that color on black. Text needs 4.5 ([C8](../spec/color.md#c8-text-has-a-contrast-of-at-least-45-to-1)) |
 | **Seen in** | The ids of the [source images](source-images.md) that show the color, each with where in the picture and the approximate value measured there. "Unsourced" means none is known |
 
 ## Adding a sighting
