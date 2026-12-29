@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A bezel in three pieces around two groups of pills">
+  <rect width="640" height="300" fill="#000"/>
+  <path transform="translate(20 20) scale(1 1)" d="M0 78V38A38 38 0 0 1 38 0H440V14H70A24 24 0 0 0 46 38V78Z" fill="#CC99CC"/>
+  <rect x="20" y="104" width="46" height="76" fill="#CC99CC"/>
+  <path transform="translate(20 264) scale(1 -1)" d="M0 78V38A38 38 0 0 1 38 0H440V14H70A24 24 0 0 0 46 38V78Z" fill="#CC99CC"/>
+  <text x="84" y="72" font-size="26" fill="#CC99CC" text-anchor="start">EXTERIOR LIGHTS</text>
+  <rect x="84" y="120" width="170" height="44" rx="22" fill="#FF9900"/><text x="232.0" y="155" font-size="17" fill="#000" text-anchor="end">BOW</text>
+  <rect x="262" y="120" width="170" height="44" rx="22" fill="#664C66"/><text x="410.0" y="155" font-size="17" fill="#fff" text-anchor="end">STERN</text>
+  <rect x="84" y="194" width="170" height="44" rx="22" fill="#FF9900"/><text x="232.0" y="229" font-size="17" fill="#000" text-anchor="end">PORT</text>
+  <rect x="262" y="194" width="170" height="44" rx="22" fill="#FF9900"/><text x="410.0" y="229" font-size="17" fill="#000" text-anchor="end">STARBOARD</text>
+  <path d="M470 60H496" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="504" y="66" font-size="15" fill="#fff" text-anchor="start">TOP PIECE</text>
+  <path d="M440 142H496" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="504" y="148" font-size="15" fill="#fff" text-anchor="start">MIDDLE PIECE</text>
+  <path d="M470 225H496" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="504" y="231" font-size="15" fill="#fff" text-anchor="start">BOTTOM PIECE</text>
+</svg>

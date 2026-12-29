@@ -47,6 +47,7 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [Tokens](tokens/README.md) | Draft. The colors, proportions and times as files a program can read |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values, six colors matched to an image |
+| [Design skill](skills/lcars-design/README.md) | First version. Lets an AI agent design and review screens with this specification |
 | [Library](library/README.md) | Four images from *The Next Generation*, described and measured. More are wanted |
 
 ## Feedback
@@ -71,7 +72,8 @@ AGENTS.md            rules for AI agents working here
 spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
 tokens/              colors, proportions and times, in the Design Tokens format
-tools/               the scripts that write the tables, check the links and find images to recheck
+tools/               the scripts that write the tables and the skill's copy, check the links and find images to recheck
+skills/              a skill for AI agents, with a copy of the specification
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```

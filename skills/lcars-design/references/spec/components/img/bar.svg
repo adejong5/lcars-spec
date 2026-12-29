@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Two bars. One has a round cap at its free end. One runs off the edge of the screen and ends square">
+  <rect width="640" height="170" fill="#000"/>
+  <path transform="translate(20 20) scale(1 1)" d="M0 80V35A35 35 0 0 1 35 0H130V24H87.5A17.5 17.5 0 0 0 70 41.5V80Z" fill="#FFCC66"/>
+  <path d="M156 20H414A12 12 0 0 1 414 44H156Z" fill="#FF9966"/>
+  <text x="438" y="38" font-size="15" fill="#fff" text-anchor="start">FREE END: ROUND CAP</text>
+  <rect x="156" y="80" width="484" height="24" fill="#CC99CC"/>
+  <text x="632" y="130" font-size="15" fill="#fff" text-anchor="end">SCREEN EDGE: SQUARE END</text>
+</svg>

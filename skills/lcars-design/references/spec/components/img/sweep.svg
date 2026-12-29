@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A display sweep, open on the right, beside a pair of facing sweeps">
+  <rect width="640" height="290" fill="#000"/>
+  <path transform="translate(20 20) scale(1 1)" d="M0 115V35A35 35 0 0 1 35 0H280V16H87.5A17.5 17.5 0 0 0 70 33.5V115Z" fill="#FFCC66"/>
+  <path transform="translate(20 250) scale(1 -1)" d="M0 115V35A35 35 0 0 1 35 0H280V16H87.5A17.5 17.5 0 0 0 70 33.5V115Z" fill="#FFCC66"/>
+  <text x="195" y="142" font-size="17" fill="#fff" text-anchor="middle">MAIN DISPLAY</text>
+  <path transform="translate(340 20) scale(1 1)" d="M0 130V30A30 30 0 0 1 30 0H136V16H75A15 15 0 0 0 60 31V130Z" fill="#FF9966"/>
+  <path transform="translate(620 20) scale(-1 1)" d="M0 130V30A30 30 0 0 1 30 0H136V16H75A15 15 0 0 0 60 31V130Z" fill="#CC99CC"/>
+  <text x="480" y="92" font-size="28" fill="#FF9900" text-anchor="middle">TITLE</text>
+  <text x="160" y="278" font-size="15" fill="#fff" text-anchor="middle">DISPLAY SWEEP</text>
+  <text x="480" y="278" font-size="15" fill="#fff" text-anchor="middle">FACING SWEEPS</text>
+</svg>

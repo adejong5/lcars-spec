@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A sidebar between two elbows. Named blocks are controls, and coded blocks are filler. The last block takes the space left over">
+  <rect width="640" height="370" fill="#000"/>
+  <path transform="translate(20 20) scale(1 1)" d="M0 70V55A55 55 0 0 1 55 0H260V20H137.5A27.5 27.5 0 0 0 110 47.5V70Z" fill="#FFCC66"/>
+  <rect x="20" y="96" width="110" height="34" fill="#FF9900"/>
+  <rect x="20" y="136" width="110" height="34" fill="#CC99CC"/>
+  <rect x="20" y="176" width="110" height="34" fill="#CC99CC"/>
+  <rect x="20" y="216" width="110" height="22" fill="#9999CC"/>
+  <rect x="20" y="244" width="110" height="40" fill="#FF9966"/>
+  <path transform="translate(20 350) scale(1 -1)" d="M0 60V55A55 55 0 0 1 55 0H260V20H137.5A27.5 27.5 0 0 0 110 47.5V60Z" fill="#FFCC66"/>
+  <text x="122" y="124" font-size="18" fill="#000" text-anchor="end">BRIDGE</text>
+  <text x="122" y="164" font-size="18" fill="#000" text-anchor="end">SCIENCE</text>
+  <text x="122" y="204" font-size="18" fill="#000" text-anchor="end">SICKBAY</text>
+  <text x="122" y="232" font-size="13" fill="#000" text-anchor="end">04-118</text>
+  <text x="122" y="279" font-size="13" fill="#000" text-anchor="end">07-365</text>
+  <path d="M140 113H186" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="194" y="119" font-size="15" fill="#fff" text-anchor="start">CURRENT SCREEN: ACCENT</text>
+  <path d="M140 153H186" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="194" y="159" font-size="15" fill="#fff" text-anchor="start">NAMED BLOCK: A CONTROL</text>
+  <path d="M140 227H186" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="194" y="233" font-size="15" fill="#fff" text-anchor="start">CODE ONLY: FILLER</text>
+  <path d="M140 264H186" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="194" y="270" font-size="15" fill="#fff" text-anchor="start">TAKES THE SPACE LEFT OVER</text>
+</svg>

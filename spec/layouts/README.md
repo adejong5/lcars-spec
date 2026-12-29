@@ -17,7 +17,7 @@ Arrangements of a whole screen, one page each. Choose a layout by the question t
 | What do the measurements show? | [Data screen](data-screen.md) |
 | Who, what or when? | [List](list.md) |
 | How do the two sides compare? | [Wings](wings.md) |
-| Which of these needs me? |
+| Which of these needs me? | [Tile wall](tile-wall.md) |
 | How is the system I choose? | [Switchable display](switchable-display.md) |
 
 If none fits, start from the standard layout. Any layout can be drawn in either look.

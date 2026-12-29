@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A bar split into four segments of different lengths, each with a small code">
+  <rect width="640" height="120" fill="#000"/>
+  <path transform="translate(20 30) scale(1 1)" d="M0 70V35A35 35 0 0 1 35 0H120V30H87.5A17.5 17.5 0 0 0 70 47.5V70Z" fill="#FFCC66"/>
+  <rect x="146" y="30" width="220" height="30" fill="#FF9966"/>
+  <rect x="372" y="30" width="40" height="30" fill="#FF9900"/>
+  <rect x="418" y="30" width="130" height="30" fill="#CC99CC"/>
+  <path d="M554 30H605A15 15 0 0 1 605 60H554Z" fill="#9999CC"/>
+  <text x="358" y="52" font-size="18" fill="#000" text-anchor="end">47-1701</text>
+  <text x="540" y="52" font-size="18" fill="#000" text-anchor="end">13-650</text>
+</svg>

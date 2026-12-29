@@ -9,6 +9,6 @@
 - [ ] It has no clips, sounds or logos from the shows. Citing an episode or film as a source is fine.
 - [ ] It has nothing from TheLCARS.com's template: no HTML, CSS, scripts, images or sounds, changed or not.
 - [ ] If it changes a rule, I looked again at the [library images linked to it](https://github.com/adejong5/lcars-spec/blob/main/spec/conventions.md#when-a-rule-changes).
-- [ ] `python3 tools/tables.py --check` and `python3 tools/reviews.py` print nothing.
+- [ ] `python3 tools/tables.py --check`, `python3 tools/skill.py --check` and `python3 tools/reviews.py` print nothing.
 
 [Contributing](https://github.com/adejong5/lcars-spec/blob/main/CONTRIBUTING.md) explains each of these.

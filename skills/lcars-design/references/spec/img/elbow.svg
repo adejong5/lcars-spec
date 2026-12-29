@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Antonio, 'Arial Narrow', sans-serif" font-size="17" role="img" aria-label="An upper left elbow with its bar width, bar height, outer curve, inner curve, gap and cap marked">
+  <rect width="640" height="360" fill="#000"/>
+  <!-- bar width 160, bar height 40, outer curve 80, inner curve 40 -->
+  <path d="M120 300V150A80 80 0 0 1 200 70H400V110H320A40 40 0 0 0 280 150V300Z" fill="#f90"/>
+  <path d="M408 70H540A20 20 0 0 1 540 110H408Z" fill="#c9c"/>
+  <g stroke="#fff" stroke-width="1.5" fill="none">
+    <path d="M120 322H280M120 316V328M280 316V328"/>
+    <path d="M585 70V110M579 70H591M579 110H591"/>
+    <path d="M200 150L143.400 93.400M320 150L291.700 121.700" stroke-dasharray="4 3"/>
+    <path d="M404 62V44"/>
+    <path d="M553 62V44"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="200" cy="150" r="3"/><circle cx="320" cy="150" r="3"/>
+    <text x="200" y="348" text-anchor="middle">BAR WIDTH</text>
+    <text x="579" y="134" text-anchor="middle">BAR HEIGHT</text>
+    <text x="150" y="58" text-anchor="middle">OUTER CURVE</text>
+    <text x="332" y="156">INNER CURVE</text>
+    <text x="404" y="38" text-anchor="middle">GAP</text>
+    <text x="553" y="38" text-anchor="middle">CAP</text>
+    <text x="440" y="250" text-anchor="middle">CONTENT AREA</text>
+  </g>
+</svg>

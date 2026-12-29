@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 245" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Three level meters. The lit segments run from blue through gold to red with height">
+  <rect width="640" height="245" fill="#000"/>
+  <rect x="60" y="196" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="60" y="181" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="60" y="166" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="60" y="151" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="60" y="136" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="60" y="121" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="60" y="106" width="44" height="11" rx="5.5" fill="#FFAA00"/>
+  <rect x="60" y="91" width="44" height="11" rx="5.5" fill="#FFAA00"/>
+  <rect x="60" y="76" width="44" height="11" rx="5.5" fill="#FFAA00"/>
+  <rect x="60" y="61" width="44" height="11" rx="5.5" fill="#FF2200"/>
+  <rect x="60" y="46" width="44" height="11" rx="5.5" fill="#FF2200"/>
+  <rect x="60" y="31" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <text x="82" y="230" font-size="16" fill="#fff" text-anchor="middle">PORT</text>
+  <rect x="150" y="196" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="150" y="181" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="150" y="166" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="150" y="151" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="150" y="136" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="150" y="121" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="150" y="106" width="44" height="11" rx="5.5" fill="#FFAA00"/>
+  <rect x="150" y="91" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="150" y="76" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="150" y="61" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="150" y="46" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="150" y="31" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <text x="172" y="230" font-size="16" fill="#fff" text-anchor="middle">STBD</text>
+  <rect x="240" y="196" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="240" y="181" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="240" y="166" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="240" y="151" width="44" height="11" rx="5.5" fill="#99CCFF"/>
+  <rect x="240" y="136" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="121" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="106" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="91" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="76" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="61" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="46" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <rect x="240" y="31" width="44" height="11" rx="5.5" fill="#1A1A1A"/>
+  <text x="262" y="230" font-size="16" fill="#fff" text-anchor="middle">AUX</text>
+  <path d="M330 40H370" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="378" y="46" font-size="15" fill="#fff" text-anchor="start">HIGH</text>
+  <path d="M330 90H370" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="378" y="96" font-size="15" fill="#fff" text-anchor="start">MEDIUM</text>
+  <path d="M330 165H370" stroke="#fff" stroke-width="1.5" fill="none"/>
+  <text x="378" y="171" font-size="15" fill="#fff" text-anchor="start">LOW</text>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "$description": "TNG 2369. Credits and notes are in themes/tng-2369.md.",
+  "color": {
+    "$type": "color",
+    "blue-bell": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6,
+          0.6,
+          0.8
+        ],
+        "hex": "#9999CC"
+      }
+    },
+    "melrose": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6,
+          0.6,
+          1.0
+        ],
+        "hex": "#9999FF"
+      }
+    },
+    "lilac": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.6,
+          0.8
+        ],
+        "hex": "#CC99CC"
+      }
+    },
+    "hopbush": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.4,
+          0.6
+        ],
+        "hex": "#CC6699"
+      }
+    },
+    "chestnut-rose": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.4,
+          0.4
+        ],
+        "hex": "#CC6666"
+      }
+    },
+    "orange-peel": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.6,
+          0.4
+        ],
+        "hex": "#FF9966"
+      }
+    },
+    "atomic-tangerine": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.6,
+          0.0
+        ],
+        "hex": "#FF9900"
+      }
+    },
+    "golden-tanoi": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.8,
+          0.4
+        ],
+        "hex": "#FFCC66"
+      }
+    }
+  },
+  "role": {
+    "$type": "color",
+    "$description": "The roles of C1. On is the accent. Off and unavailable are darker shades of the frame, and are left to the design.",
+    "frame": {
+      "$value": "{color.golden-tanoi}"
+    },
+    "second-frame-1": {
+      "$value": "{color.orange-peel}"
+    },
+    "second-frame-2": {
+      "$value": "{color.lilac}"
+    },
+    "second-frame-3": {
+      "$value": "{color.hopbush}"
+    },
+    "accent": {
+      "$value": "{color.atomic-tangerine}"
+    },
+    "data": {
+      "$value": "{color.melrose}"
+    },
+    "text": {
+      "$value": "{color.atomic-tangerine}"
+    }
+  }
+}
