@@ -24,12 +24,11 @@ worked out from those two.
 
 ### G2. The outer curve is about half the bar width
 
-An elbow's outer curve should have a radius of half its bar width. Up to two thirds is usual. The
-curve may be circular, or elliptical and wider than it is tall. The ratio of an elliptical curve
-is measured across its width.
+An elbow's outer curve should have a radius of half its bar width. Up to two thirds is usual.
+Both of an elbow's curves must be circular, not elliptical.
 
 - **Why:** the corner then sweeps through the vertical part and does not read as a rounded box.
-- **From:** LCARdS and CSS for half. Web for just under half. Duotronic for up to two thirds.
+- **From:** LCARdS and CSS for half. Web for just under half, across the width of its elliptical curve. Duotronic for up to two thirds.
 - **Standing:** Proposed, as a range that covers the four. The shape of the curve was a
   [settled conflict](#settled-conflicts).
 
@@ -110,4 +109,4 @@ classic ones thick frames. They can be settled in the looks chapter.
 
 | Topic | Positions | Choice |
 |---|---|---|
-| Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones | Both are allowed (G2) |
+| Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones | Circular only (G2) |
