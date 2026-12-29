@@ -1,8 +1,8 @@
 ---
 name: lcars-design
 description: Design or review a Star Trek LCARS screen, for any toolkit. Use when someone wants an LCARS screen, dashboard, panel, console or set of screens planned, designed, drawn, converted from an existing screen, fitted to a display, or checked, or asks which LCARS layout, part, theme, color or size to use. It gives a design and a drawing, not code for one toolkit.
-license: MIT, except the material credited to others in references/
-compatibility: Agent Skills format (agentskills.io). The measuring script needs Python 3 and nothing else.
+license: MIT, except the material credited to others in references/, and the typeface in assets/ (SIL Open Font License 1.1)
+compatibility: Agent Skills format (agentskills.io). The scripts need Python 3 and nothing else.
 ---
 
 # LCARS screen design
@@ -98,7 +98,8 @@ whether it asks first (N2). For the screen: which events raise an alert, and whi
 ### 8. Draw it and check it
 
 1. Draw it as an SVG, as [Drawing](#drawing) says.
-2. Turn the SVG into a picture, with any tool you have, and **look at it**. Compare it with the layout's
+2. Put the typeface in the file, with `python3 scripts/embed_font.py screen.svg`. Then turn the SVG into a
+   picture, with any tool you have, and **look at it**. Compare it with the layout's
    drawing. If you cannot make a picture, say that nobody has looked at the drawing yet.
 3. Measure it, as [Measuring](#measuring) says.
 4. Go through `spec/conformance.md`. Fix what fails, and look again.
@@ -147,8 +148,10 @@ what works too, briefly. Change the design only if the user asks.
 
 - Set the `viewBox` to the display's size in pixels. Draw a black `rect` over the whole of it first.
 - Use only flat fills, with colors written in the drawing: no classes, gradients or outside files.
+- Never hand over a drawing without the typeface in it. Most devices do not have Antonio, and their own
+  typeface is wider, which breaks T2. `scripts/embed_font.py` adds it, and the text stays text.
 - Set text in `font-family="Antonio, 'Arial Narrow', sans-serif"`. The font size is the cap height divided
-  by 0.859 (T1). To center capitals in a part, put the baseline at its middle plus half the cap height.
+  by 0.859 (T1). Use the normal weight, the only one that is embedded. To center capitals in a part, put the baseline at its middle plus half the cap height.
 - An upper left elbow with its corner at 0,0, where `W` is the bar width, `H` the bar height, `R` the
   outer curve, `r` the inner curve, `L` its length and `D` its depth. Work out each value:
 

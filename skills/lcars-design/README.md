@@ -20,6 +20,8 @@ your agent looks for skills. For Claude Code that is `~/.claude/skills/`, or `.c
 |---|---|
 | `SKILL.md` | The steps for each job |
 | `scripts/measure.py` | Measures contrast, sizes and part counts in an SVG drawing |
+| `scripts/embed_font.py` | Puts the typeface Antonio inside an SVG drawing, so that it looks the same everywhere |
+| `assets/` | A cut-down copy of [Antonio](https://github.com/googlefonts/antonioFont), and its [license](assets/antonio-OFL.txt) |
 | `references/` | A copy of the specification, themes and tokens. Do not edit it: change the original, and run `python3 tools/skill.py` |
 
 The credits in each reference file go with the copy. See the [attributions](https://github.com/adejong5/lcars-spec#attributions).
