@@ -126,7 +126,7 @@ need white text and must not be used for text on black:
 ### C9. An alert recolors the whole theme
 
 During an alert, the frame, the second frame colors, the accent and the data colors should all
-move to the alert's color family. They should stay different shades, so that the parts can still
+move to the alert's color, as [C10](#c10-there-are-five-alerts) describes. They should stay different shades, so that the parts can still
 be told apart. Level colors shift too, so a gauge depends on [C7](#c7-color-is-never-the-only-sign)
 during an alert. Text must still meet [C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
 
@@ -134,6 +134,22 @@ during an alert. Text must still meet [C8](#c8-text-has-a-contrast-of-at-least-4
   view.
 - **From:** LCARdS, whose method Duotronic uses. ESP32's red alert theme. HA-LCARS's alert themes.
 - **Standing:** Adopted. How much changes was a [settled conflict](#settled-conflicts).
+
+### C10. There are five alerts
+
+A design must have all five alerts below, and a normal state to return to.
+
+| Alert | What the colors do |
+|---|---|
+| **Red** | Move toward red, stronger and slightly darker |
+| **Yellow** | Move toward amber, stronger |
+| **Blue** | Move toward deep blue, stronger |
+| **Gray** | Lose all color |
+| **Black** | Lose all color and become much darker, with more contrast so that text can still be read |
+
+- **Why:** a viewer who learns the alerts on one screen can read them on any other.
+- **From:** LCARdS, which Duotronic follows. LCARdS calls the normal state green alert.
+- **Standing:** Adopted. The number of alerts was a [settled conflict](#settled-conflicts).
 
 ## Roles in each theme
 
@@ -170,7 +186,6 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red |
 | Graded gauges | Duotronic's pill gauge blends its fill from cool to alert. Web forbids gradients everywhere |
 
 ## Settled conflicts
@@ -181,3 +196,4 @@ The maintainer's choices, with the positions that were considered.
 |---|---|---|
 | What a color family means | ESP32 fixes it by job: warm for the frame, blue for data, purple for the accent. Web fixes it by department, such as gold for command and blue for science. LCARdS, HA-LCARS and Duotronic let each theme choose | Each theme chooses (C3) |
 | What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest | Every color shifts (C9) |
+| Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red | All five (C10) |
