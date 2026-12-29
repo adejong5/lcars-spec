@@ -2,17 +2,6 @@
 
 An unofficial, implementation-agnostic specification of the LCARS design language
 
-## Disclaimer
-
-This project is a non-commercial fan production. Star Trek and all related
-marks, logos, and characters are solely owned by CBS Studios Inc. This fan
-production is not endorsed by, sponsored by, nor affiliated with CBS,
-Paramount Pictures, or any other Star Trek franchise.
-
-No commercial exhibition or distribution is permitted. No alleged independent
-rights will be asserted against CBS or Paramount Pictures. This work is
-intended for personal and recreational use only.
-
 ## What this is
 
 A written specification of the LCARS look and of how to design working screens in it,
@@ -48,12 +37,6 @@ themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```
 
-## Relation to Duotronic LCARS
-
-[Duotronic LCARS](https://github.com/adejong5/dlcars) is one implementation. Its design
-docs are surveyed here like any other source. Rules that are about LCARS belong in this
-repository; rules that are about Duotronic LCARS's components and site file stay there.
-
 ## Attributions
 
 This specification builds on the work of other projects. Their terms and ideas are
@@ -72,6 +55,17 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 
 If the rulebook's author chooses different terms, or declines, the material drawn from it
 will be changed to match or removed.
+
+## Disclaimer
+
+This project is a non-commercial fan production. Star Trek and all related
+marks, logos, and characters are solely owned by CBS Studios Inc. This fan
+production is not endorsed by, sponsored by, nor affiliated with CBS,
+Paramount Pictures, or any other Star Trek franchise.
+
+No commercial exhibition or distribution is permitted. No alleged independent
+rights will be asserted against CBS or Paramount Pictures. This work is
+intended for personal and recreational use only.
 
 ## License
 
