@@ -127,5 +127,10 @@ These answers are proposed until the maintainer confirms them.
 | Are a sweep and an elbow the same thing? | No. A sweep is the whole band, and an elbow is one turn in it | LCARdS's display sweep runs along the top, down the side and back along the bottom, so one sweep can hold two elbows |
 | Do name and label match LCARdS's fields? | Name does. LCARdS splits the secondary text into two fields, `state` and `label`, and both are labels here | LCARdS's `label` holds a code by default, and a code is already one of the things a label can carry |
 | Does one term cover level colors and state colors? | No. Each has its own term | A level grades a value and is fixed across themes. A state is on, off or unavailable and follows the theme |
-| Does a blink switch or fade? | Either. A fade is the usual form | LCARdS fades, and Duotronic LCARS's item animations follow it. LCARS Web Design and Duotronic LCARS's component library switch hard. Depth and rate define a blink, not the transition |
 | Upper and lower, or top and bottom? | Upper and lower, for a frame's bars and elbows | Duotronic LCARS uses them. Its two elbows can sit one above the other near the top of a screen, where "bottom" would mislead |
+
+## Open questions
+
+- [ ] **Blink transition.** LCARdS fades between the two levels, and Duotronic LCARS's item
+      animations follow it. LCARS Web Design and Duotronic LCARS's component library switch
+      hard. Decide whether the spec requires one, or allows both.

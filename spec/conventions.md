@@ -23,7 +23,7 @@ are MIT licensed. The version read is given so that a rule can be checked.
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | HA-LCARS | `99fcf0b` | Color roles and theme names |
 | [lcars for R](https://github.com/leonawicz/lcars) | R | `b8d76cf` | Any rule |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | CSS | `2885f10` | Any rule |
-| [Modern LCARS](https://github.com/DarrellBest/modern-lcars) | Modern | `1f70553` | Support only. It redesigns the look on purpose, and it states MIT in its package file without a license file |
+| [Modern LCARS](https://github.com/DarrellBest/modern-lcars) | Modern | `1f70553` | Any rule. It redesigns the look on purpose, so whether it counts is open. It states MIT in its package file, without a license file |
 
 These are not sources of rules:
 
@@ -38,20 +38,13 @@ the same sites.
 
 ## When sources disagree
 
-Work down this list and stop at the first line that settles it.
+No source outranks another. The maintainer decides each conflict.
 
-1. If LCARdS and Duotronic agree, that is the rule.
-2. If they differ on **how a screen looks**, LCARdS wins. Its guide reports an analysis of
-   hundreds of LCARS screens.
-3. If they differ on **how a screen is used**, Duotronic wins. It has the clearest rules for
-   telling a control from a readout.
-4. If only one of them covers the topic, it wins.
-5. If neither does, the position most of the other sources take is the rule.
+- Until then the point is **open**, and the chapter lists each source's position.
+- Where only part of a rule is in conflict, that part is open and the rest stands.
+- The choice is recorded in the chapter, beside the positions that were not taken.
 
-Every disagreement is listed in the chapter it affects, with the position chosen. An
-application that takes another position is not wrong. It differs from this specification there.
-
-This order is **proposed**, and so is each choice made with it.
+An application that takes another position is not wrong. It differs from this specification there.
 
 ## How a rule is written
 
@@ -68,9 +61,9 @@ Each rule has:
 
 | Standing | Meaning |
 |---|---|
-| **Adopted** | A source states it, and no source used for that topic contradicts it |
-| **Proposed** | It settles a disagreement, combines sources or was written for this specification, and the maintainer has not confirmed it |
-| **Open** | A question, with no rule yet |
+| **Adopted** | A source states it and no other source contradicts it, or the maintainer has chosen it |
+| **Proposed** | It combines sources or was written for this specification, and the maintainer has not confirmed it |
+| **Open** | The sources disagree and the maintainer has not chosen. Any wording given is a draft of one position |
 
 A proposed rule becomes adopted when the maintainer confirms it.
 

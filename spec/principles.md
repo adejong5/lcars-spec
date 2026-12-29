@@ -19,9 +19,9 @@ readout or a decorative part must never be drawn as a control.
 - **Why:** a viewer has to know what can be touched before touching it. A button that does
   nothing misleads.
 - **From:** Duotronic. Web goes further, and removes any part without a function.
-- **Standing:** Proposed. See [decoration](#where-the-sources-disagree). Duotronic also shows
-  sensor states in pills, so shape alone does not tell the two apart. What does is left to the
-  components chapters.
+- **Standing:** Adopted. Whether decorative parts are allowed at all is
+  [open](#where-the-sources-disagree). Duotronic also shows sensor states in pills, so shape
+  alone does not tell the two apart. What does is left to the components chapters.
 
 ### P2. A screen can be read from where it is used
 
@@ -55,7 +55,7 @@ should mark a condition that needs attention.
 
 - **Why:** the eye goes to whatever moves. If everything moves, nothing stands out.
 - **From:** LCARdS, which finds about a twentieth of a screen moving at a time. Duotronic.
-- **Standing:** Adopted.
+- **Standing:** Open, because [Modern](#where-the-sources-disagree) keeps everything moving.
 
 ### P5. One screen does one job
 
@@ -85,7 +85,8 @@ vertical one with a curved outer and inner corner.
 
 - **Why:** the elbow is the signature shape of the style.
 - **From:** LCARdS, Duotronic, ESP32, Web, Modern.
-- **Standing:** Proposed. See [handheld screens](#where-the-sources-disagree).
+- **Standing:** Adopted, except on [handheld screens](#where-the-sources-disagree), where it is
+  open.
 
 ### L3. Black gaps part the pieces
 
@@ -104,8 +105,8 @@ reading.
 
 - **Why:** the original panels were evenly lit film.
 - **From:** Duotronic, ESP32, Web. The gauge is Duotronic's pill gauge.
-- **Standing:** Proposed. Modern LCARS differs on purpose, and the gauge is an exception that
-  only Duotronic makes.
+- **Standing:** Open, because [Modern](#where-the-sources-disagree) uses gradients and glow. The
+  gauge is an exception that only Duotronic makes.
 
 ### L5. Free ends are round, joined ends are square
 
@@ -126,7 +127,8 @@ running text may use mixed case.
   of the look.
 - **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R and Modern for
   the exception.
-- **Standing:** Proposed, because ESP32 and Web allow no exception. Units such as mW and kWh
+- **Standing:** Adopted for the condensed face and for capitals on names, labels and titles.
+  Mixed case for long text is [open](#where-the-sources-disagree). Units such as mW and kWh
   are left to the typography chapter.
 
 ### L7. Colors come from one named palette
@@ -150,17 +152,17 @@ the remaining space.
 
 ## Where the sources disagree
 
-Each choice follows the order in
-[Conventions](conventions.md#when-sources-disagree), and is proposed until confirmed.
+Each of these is open until the maintainer chooses.
 
-| Topic | Positions | This specification |
+| Topic | Positions | Affects |
 |---|---|---|
-| Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | Allowed, as long as it never looks like a control (P1) |
-| Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | The elbow stays (L2) |
-| Movement at rest | Modern keeps everything gently moving. LCARdS and Duotronic keep a screen mostly still | Mostly still (P4) |
-| Flat color | Modern uses glass, glow and gradients. Duotronic, ESP32 and Web forbid them on the frame | Flat (L4) |
-| Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | No rule. Both are allowed |
-| Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | No rule here. It depends on the look |
+| Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | P1 |
+| Movement at rest | Modern keeps everything gently moving. LCARdS and Duotronic keep a screen mostly still | P4 |
+| Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | L2 |
+| Flat color | Modern uses glass, glow and gradients. Duotronic, ESP32 and Web forbid them on the frame | L4 |
+| Long text | ESP32 and Web put all text in capitals. R and Modern allow mixed case where it reads better | L6 |
+| Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
+| Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | The looks chapter |
 
-Left to later chapters: one gap size or several, circular or elliptical elbow curves, and hard
-or eased motion.
+Also in conflict, and left to the chapters that cover them: one gap size or several, circular
+or elliptical elbow curves, and hard or eased motion.
