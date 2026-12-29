@@ -1,0 +1,288 @@
+{
+  "$description": "Values that are the same in every theme. Each description starts with the id of its rule.",
+  "color": {
+    "$type": "color",
+    "background": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hex": "#000000"
+      },
+      "$description": "L1. The background of every screen"
+    },
+    "level": {
+      "cool": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.8,
+            1.0
+          ],
+          "hex": "#99CCFF"
+        },
+        "$description": "C6. A low or normal value"
+      },
+      "warm": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.6667,
+            0.0
+          ],
+          "hex": "#FFAA00"
+        },
+        "$description": "C6. A value that is getting high"
+      },
+      "alert": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.1333,
+            0.0
+          ],
+          "hex": "#FF2200"
+        },
+        "$description": "C6. A value past its limit"
+      }
+    }
+  },
+  "ratio": {
+    "$type": "number",
+    "elbow": {
+      "bar-width-min": {
+        "$value": 2,
+        "$description": "G9. Least bar width, as a multiple of the bar height"
+      },
+      "bar-width-max": {
+        "$value": 9,
+        "$description": "G9. Greatest bar width, as a multiple of the bar height"
+      },
+      "outer-curve": {
+        "$value": 0.5,
+        "$description": "G2. Outer curve, as a share of the bar width"
+      },
+      "outer-curve-max": {
+        "$value": 0.667,
+        "$description": "G2. Largest usual outer curve, as a share of the bar width"
+      },
+      "inner-curve": {
+        "$value": 0.5,
+        "$description": "G3. Inner curve, as a share of the outer curve"
+      }
+    },
+    "cap-radius": {
+      "$value": 0.5,
+      "$description": "G6. Radius of a cap, as a share of the bar height"
+    },
+    "text": {
+      "block": {
+        "$value": 0.5,
+        "$description": "T3. Cap height in a small block, as a share of its height"
+      },
+      "button": {
+        "$value": 0.25,
+        "$description": "T3. Cap height of each line on a button, as a share of its height"
+      },
+      "bar-heading": {
+        "$value": 1,
+        "$description": "T10. Cap height of a heading in a break in a bar, as a share of the bar height"
+      },
+      "bar-large": {
+        "$value": 0.8,
+        "$description": "T10. Cap height of large text on a bar"
+      },
+      "bar-small": {
+        "$value": 0.6,
+        "$description": "T10. Cap height of a small label on a bar"
+      },
+      "title-classic-min": {
+        "$value": 0.06,
+        "$description": "T4. Least cap height of a classic title, as a share of the screen's height"
+      },
+      "title-classic-max": {
+        "$value": 0.07,
+        "$description": "T4. Greatest cap height of a classic title"
+      },
+      "title-picard-min": {
+        "$value": 0.03,
+        "$description": "T4. Least cap height of a Picard title, as a share of the screen's height"
+      },
+      "title-picard-max": {
+        "$value": 0.04,
+        "$description": "T4. Greatest cap height of a Picard title"
+      },
+      "distance-least": {
+        "$value": 229,
+        "$description": "T5. Viewing distance divided by this gives the least cap height"
+      },
+      "distance-preferred": {
+        "$value": 172,
+        "$description": "T5. Viewing distance divided by this gives the preferred cap height"
+      },
+      "antonio-cap-height": {
+        "$value": 0.859,
+        "$description": "T1. Cap height of Antonio, as a share of its font size"
+      }
+    },
+    "contrast-min": {
+      "$value": 4.5,
+      "$description": "C8. Least contrast of text with what is behind it, to 1"
+    },
+    "touch-min-mm": {
+      "$value": 8,
+      "$description": "B5. Least width and height of a touch area, in millimeters on the real screen"
+    },
+    "blink-dim-min": {
+      "$value": 0.15,
+      "$description": "M2. Least brightness of a blink while dim, as a share of normal"
+    },
+    "blink-dim-max": {
+      "$value": 0.4,
+      "$description": "M2. Greatest brightness of a blink while dim"
+    },
+    "pulse-min": {
+      "$value": 1.35,
+      "$description": "M4. Least peak brightness of a pulse, as a multiple of normal"
+    },
+    "pulse-max": {
+      "$value": 1.4,
+      "$description": "M4. Greatest peak brightness of a pulse"
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "blink-min": {
+      "$value": {
+        "value": 1000,
+        "unit": "ms"
+      },
+      "$description": "M2, M4. Shortest cycle of a blink or a pulse, 1 Hz"
+    },
+    "blink-max": {
+      "$value": {
+        "value": 2500,
+        "unit": "ms"
+      },
+      "$description": "M2, M4. Longest cycle of a blink or a pulse, 0.4 Hz"
+    },
+    "strobe": {
+      "$value": {
+        "value": 200,
+        "unit": "ms"
+      },
+      "$description": "M3. One cycle of a strobe, 5 Hz"
+    },
+    "strobe-min": {
+      "$value": {
+        "value": 100,
+        "unit": "ms"
+      },
+      "$description": "M3. Shortest cycle of a strobe, 10 Hz"
+    },
+    "press-min": {
+      "$value": {
+        "value": 120,
+        "unit": "ms"
+      },
+      "$description": "M9. Shortest time before a pressed control returns to normal"
+    },
+    "press-max": {
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$description": "M9. Longest time before a pressed control returns to normal"
+    },
+    "number-interval": {
+      "$value": {
+        "value": 500,
+        "unit": "ms"
+      },
+      "$description": "M6. Least time between changes of a number"
+    },
+    "gauge-min": {
+      "$value": {
+        "value": 500,
+        "unit": "ms"
+      },
+      "$description": "M6. Shortest glide of a gauge to its new value"
+    },
+    "gauge-max": {
+      "$value": {
+        "value": 1000,
+        "unit": "ms"
+      },
+      "$description": "M6. Longest glide of a gauge to its new value"
+    },
+    "open-part-min": {
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$description": "M8. Shortest time for one part to appear as a screen opens"
+    },
+    "open-part-max": {
+      "$value": {
+        "value": 300,
+        "unit": "ms"
+      },
+      "$description": "M8. Longest time for one part to appear"
+    },
+    "open-stagger-min": {
+      "$value": {
+        "value": 40,
+        "unit": "ms"
+      },
+      "$description": "M8. Least time between the start of one part and the next"
+    },
+    "open-stagger-max": {
+      "$value": {
+        "value": 80,
+        "unit": "ms"
+      },
+      "$description": "M8. Greatest time between the start of one part and the next"
+    },
+    "open-total": {
+      "$value": {
+        "value": 1000,
+        "unit": "ms"
+      },
+      "$description": "M8. Longest time for a whole screen to open"
+    },
+    "scroll-min": {
+      "$value": {
+        "value": 15000,
+        "unit": "ms"
+      },
+      "$description": "M7. Shortest time for a scrolling column to pass once"
+    },
+    "scroll-max": {
+      "$value": {
+        "value": 30000,
+        "unit": "ms"
+      },
+      "$description": "M7. Longest time for a scrolling column to pass once"
+    },
+    "press-tone-min": {
+      "$value": {
+        "value": 40,
+        "unit": "ms"
+      },
+      "$description": "U1. Shortest sound for a press"
+    },
+    "press-tone-max": {
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$description": "U1. Longest sound for a press"
+    }
+  }
+}

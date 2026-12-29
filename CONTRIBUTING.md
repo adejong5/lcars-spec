@@ -1,0 +1,60 @@
+# Contributing
+
+Corrections, rules, sources and example images are welcome. Open an
+[issue](https://github.com/adejong5/lcars-spec/issues) to talk about an idea, or a pull request if
+you have the text ready.
+
+By contributing, you agree that your work is published under this repository's
+[MIT license](LICENSE).
+
+## A rule
+
+Rules come from working applications, not from measuring the shows.
+[Conventions](spec/conventions.md) explains how one is written. A new rule needs:
+
+- **The rule** in one or two sentences, with *must*, *should* or *may*.
+- **Why:** the reason.
+- **From:** the application that states it or does it, with a link to the file.
+- **Standing:** always *Proposed*. The maintainer adopts it.
+
+Give it the next free number in its chapter. If it says *must*, add a check to
+[Conformance](spec/conformance.md). If it holds a value, add a [token](tokens/README.md).
+
+If a source disagrees with an existing rule, say so in the chapter, with the position of each source.
+Do not pick a winner. The maintainer decides.
+
+## A source
+
+An application can be a source if:
+
+- its license allows its ideas and text to be used here, such as MIT or Apache 2.0, and is stated in
+  the project itself
+- it shows or explains LCARS, and does not redesign it on purpose
+
+Give its link, its author, its license and the commit you read. Add it to the table in
+[Conventions](spec/conventions.md#where-rules-come-from) and to the attributions in the
+[README](README.md#attributions).
+
+## An example image
+
+Images from the shows are cited, not included. Add a row to the [library](library/README.md) that
+says where the picture is from and what it demonstrates. Do not put the file in a pull request.
+
+## A theme or a color
+
+Change the [token](tokens/README.md#changing-a-value), and let the script write the tables. Say where
+the value comes from. A color without a source cannot be added.
+
+## What cannot be accepted
+
+- Anything from [TheLCARS.com](https://www.thelcars.com)'s template: HTML, CSS, scripts, images or
+  sounds, changed or not. [Its license](https://www.thelcars.com/license/) does not fit with MIT.
+- Frames, clips, sounds or logos from the shows.
+- Text copied from a project that states no license.
+
+## Before you open a pull request
+
+- Run `python3 tools/tables.py --check`. It must print nothing.
+- Use the words in the [vocabulary](spec/vocabulary.md), and American spelling.
+- Draw your own diagrams, as SVG, in the colors of a theme.
+- Write rules for any device, not for one toolkit.

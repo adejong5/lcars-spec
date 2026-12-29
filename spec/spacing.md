@@ -28,7 +28,7 @@ where the curve ends.
 
 ### S3. One part takes what is left
 
-In a row or column of fixed parts that must reach an edge, one part should take the leftover
+In a row or column of fixed parts that has to reach an edge, one part should take the leftover
 space, such as the last block of a sidebar or one long segment.
 
 - **Why:** the other parts keep their size, and the column still ends where it should.
@@ -54,16 +54,9 @@ should have the same height and spacing as those rows.
 | CSS | One unit, a quarter of the base text size, or two |
 | ESP32 | 2 pixels between sidebar blocks and 3 between an elbow and its bar, on a screen 320 wide. Content has its own table of spacings |
 
-## Where the sources disagree
-
-This is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| A unit grid | CSS makes every size a multiple of one unit. The others set sizes one by one |
-
 ## Settled conflicts
 
 | Topic | Positions | Choice |
 |---|---|---|
 | One gap or several | LCARdS uses one size everywhere on a screen. Duotronic and CSS use a narrow gap and one twice as wide | One size everywhere (S1) |
+| A unit grid | CSS makes every size a multiple of one unit. The others set sizes one by one | None. Sizes come from the ratios and the one gap |
