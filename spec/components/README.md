@@ -47,7 +47,7 @@ are darker shades. They show shape and placement, not a finished screen.
 | [Schematic](schematic.md) | Shows the parts of a thing |
 | [Status light](status-light.md) | Shows one state |
 
-Patterns, which combine several of these, are not written yet.
+[Patterns](../patterns/README.md) combine several of these.
 
 ## Rules for every control
 
