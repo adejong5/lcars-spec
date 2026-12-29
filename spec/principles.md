@@ -107,7 +107,8 @@ reading.
 - **Why:** the original panels were evenly lit film.
 - **From:** Duotronic, ESP32, Web. The gauge is Duotronic's pill gauge.
 - **Standing:** Adopted for frame parts and controls. The exception for a gauge is
-  [open](#where-the-sources-disagree).
+  [open](#where-the-sources-disagree). ESP32's guide asks for flat color, but its own engine
+  shades each elbow slightly from corner to corner.
 
 ### L5. Free ends are round, joined ends are square
 
@@ -159,8 +160,9 @@ Each of these is open until the maintainer chooses.
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 | Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | The looks chapter |
 
-Also in conflict, and left to the chapters that cover them: one gap size or several, circular
-or elliptical elbow curves, and hard or eased motion.
+Conflicts over sizes are in [Geometry](geometry.md#where-the-sources-disagree) and
+[Spacing](spacing.md#where-the-sources-disagree). Hard or eased motion is left to the motion
+chapter.
 
 ## Settled conflicts
 

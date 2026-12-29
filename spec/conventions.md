@@ -71,6 +71,8 @@ A proposed rule becomes adopted when the maintainer confirms it.
 |---|---|
 | P | [Principles](principles.md): the reasons that outrank other rules |
 | L | [Principles](principles.md): what makes a screen read as LCARS |
+| G | [Geometry](geometry.md): the shape and size of the frame |
+| S | [Spacing](spacing.md): gaps and alignment |
 
 A new chapter adds its letter here.
 
