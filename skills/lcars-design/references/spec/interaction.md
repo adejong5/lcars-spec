@@ -1,0 +1,61 @@
+# Interaction
+
+What happens when someone uses a screen. How a control looks in each state is in
+[Components](components/README.md#states).
+
+### N1. A press is answered at once
+
+A control must show the press at once ([M9](motion.md#m9-a-press-shows-at-once)), and then its current
+state ([B2](components/README.md#showing-the-state)).
+
+- **Why:** the reader knows that the press was felt, and then what it did.
+- **From:** Web for the press. Duotronic and LCARdS for the state.
+- **Standing:** Adopted.
+
+### N2. A dangerous action asks first
+
+An action that is hard to undo, or that affects safety, must ask before it runs. The question names
+the action, and the button that confirms it says what will happen, such as OPEN GARAGE rather than
+YES. The button that cancels is as easy to find.
+
+- **Why:** a wall screen gets touched by sleeves, children and cats.
+- **From:** LCARdS for the question. The words on the buttons are this specification's own.
+- **Standing:** Adopted.
+
+Turning on a light needs no question. A question before every press teaches people to answer
+without reading.
+
+### N3. Every screen can be reached from every other
+
+Moving between screens should take one press, from the same place on every screen
+([Y2](layouts/README.md#the-frame-stays)). The block of the current screen takes the accent.
+
+- **Why:** a console is used standing up, and in passing. Nobody should have to go back to a start
+  screen.
+- **From:** Duotronic, ESP32 and Web, whose sidebars hold the navigation.
+- **Standing:** Adopted.
+
+### N4. A large set is split by the job of the console
+
+If a set has more screens than its sidebar can name, it should be split into sets for different
+consoles, each with the screens that its own readers need.
+
+- **Why:** a hallway screen and an engineer's console answer different questions.
+- **From:** Duotronic.
+- **Standing:** Adopted.
+
+### N5. A slider follows the finger
+
+The fill and the number should follow the finger while it moves.
+
+- **Why:** the reader sees the value they are choosing.
+- **From:** This specification.
+- **Standing:** Adopted.
+
+### N6. The main action is a single press
+
+The main action of a control must be a single press.
+
+- **Why:** nothing on the screen shows that a hold or a double press will work.
+- **From:** This specification.
+- **Standing:** Adopted.

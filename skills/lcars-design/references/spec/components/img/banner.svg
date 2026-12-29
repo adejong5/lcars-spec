@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A banner at the top right of a screen, above the bar">
+  <rect width="640" height="150" fill="#000"/>
+  <path transform="translate(20 130) scale(1 -1)" d="M0 110V50A50 50 0 0 1 50 0H220V20H125A25 25 0 0 0 100 45V110Z" fill="#FFCC66"/>
+  <rect x="246" y="110" width="374" height="20" fill="#FF9966"/>
+  <text x="620" y="88" font-size="46" fill="#FF9900" text-anchor="end">ENGINEERING • 47</text>
+</svg>

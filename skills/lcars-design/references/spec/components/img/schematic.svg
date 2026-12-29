@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A schematic: a dim line drawing with two labels, each joined to its part by a line that turns once">
+  <rect width="640" height="250" fill="#000"/>
+  <g fill="none" stroke="#6688CC" stroke-width="2"><path d="M190 130C190 95 270 85 330 85S470 95 470 130S390 175 330 175S190 165 190 130Z"/><path d="M250 92V168M330 85V175M410 92V168M190 130H470"/><circle cx="290" cy="130" r="16"/><circle cx="370" cy="130" r="16"/></g>
+  <circle cx="370" cy="130" r="16" fill="#FF9900"/>
+  <path d="M126 50H270A20 20 0 0 1 290 70V114" fill="none" stroke="#CC99CC" stroke-width="2"/>
+  <text x="118" y="56" font-size="18" fill="#CC99CC" text-anchor="end">IMPULSE</text>
+  <path d="M494 220H390A20 20 0 0 1 370 200V146" fill="none" stroke="#FF9900" stroke-width="2"/>
+  <text x="502" y="226" font-size="18" fill="#FF9900" text-anchor="start">WARP CORE</text>
+</svg>

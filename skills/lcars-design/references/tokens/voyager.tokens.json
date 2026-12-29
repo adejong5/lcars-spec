@@ -1,0 +1,218 @@
+{
+  "$description": "Voyager. Credits and notes are in themes/voyager.md.",
+  "color": {
+    "$type": "color",
+    "andorian-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3333,
+          0.6549,
+          1.0
+        ],
+        "hex": "#55A7FF"
+      }
+    },
+    "autumn-leaves": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9843,
+          0.5647,
+          0.0157
+        ],
+        "hex": "#FB9004"
+      }
+    },
+    "command-gold": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.7333,
+          0.2
+        ],
+        "hex": "#FFBB33"
+      }
+    },
+    "flat-dark-earth": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.6,
+          0.4
+        ],
+        "hex": "#CC9966"
+      }
+    },
+    "frost": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "hex": "#99CCFF"
+      }
+    },
+    "frozen-pond": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.902,
+          0.949,
+          1.0
+        ],
+        "hex": "#E6F2FF"
+      }
+    },
+    "green-apple": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5804,
+          0.702,
+          0.0
+        ],
+        "hex": "#94B300"
+      }
+    },
+    "luna": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7451,
+          0.7608,
+          0.8118
+        ],
+        "hex": "#BEC2CF"
+      }
+    },
+    "pewter": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4549,
+          0.4706,
+          0.5451
+        ],
+        "hex": "#74788B"
+      }
+    },
+    "pumpkin-seed": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.8824,
+          0.7922
+        ],
+        "hex": "#FFE1CA"
+      }
+    },
+    "red-alert": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.2,
+          0.0
+        ],
+        "hex": "#FF3300"
+      }
+    },
+    "rust": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6,
+          0.2667,
+          0.0
+        ],
+        "hex": "#994400"
+      }
+    },
+    "salmon": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9137,
+          0.5059,
+          0.5059
+        ],
+        "hex": "#E98181"
+      }
+    },
+    "science-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1333,
+          0.5333,
+          1.0
+        ],
+        "hex": "#2288FF"
+      }
+    },
+    "silver": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5098,
+          0.549,
+          0.6784
+        ],
+        "hex": "#828CAD"
+      }
+    },
+    "sky": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4392,
+          0.7098,
+          1.0
+        ],
+        "hex": "#70B5FF"
+      }
+    },
+    "smoke": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3451,
+          0.3529,
+          0.4078
+        ],
+        "hex": "#585A68"
+      }
+    }
+  },
+  "role": {
+    "$type": "color",
+    "$description": "The roles of C1. On is the accent. Off and unavailable are darker shades of the frame, and are left to the design.",
+    "frame": {
+      "$value": "{color.science-blue}"
+    },
+    "second-frame-1": {
+      "$value": "{color.sky}"
+    },
+    "second-frame-2": {
+      "$value": "{color.silver}"
+    },
+    "second-frame-3": {
+      "$value": "{color.command-gold}"
+    },
+    "accent": {
+      "$value": "{color.autumn-leaves}"
+    },
+    "data": {
+      "$value": "{color.frost}"
+    },
+    "text": {
+      "$value": "{color.sky}"
+    }
+  }
+}

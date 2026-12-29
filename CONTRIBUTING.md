@@ -71,7 +71,10 @@ approximate. A color without a source cannot be added.
 
 ## Before you open a pull request
 
-- Run `python3 tools/tables.py --check` and `python3 tools/reviews.py`. Both must print nothing.
+- If you changed anything in `spec/`, `themes/` or `tokens/`, run `python3 tools/skill.py`. It updates the
+  copy that the [design skill](skills/lcars-design/README.md) uses.
+- Run `python3 tools/tables.py --check`, `python3 tools/skill.py --check` and `python3 tools/reviews.py`.
+  All must print nothing.
 - Use the words in the [vocabulary](spec/vocabulary.md), and American spelling.
 - Draw your own diagrams, as SVG, in the colors of a theme.
 - Write rules for any device, not for one toolkit.

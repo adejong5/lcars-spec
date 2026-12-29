@@ -47,6 +47,7 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [Tokens](tokens/README.md) | Draft. The colors, proportions and times as files a program can read |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values, six colors matched to an image |
+| [Design skill](skills/lcars-design/README.md) | First version. Lets an AI agent design and review screens with this specification |
 | [Library](library/README.md) | Four images from *The Next Generation*, described and measured. More are wanted |
 
 ## Feedback
@@ -71,7 +72,8 @@ AGENTS.md            rules for AI agents working here
 spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
 tokens/              colors, proportions and times, in the Design Tokens format
-tools/               the scripts that write the tables, check the links and find images to recheck
+tools/               the scripts that write the tables and the skill's copy, check the links and find images to recheck
+skills/              a skill for AI agents, with a copy of the specification
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```
@@ -92,6 +94,7 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | [lcars for R](https://github.com/leonawicz/lcars) | leonawicz | MIT | Principles, geometry, typography, components |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | joernweissenborn | MIT | Geometry, spacing, motion, components |
 | [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |
+| [Antonio](https://github.com/googlefonts/antonioFont) | The Antonio Project Authors | [SIL Open Font License 1.1](skills/lcars-design/assets/antonio-OFL.txt) | The typeface in the drawings |
 | [TheLCARS.com](https://www.thelcars.com/colors.php) | Jim Robertus | [TheLCARS.com's own license](https://www.thelcars.com/license/), non-commercial. See [TheLCARS.com's template](#thelcarscoms-template) | Theme colors |
 
 If the rulebook's author chooses different terms, or declines, the material drawn from it
@@ -110,7 +113,8 @@ intended for personal and recreational use only.
 
 ## License
 
-lcars-spec is [MIT licensed](LICENSE), apart from the images below.
+lcars-spec is [MIT licensed](LICENSE), apart from the images below and the typeface Antonio, which has
+[its own license](skills/lcars-design/assets/antonio-OFL.txt).
 
 ### Images from the shows
 

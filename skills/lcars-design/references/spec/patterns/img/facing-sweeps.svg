@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Two sweeps facing each other across the top, with the title in the black between their arms">
+  <rect width="640" height="170" fill="#000"/>
+  <path transform="translate(20 20) scale(1 1)" d="M0 130V55A55 55 0 0 1 55 0H297V22H137.5A27.5 27.5 0 0 0 110 49.5V130Z" fill="#FFCC66"/>
+  <path transform="translate(620 20) scale(-1 1)" d="M0 130V55A55 55 0 0 1 55 0H297V22H137.5A27.5 27.5 0 0 0 110 49.5V130Z" fill="#CC99CC"/>
+  <text x="320" y="104" font-size="44" fill="#FF9900" text-anchor="middle">ENGINEERING</text>
+</svg>

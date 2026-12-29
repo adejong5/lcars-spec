@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 100" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A strip of four equal tabs with the second one selected">
+  <rect width="640" height="100" fill="#000"/>
+  <rect x="20" y="24" width="145" height="44" fill="#CC99CC"/><text x="157" y="60" font-size="18" fill="#000" text-anchor="end">HELM</text>
+  <rect x="171" y="24" width="145" height="44" fill="#FF9900"/><text x="308" y="60" font-size="18" fill="#000" text-anchor="end">TACTICAL</text>
+  <rect x="322" y="24" width="145" height="44" fill="#CC99CC"/><text x="459" y="60" font-size="18" fill="#000" text-anchor="end">SCIENCE</text>
+  <rect x="473" y="24" width="145" height="44" fill="#CC99CC"/><text x="610" y="60" font-size="18" fill="#000" text-anchor="end">OPS</text>
+</svg>

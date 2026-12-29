@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Two columns of small dark blocks with code numbers, broken by three rows of small numbers. One block is in the accent">
+  <rect width="640" height="310" fill="#000"/>
+  <rect x="20" y="20" width="84" height="30" fill="#52596E"/><text x="98" y="41" font-size="15" fill="#fff" text-anchor="end">42-991</text>
+  <rect x="110" y="20" width="84" height="30" fill="#7C849C"/><text x="188" y="41" font-size="15" fill="#000" text-anchor="end">17-204</text>
+  <rect x="20" y="56" width="84" height="30" fill="#2F3749"/><text x="98" y="77" font-size="15" fill="#fff" text-anchor="end">88-013</text>
+  <rect x="110" y="56" width="84" height="30" fill="#2F3749"/><text x="188" y="77" font-size="15" fill="#fff" text-anchor="end">30-552</text>
+  <rect x="20" y="92" width="84" height="30" fill="#7C849C"/><text x="98" y="113" font-size="15" fill="#000" text-anchor="end">61-770</text>
+  <rect x="110" y="92" width="84" height="30" fill="#52596E"/><text x="188" y="113" font-size="15" fill="#fff" text-anchor="end">05-318</text>
+  <text x="104" y="143" font-size="15" fill="#7C849C" text-anchor="end">52 6018</text>
+  <text x="194" y="143" font-size="15" fill="#7C849C" text-anchor="end">15 9083</text>
+  <text x="104" y="163" font-size="15" fill="#7C849C" text-anchor="end">01 6613</text>
+  <text x="194" y="163" font-size="15" fill="#7C849C" text-anchor="end">18 6091</text>
+  <text x="104" y="183" font-size="15" fill="#7C849C" text-anchor="end">39 0996</text>
+  <text x="194" y="183" font-size="15" fill="#7C849C" text-anchor="end">03 0824</text>
+  <rect x="20" y="192" width="84" height="30" fill="#2F3749"/><text x="98" y="213" font-size="15" fill="#fff" text-anchor="end">29-446</text>
+  <rect x="110" y="192" width="84" height="30" fill="#2F3749"/><text x="188" y="213" font-size="15" fill="#fff" text-anchor="end">73-101</text>
+  <rect x="20" y="228" width="84" height="30" fill="#52596E"/><text x="98" y="249" font-size="15" fill="#fff" text-anchor="end">54-862</text>
+  <rect x="110" y="228" width="84" height="30" fill="#E7442A"/><text x="188" y="249" font-size="15" fill="#000" text-anchor="end">12-937</text>
+  <rect x="20" y="264" width="84" height="30" fill="#2F3749"/><text x="98" y="285" font-size="15" fill="#fff" text-anchor="end">90-225</text>
+  <rect x="110" y="264" width="84" height="30" fill="#2F3749"/><text x="188" y="285" font-size="15" fill="#fff" text-anchor="end">36-608</text>
+  <path d="M202 71H250" stroke="#fff" stroke-width="1.5" fill="none"/><text x="258" y="77" font-size="15" fill="#fff" text-anchor="start">CODE NUMBERS ON DARK TONES</text>
+  <path d="M202 158H250" stroke="#fff" stroke-width="1.5" fill="none"/><text x="258" y="164" font-size="15" fill="#fff" text-anchor="start">A SHORT BREAK OF SMALL NUMBERS</text>
+  <path d="M202 243H250" stroke="#fff" stroke-width="1.5" fill="none"/><text x="258" y="249" font-size="15" fill="#fff" text-anchor="start">ONE BLOCK IN THE ACCENT</text>
+</svg>

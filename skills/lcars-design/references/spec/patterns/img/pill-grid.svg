@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Two groups of six pills. A large number leads each group, and each group has its own colors">
+  <rect width="640" height="230" fill="#000"/>
+  <text x="104" y="84" font-size="46" fill="#FF9900" text-anchor="end">358</text>
+  <rect x="124" y="20" width="160" height="42" rx="21" fill="#FFCC66"/><text x="263.0" y="54" font-size="17" fill="#000" text-anchor="end">WARP</text>
+  <rect x="292" y="20" width="160" height="42" rx="21" fill="#FFCC66"/><text x="431.0" y="54" font-size="17" fill="#000" text-anchor="end">IMPULSE</text>
+  <rect x="460" y="20" width="160" height="42" rx="21" fill="#FF9966"/><text x="599.0" y="54" font-size="17" fill="#000" text-anchor="end">THRUST</text>
+  <rect x="124" y="70" width="160" height="42" rx="21" fill="#FFCC66"/><text x="263.0" y="104" font-size="17" fill="#000" text-anchor="end">INTAKE</text>
+  <rect x="292" y="70" width="160" height="42" rx="21" fill="#FFCC66"/><text x="431.0" y="104" font-size="17" fill="#000" text-anchor="end">VENT</text>
+  <rect x="460" y="70" width="160" height="42" rx="21" fill="#FF9966"/><text x="599.0" y="104" font-size="17" fill="#000" text-anchor="end">PURGE</text>
+  <text x="104" y="184" font-size="46" fill="#FF9900" text-anchor="end">451</text>
+  <rect x="124" y="120" width="160" height="42" rx="21" fill="#CC99CC"/><text x="263.0" y="154" font-size="17" fill="#000" text-anchor="end">PORT</text>
+  <rect x="292" y="120" width="160" height="42" rx="21" fill="#CC99CC"/><text x="431.0" y="154" font-size="17" fill="#000" text-anchor="end">STBD</text>
+  <rect x="460" y="120" width="160" height="42" rx="21" fill="#9999CC"/><text x="599.0" y="154" font-size="17" fill="#000" text-anchor="end">AFT</text>
+  <rect x="124" y="170" width="160" height="42" rx="21" fill="#CC99CC"/><text x="263.0" y="204" font-size="17" fill="#000" text-anchor="end">PUMP A</text>
+  <rect x="292" y="170" width="160" height="42" rx="21" fill="#CC99CC"/><text x="431.0" y="204" font-size="17" fill="#000" text-anchor="end">PUMP B</text>
+  <rect x="460" y="170" width="160" height="42" rx="21" fill="#9999CC"/><text x="599.0" y="204" font-size="17" fill="#000" text-anchor="end">PUMP C</text>
+</svg>

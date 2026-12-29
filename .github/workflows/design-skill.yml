@@ -1,0 +1,21 @@
+# Fails when the design skill's copy of the specification is out of date.
+# It also runs on pull requests from strangers, so it can only read, and it uses no secrets.
+name: Design skill
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  design-skill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/skill.py --check
