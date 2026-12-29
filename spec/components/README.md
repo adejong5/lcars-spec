@@ -60,7 +60,8 @@ Readouts and patterns are not written yet.
 
 ### Groups of controls
 
-**B3.** Controls that belong together, other than those in the sidebar, should share a [bezel](bezel.md) with the name of the group.
+**B3.** Controls that belong together, other than those in the sidebar, should share a
+[bezel](bezel.md) with the name of the group.
 
 - **Why:** the frame says that everything inside it can be pressed.
 - **From:** Duotronic.

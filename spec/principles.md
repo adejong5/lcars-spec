@@ -158,8 +158,7 @@ This is open until the maintainer chooses.
 |---|---|---|
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 
-Conflicts over sizes are in [Geometry](geometry.md#where-the-sources-disagree) and
-[Spacing](spacing.md#where-the-sources-disagree).
+A conflict over sizes is in [Spacing](spacing.md#where-the-sources-disagree).
 
 ## Settled conflicts
 
