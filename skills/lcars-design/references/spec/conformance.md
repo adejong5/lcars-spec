@@ -41,7 +41,8 @@ A design may also say how much of its level it meets, as a percentage:
   Look and Console together.
 - **A check that does not apply is left out.** Only a check whose condition is not true, such as those
   on sound in a silent design, does not apply.
-- **A check that nobody looked at has not passed.**
+- **A check that nobody looked at, or that could not be judged, has not passed.** The statement names it.
+- **A check passes for several screens** only if every one of them passes it.
 - **Only a design that passes every check is at 100%.** At less than that, the statement still names each
   *must* that is broken. The percentage does not say how much a failed check matters.
 

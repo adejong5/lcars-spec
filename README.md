@@ -43,7 +43,7 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [Accessibility](spec/accessibility.md) | Draft. Three requirements, and every limit in one table |
 | [Sound](spec/sound.md) | Draft. What sounds mean and when they play |
 | [Conformance](spec/conformance.md) | Draft. Two levels, each with a checklist, and a match percentage |
-| [Badge](badge/README.md) | First version. Shows in a project's readme how well it matches this specification |
+| [Badge](badge/README.md) | First version. Shows in a project's readme how well it matches this specification. The design skill makes one in each review |
 | [A worked example](spec/example.md) | Draft. One screen, from a question to a drawing |
 | [Tokens](tokens/README.md) | Draft. The colors, proportions and times as files a program can read |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
@@ -74,7 +74,7 @@ spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
 badge/               a badge for the readme of a project tested against the specification
 tokens/              colors, proportions and times, in the Design Tokens format
-tools/               the scripts that write the tables and the skill's copy, check the links, find images to recheck and draw the badge
+tools/               the scripts that write the tables and the skill's copy, check the links and find images to recheck
 skills/              a skill for AI agents, with a copy of the specification
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table

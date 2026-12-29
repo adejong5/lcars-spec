@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Works out how well a project matches the specification, and draws a badge that says so.
+"""Works out how well a design matches the specification, and draws the badges that say so.
 
-    python3 tools/badge.py --level console --look classic --theme "TNG 2369" \\
-        --skip U1 U5 U6 --fail N2 X6 --out lcars-badge.svg
+    python3 badge.py --level console --look classic --theme "TNG 2369" \
+        --skip U1 U5 U6 --fail N2 --unchecked M9 --out-dir results
 
---skip names the checks that do not apply, and --fail the ones that do not pass or were not looked at.
-Name a check by any rule id in its row of spec/conformance.md. Every check that is not named counts as
-passed, so go through the whole list first.
+--skip names the checks that do not apply, --fail the ones that do not pass, and --unchecked the ones
+that could not be judged. Name a check by any rule id in its row of references/spec/conformance.md. Every
+check that is not named counts as passed, so go through the whole list first.
 
-It writes the badge and prints the lines to paste into a readme. It needs Python 3 and nothing else.
-badge/README.md explains the badge.
+It writes lcars-plaque.svg and lcars-meter.svg, and prints the lines to paste into a readme. It needs
+Python 3 and nothing else. https://github.com/adejong5/lcars-spec/tree/main/badge explains the badges.
 """
 import argparse, datetime, json, os, re, subprocess, sys
 from html import escape
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+HERE = os.path.dirname(os.path.abspath(__file__))
+REFERENCES = os.path.join(HERE, "..", "references")
 REPOSITORY = "https://github.com/adejong5/lcars-spec"
 DEFAULT = "TNG 2369"  # whose colors a theme that is not in themes/ gets
 UNLIT = "#333344"
@@ -28,7 +29,7 @@ WIDTHS = {letter: width / 1000 for width, letters in {
 
 def checks(level):
     """The checks of a level, each as the set of rule ids in its row."""
-    with open(os.path.join(ROOT, "spec", "conformance.md"), encoding="utf-8") as f:
+    with open(os.path.join(REFERENCES, "spec", "conformance.md"), encoding="utf-8") as f:
         sections = dict(re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", f.read(), re.M | re.S))
     names = ["Look", "Console"] if level == "console" else ["Look"]
     return [set(re.findall(r"\[([A-Z]\d+)\]", row))
@@ -36,7 +37,7 @@ def checks(level):
 
 
 def score(rows, skipped, failed):
-    """How many checks passed, and how many applied."""
+    """How many checks passed, and how many applied. The failed ones include those not judged."""
     known = set().union(*rows)
     for rule in skipped + failed:
         if rule not in known:
@@ -45,7 +46,7 @@ def score(rows, skipped, failed):
     fail = [bool(row & set(failed)) for row in rows]
     for row, s, f in zip(rows, skip, fail):
         if s and f:
-            sys.exit(f"{', '.join(sorted(row))}: a check cannot be both skipped and failed")
+            sys.exit(f"{', '.join(sorted(row))}: a check that is skipped cannot also be failed or unchecked")
     applied = len(rows) - sum(skip)
     if not applied:
         sys.exit("No check applies, so there is no percentage")
@@ -55,7 +56,7 @@ def score(rows, skipped, failed):
 def colors(theme):
     """The colors of a theme's roles, from its file in tokens/. None if the theme has no file."""
     name = re.sub(r"[^a-z0-9]+", "-", theme.lower()).strip("-")
-    path = os.path.join(ROOT, "tokens", f"{name}.tokens.json")
+    path = os.path.join(REFERENCES, "tokens", f"{name}.tokens.json")
     if name == "base" or not os.path.isfile(path):
         return None
     with open(path, encoding="utf-8") as f:
@@ -151,19 +152,20 @@ def meter(a):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--style", default="plaque", choices=("plaque", "meter"), help="the plaque if left out")
+    p.add_argument("--style", choices=("plaque", "meter"), help="draw only this one")
     p.add_argument("--level", required=True, choices=("look", "console"))
     p.add_argument("--look", required=True, choices=("classic", "picard"))
     p.add_argument("--theme", required=True, help="the theme's name, such as \"TNG 2369\". The badge takes its colors")
     p.add_argument("--skip", nargs="*", default=[], metavar="ID", help="checks that do not apply")
-    p.add_argument("--fail", nargs="*", default=[], metavar="ID", help="checks that do not pass, or were not looked at")
+    p.add_argument("--fail", nargs="*", default=[], metavar="ID", help="checks that do not pass")
+    p.add_argument("--unchecked", nargs="*", default=[], metavar="ID", help="checks that could not be judged. They count as not passed")
     p.add_argument("--date", type=datetime.date.fromisoformat, default=datetime.date.today(),
                    help="the day it was checked, as 2027-01-31. Today if left out")
-    p.add_argument("--out", default="lcars-badge.svg", help="the file to write")
+    p.add_argument("--out-dir", default=".", help="the folder to write to. This one if left out")
     a = p.parse_args()
-    a.skip, a.fail = [[rule.upper() for rule in rules] for rules in (a.skip, a.fail)]
+    a.skip, a.fail, a.unchecked = [[rule.upper() for rule in rules] for rules in (a.skip, a.fail, a.unchecked)]
 
-    passed, applied = score(checks(a.level), a.skip, a.fail)
+    passed, applied = score(checks(a.level), a.skip, a.fail + a.unchecked)
     percent = passed * 100 // applied
     if measure(a.theme, 7.5) > 85:
         sys.exit("The theme's name is too long for the badge")
@@ -177,18 +179,24 @@ def main():
     label = (f"Tested against lcars-spec, a specification of the LCARS design language: {percent}% match, "
              f"{passed} of {applied} checks passed, {a.level.capitalize()} level, {a.theme} theme, {day}")
 
-    width, height, corner, parts = {"plaque": plaque, "meter": meter}[a.style](a)
-    with open(a.out, "w", encoding="utf-8") as f:
-        f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
-                f'font-family="Antonio, \'Arial Narrow\', sans-serif" role="img" aria-label="{escape(label)}">\n'
-                f'<rect width="{width}" height="{height}" rx="{corner}" fill="#000"/>\n' + "\n".join(parts) + "\n</svg>\n")
-    subprocess.run([sys.executable, os.path.join(ROOT, "skills", "lcars-design", "scripts", "embed_font.py"), a.out],
-                   check=True, stdout=subprocess.DEVNULL)
+    os.makedirs(a.out_dir, exist_ok=True)
+    for name, style in (("plaque", plaque), ("meter", meter)):
+        if a.style not in (None, name):
+            continue
+        file = f"lcars-{name}.svg"
+        path = os.path.join(a.out_dir, file)
+        width, height, corner, parts = style(a)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
+                    f'font-family="Antonio, \'Arial Narrow\', sans-serif" role="img" aria-label="{escape(label)}">\n'
+                    f'<rect width="{width}" height="{height}" rx="{corner}" fill="#000"/>\n' + "\n".join(parts) + "\n</svg>\n")
+        subprocess.run([sys.executable, os.path.join(HERE, "embed_font.py"), path], check=True, stdout=subprocess.DEVNULL)
+        print(f"[![{label}]({file})]({REPOSITORY})\n")
 
     failed = f" Except {', '.join(dict.fromkeys(a.fail))}." if a.fail else ""
-    print(f"[![{label}]({os.path.basename(a.out)})]({REPOSITORY})\n\n"
-          f"{'Follows' if percent == 100 else 'Tested against'} [lcars-spec]({REPOSITORY}), {a.level.capitalize()} level, as of {day}. "
-          f"{look} look, {a.theme}. {percent}% match: {passed} of {applied} checks passed.{failed}")
+    unchecked = f" Not checked: {', '.join(dict.fromkeys(a.unchecked))}." if a.unchecked else ""
+    print(f"{'Follows' if percent == 100 else 'Tested against'} [lcars-spec]({REPOSITORY}), {a.level.capitalize()} level, as of {day}. "
+          f"{look} look, {a.theme}. {percent}% match: {passed} of {applied} checks passed.{failed}{unchecked}")
 
 
 if __name__ == "__main__":
