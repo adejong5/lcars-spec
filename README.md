@@ -30,6 +30,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 | [Geometry](spec/geometry.md) | Draft. Elbows, bars and caps, as ratios |
 | [Spacing](spec/spacing.md) | Draft. Gaps and alignment |
 | [Typography](spec/typography.md) | Draft. Typeface, size and placement of text |
+| [Looks](spec/looks.md) | Draft. Classic and *Picard* screens, and how dense a screen is |
 | [Vocabulary](spec/vocabulary.md) | Draft, with one open question |
 | [Themes](themes/README.md) | Ten themes with color values. No color matched to a source image yet |
 | Everything else | Not started |
@@ -53,11 +54,11 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | Work | Author | License | Used for |
 |---|---|---|---|
 | [LCARS rulebook and app guide](https://github.com/TeMPOraL/lcars-app-guide) | TeMPOraL | None stated as of 26 December 2026. A license has been requested from the author, and the work is used here on the expectation of MIT or Apache 2.0 | Vocabulary |
-| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary, principles, geometry, spacing, typography |
-| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, principles, geometry, spacing, typography, theme colors |
+| [LCARdS](https://github.com/snootched/LCARdS) | snootched | MIT | Vocabulary, principles, geometry, spacing, typography, looks |
+| [Duotronic LCARS](https://github.com/adejong5/dlcars) | Andrew DeJong | MIT | Vocabulary, principles, geometry, spacing, typography, looks, theme colors |
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | th3jesta | MIT | Vocabulary, principles, typography |
-| [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary, principles, geometry, spacing, typography |
-| [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary, principles, geometry, spacing, typography |
+| [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary, principles, geometry, spacing, typography, looks |
+| [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary, principles, geometry, spacing, typography, looks |
 | [lcars for R](https://github.com/leonawicz/lcars) | leonawicz | MIT | Principles, geometry, typography |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | joernweissenborn | MIT | Geometry, spacing |
 | [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |

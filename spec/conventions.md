@@ -73,6 +73,7 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | L | [Principles](principles.md): what makes a screen read as LCARS |
 | G | [Geometry](geometry.md): the shape and size of the frame |
 | S | [Spacing](spacing.md): gaps and alignment |
+| K | [Looks](looks.md): how productions differ beyond color |
 | T | [Typography](typography.md): typeface, size and placement of text |
 
 A new chapter adds its letter here.

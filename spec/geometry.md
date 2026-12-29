@@ -99,11 +99,8 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. LCARdS's examples, Duotronic, R and CSS make it about four to nine times as thick |
-| Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS uses bars of 10 to 16 pixels for *Picard* screens, and Duotronic's go down to 10 |
-
-Both may depend on the look, since LCARdS gives *Picard* screens thin frames and
-classic ones thick frames. They can be settled in the looks chapter.
+| Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. Duotronic, R and CSS make it about five to nine times as thick. LCARdS's example screens range from two to nine |
+| Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS's example screens go down to 18 for classic bars and 12 for *Picard* ones. Duotronic's bars are 28 on a large screen and go down to 10 |
 
 ## Settled conflicts
 
