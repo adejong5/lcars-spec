@@ -18,7 +18,7 @@
 | Region | Size | Holds | Needed |
 |---|---|---|---|
 | **Upper and lower bars** | 2 to 3% of the height each | [Segments](../components/segmented-bar.md) with codes. The upper bar runs on toward the [banner](../components/banner.md). The free end has a round cap | Yes |
-| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, and filler | Yes |
+| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 | **Main readout** | About 60% of the width | A drawing, a chart or text | Yes |
 | **List** | About a quarter of the width | A [number table](../components/number-table.md) of up to ten rows | May be dropped |
 | **Foot** | About 15% of the height | [Readout rows](../components/readout-row.md) and a few controls | May be dropped |

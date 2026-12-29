@@ -55,6 +55,16 @@ On a smaller one, regions that may be dropped go first, and text is not made sma
   [T5](../typography.md#t5-text-is-never-smaller-than-its-reader-can-see) for the text.
 - **Standing:** Proposed.
 
+### The sidebar
+
+**Y4.** Named blocks in a sidebar may open screens or switch things. The two kinds must sit in
+separate groups, with a filler block between them.
+
+- **Why:** a reader moving between screens should not switch something by accident.
+- **From:** Duotronic for opening screens. LCARdS for switches.
+- **Standing:** Adopted. This was a [settled conflict](#settled-conflicts). What parts the groups is
+  this specification's own.
+
 ## How a page is laid out
 
 Each page has the question, a drawing, when to use the layout and when not to, a table of its
@@ -82,9 +92,16 @@ What a page adds beyond the rules it links to is **proposed** until the maintain
 
 ## Where the sources disagree
 
-These are open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions | Affects |
 |---|---|---|
-| What the sidebar holds | Duotronic keeps it for moving between screens. LCARdS also puts switches and other controls in it | Every layout with a sidebar |
 | Frames inside the frame | Duotronic frames only a few groups on a screen, and heads the rest with bars. LCARdS's tile wall frames every tile | [Tile wall](tile-wall.md) |
+
+## Settled conflicts
+
+The maintainer's choices, with the positions that were considered.
+
+| Topic | Positions | Choice |
+|---|---|---|
+| What the sidebar holds | Duotronic keeps it for moving between screens. LCARdS also puts switches and other controls in it | Both, in separate groups (Y4) |

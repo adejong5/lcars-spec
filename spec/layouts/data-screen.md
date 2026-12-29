@@ -18,7 +18,7 @@
 |---|---|---|---|
 | **Upper band** | About a quarter of the height | A [readings table](../patterns/readings-table.md), the [banner](../components/banner.md) and a few pills | Yes |
 | **Divider** | Two thin bars of two to four segments each | The end of the upper sweep and the start of the lower one | Yes |
-| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, and filler | Yes |
+| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 | **Main display** | The rest | One [trace](../components/trace.md), [map](../components/map.md) or grid drawn in lines | Yes |
 | **Side readings** | 10 to 18% of the width | A [number table](../components/number-table.md) or a gauge | May be dropped |
 

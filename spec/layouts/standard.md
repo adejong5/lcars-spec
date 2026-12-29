@@ -20,7 +20,7 @@
 |---|---|---|---|
 | **Header** | The top fifth | A [split header](../patterns/split-header.md) with the [banner](../components/banner.md). [Facing sweeps](../patterns/facing-sweeps.md) may take its place | Yes |
 | **Quick controls** | One row under the banner | The one to four controls of this system that are reached for first | May be dropped |
-| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, and filler | Yes |
+| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 | **Content** | The rest, in two or three columns | Readouts under [text bars](../components/text-bar.md), and controls in [bezels](../components/bezel.md) | Yes |
 | **Closing elbow** | One bar at the foot | The end of the sidebar, and a bar in segments | May be dropped |
 

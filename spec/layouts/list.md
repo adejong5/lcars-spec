@@ -18,7 +18,7 @@
 | Region | Size | Holds | Needed |
 |---|---|---|---|
 | **Header** | About a fifth of the height | A [split header](../patterns/split-header.md) with the [banner](../components/banner.md), and a few short [number tables](../components/number-table.md) | Yes |
-| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, and filler | Yes |
+| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 | **Rows** | The largest part | Up to about 14 rows of text in columns. The first row names the columns in another color | Yes |
 | **Counts** | About a fifth of the width | Large totals with small names | May be dropped |
 | **Controls** | About a sixth of the height | Rows of [pills](../components/pill.md) that filter the list or act on it | May be dropped |

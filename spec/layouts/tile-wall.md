@@ -19,7 +19,7 @@
 |---|---|---|---|
 | **Tiles** | Six to twelve, all the same size | A name, one reading or picture, and at most one row of controls | Yes |
 | **Summary** | One line under the banner | How many are in order and how many are not | May be dropped |
-| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, and filler | Yes |
+| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 | **Closing bar** | One bar at the foot | The end of the frame | May be dropped |
 
 ## How it works

@@ -21,7 +21,7 @@
 | **Main display** | About two thirds of the screen | The chosen system | Yes |
 | **Selector** | One row, below or above the display | A [selector strip](../components/selector-strip.md) with a tab for each system | Yes |
 | **Side columns** | 8 to 12% of the width each | Readings and controls that stay, whichever system is chosen | May be dropped |
-| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, and filler | Yes |
+| **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 
 ## How it works
 
