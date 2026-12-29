@@ -107,14 +107,15 @@ fast flashing, so [M5](#m5-fast-flashing-has-a-size-limit) limits its size.
 
 A screen may build itself up as it opens. The elbows come first, then the bars, then the sidebar
 from top to bottom, then the content. Each part should take 150 to 300 milliseconds and start 40
-to 80 after the one before. The whole should be over within a second. It must play only once.
+to 80 after the one before. The whole should be over within a second. It must play only once. The parts may
+move at a constant speed, or slow down as they arrive.
 
 - **Why:** the elbows hold the frame together, so building from them shows its structure. A longer
   sequence makes the reader wait.
 - **From:** ESP32 for the order of the frame. Web for the order of the rest and the times. LCARdS
   for playing it once. ESP32's guide for the limit of a second, which its own code goes past.
-- **Standing:** Proposed, as a combination of the three. Whether the parts slow down as they
-  arrive is [open](#where-the-sources-disagree).
+- **Standing:** Proposed, as a combination of these. The choice of speed curve is adopted, and was
+  a [settled conflict](#settled-conflicts).
 
 ### M9. A press shows at once
 
@@ -169,7 +170,6 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Easing | Web moves everything at a constant speed and forbids easing. ESP32 slows its bars as they arrive. LCARdS and Duotronic ease their pulse |
 | A pressed control | Web turns it bright. Duotronic darkens it to 80 to 85% |
 | The frame in an alert | Web pulses the whole frame at 1 Hz. LCARdS changes the colors and lets the alert symbol move. Duotronic also moves only the symbol |
 | Blinking with reduced motion | Web keeps its blinks, because they carry a state. LCARdS and Duotronic stop them, unless the designer has marked one as essential |
@@ -182,3 +182,4 @@ The maintainer's choices, with the positions that were considered.
 |---|---|---|
 | How a blink changes | LCARdS and CSS fade between bright and dim, and Duotronic's items follow LCARdS. Web and ESP32 switch hard, as does Duotronic's own class. Web forbids fades | Either, but only one on a screen (M2) |
 | How fast a blink or pulse is | The vocabulary first said around 0.5 to 1 Hz. LCARdS's default is a little slower, at 0.42 Hz. Duotronic's slow class is 0.29 Hz. Web's fast one is 2 Hz | 0.4 to 1 Hz (M2, M4) |
+| Easing | Web moves everything at a constant speed and forbids easing. ESP32 slows its bars as they arrive. LCARdS and Duotronic ease their pulse | Either. The order and the times are what matter (M8) |
