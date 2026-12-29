@@ -14,13 +14,13 @@ these conflict, the earlier one wins.
 ### P1. A control never looks like a readout
 
 A part that acts when pressed must look different from a part that only shows something. A
-readout or a decorative part must never be drawn as a control.
+readout or a decorative part must never be drawn as a control. Parts that are only decoration,
+such as filler blocks and code numbers, may be used within that limit.
 
 - **Why:** a viewer has to know what can be touched before touching it. A button that does
   nothing misleads.
-- **From:** Duotronic. Web goes further, and removes any part without a function.
-- **Standing:** Adopted. Whether decorative parts are allowed at all is
-  [open](#where-the-sources-disagree). Duotronic also shows sensor states in pills, so shape
+- **From:** Duotronic. LCARdS and Duotronic both use decorative parts.
+- **Standing:** Adopted. Decoration was a [settled conflict](#settled-conflicts). Duotronic also shows sensor states in pills, so shape
   alone does not tell the two apart. What does is left to the components chapters.
 
 ### P2. A screen can be read from where it is used
@@ -155,7 +155,6 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions | Affects |
 |---|---|---|
-| Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | P1 |
 | Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | L2 |
 | Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
 | Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | L6 |
@@ -164,3 +163,11 @@ Each of these is open until the maintainer chooses.
 
 Also in conflict, and left to the chapters that cover them: one gap size or several, circular
 or elliptical elbow curves, and hard or eased motion.
+
+## Settled conflicts
+
+The maintainer's choices, with the positions that were considered.
+
+| Topic | Positions | Choice |
+|---|---|---|
+| Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | Allowed, as long as it never looks like a control (P1) |
