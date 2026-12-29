@@ -121,15 +121,14 @@ edge of the screen, should be square.
 
 ### L6. Text is condensed capitals
 
-Names, labels and titles must be set in a condensed typeface. They should be in capitals. Long
-running text may use mixed case.
+Names, labels and titles must be in capitals, in a condensed typeface. Long running text may
+use mixed case.
 
 - **Why:** condensed capitals fit a readable height into a narrow block, and they carry much
   of the look.
 - **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R for the exception.
-- **Standing:** Adopted for the condensed face and for capitals on names, labels and titles.
-  Mixed case for long text is [open](#where-the-sources-disagree). Units such as mW and kWh
-  are left to the typography chapter.
+- **Standing:** Adopted. Long text was a [settled conflict](#settled-conflicts). Units such as mW
+  and kWh are left to the typography chapter.
 
 ### L7. Colors come from one named palette
 
@@ -157,7 +156,6 @@ Each of these is open until the maintainer chooses.
 | Topic | Positions | Affects |
 |---|---|---|
 | Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
-| Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | L6 |
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 | Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | The looks chapter |
 
@@ -172,3 +170,4 @@ The maintainer's choices, with the positions that were considered.
 |---|---|---|
 | Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | Allowed, as long as it never looks like a control (P1) |
 | Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | The elbow stays (L2) |
+| Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | Mixed case is allowed for long text. Names, labels and titles stay in capitals (L6) |
