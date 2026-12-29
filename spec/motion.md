@@ -1,7 +1,7 @@
 # Motion
 
-What may move on a screen, how fast and how far. The words blink, strobe and pulse are defined
-in the [vocabulary](vocabulary.md). How to read a rule is in [Conventions](conventions.md).
+What may move on a screen, how fast and how far. The words blink, strobe and pulse are defined in
+the [vocabulary](vocabulary.md). How to read a rule is in [Conventions](conventions.md).
 
 A rate in hertz (Hz) counts whole cycles in a second. At 1 Hz a light goes from bright to dim and
 back once each second.
@@ -14,8 +14,8 @@ On a screen with no alert, about one twentieth of the area should be moving at a
 more. The moving parts should be small ones, such as changing numbers, a row of dots or a scanning
 line.
 
-- **Why:** this puts a number on [P4](principles.md#p4-motion-is-kept-for-what-needs-attention).
-  A still screen leaves blinking free to mean something.
+- **Why:** this puts a number on [P4](principles.md#p4-motion-is-kept-for-what-needs-attention). A
+  still screen leaves blinking free to mean something.
 - **From:** LCARdS.
 - **Standing:** Adopted.
 
@@ -23,15 +23,14 @@ line.
 
 ### M2. A blink stays readable while dim
 
-A blink should run at 0.4 to 1 Hz, and dim to between 15% and 40%, not to nothing. A blinking light may instead switch
-between two colors, or between a filled shape and its outline. It may fade or switch hard, but one
-screen must use only one of the two.
+A blink should run at 0.4 to 1 Hz, and dim to between 15% and 40%, not to nothing. A blinking light
+may instead switch between two colors, or between a filled shape and its outline. It may fade or
+switch hard, but one screen must use only one of the two.
 
 - **Why:** a part that vanishes cannot be read for half the time, and looks missing.
 - **From:** Web for 15% and for two colors. LCARdS for 30%. CSS for 40%. ESP32 for the outline.
-- **Standing:** Proposed. Duotronic's own class goes to nothing. The rate, and the choice
-  between a fade and a hard switch, are adopted. Both were [settled
-  conflicts](#settled-conflicts).
+- **Standing:** Proposed. Duotronic's own class goes to nothing. The rate, and the choice between a
+  fade and a hard switch, are adopted. Both were [settled conflicts](#settled-conflicts).
 
 ### M3. A strobe is fast, and small
 
@@ -45,15 +44,14 @@ only on small parts, within the limit in [M5](#m5-fast-flashing-has-a-size-limit
 
 ### M4. A pulse gets brighter
 
-A pulse should run at 0.4 to 1 Hz, rising to about 135 to 140% of normal brightness and
-returning. It may also grow, by no
-more than 15%.
+A pulse should run at 0.4 to 1 Hz, rising to about 135 to 140% of normal brightness and returning.
+It may also grow, by no more than 15%.
 
 - **Why:** getting brighter sets it apart from a blink, which gets dimmer.
 - **From:** LCARdS for 140% and the growth, which Duotronic follows for its items. Web for 135%.
-- **Standing:** Adopted. The vocabulary settled the direction, and the rate was a
-  [settled conflict](#settled-conflicts). Duotronic's own class dims
-  to 55%, and differs from this specification there.
+- **Standing:** Adopted. The vocabulary settled the direction, and the rate was a [settled
+  conflict](#settled-conflicts). Duotronic's own class dims to 55%, and differs from this
+  specification there.
 
 ### M5. Fast flashing has a size limit
 
@@ -70,9 +68,10 @@ It must not be used on a large saturated red area. In lengths:
 
 - **Why:** flashing above three times a second can cause seizures in people with photosensitive
   epilepsy. A blink or a pulse at 1 Hz is below that rate, so the limit does not apply to it.
-- **From:** [WCAG 2.2, success criterion 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html).
-  No application gives a size. The table was calculated from its angle: the area is 0.006 times
-  the distance squared.
+- **From:** [WCAG 2.2, success criterion
+  2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html). No
+  application gives a size. The table was calculated from its angle: the area is 0.006 times the
+  distance squared.
 - **Standing:** Proposed. That a strobe is for small parts only is adopted.
 
 A designer who does not know the viewing distance should use the 0.5 m row.
@@ -94,8 +93,8 @@ place, in half a second to a second.
 ### M7. Decorative data moves slowly or in small pieces
 
 A scrolling column should move at a steady speed, and take 15 to 30 seconds to pass once. The
-characters of a data cascade may change up to 20 times a second. A cascade that fast counts as
-fast flashing, so [M5](#m5-fast-flashing-has-a-size-limit) limits its size.
+characters of a data cascade may change up to 20 times a second. A cascade that fast counts as fast
+flashing, so [M5](#m5-fast-flashing-has-a-size-limit) limits its size.
 
 - **Why:** it should look like a computer at work without pulling the eye from real readings.
 - **From:** Web for the scroll. ESP32 for the cascade.
@@ -106,9 +105,9 @@ fast flashing, so [M5](#m5-fast-flashing-has-a-size-limit) limits its size.
 ### M8. A screen builds outward from its elbows, once
 
 A screen may build itself up as it opens. The elbows come first, then the bars, then the sidebar
-from top to bottom, then the content. Each part should take 150 to 300 milliseconds and start 40
-to 80 after the one before. The whole should be over within a second. It must play only once. The parts may
-move at a constant speed, or slow down as they arrive.
+from top to bottom, then the content. Each part should take 150 to 300 milliseconds and start 40 to
+80 after the one before. The whole should be over within a second. It must play only once. The
+parts may move at a constant speed, or slow down as they arrive.
 
 - **Why:** the elbows hold the frame together, so building from them shows its structure. A longer
   sequence makes the reader wait.
@@ -119,13 +118,13 @@ move at a constant speed, or slow down as they arrive.
 
 ### M9. A press shows at once
 
-A control must change the moment it is pressed, with no fade in. It should return to normal in
-120 to 150 milliseconds.
+A control must change the moment it is pressed, with no fade in. It may turn brighter or darker. It
+should return to normal in 120 to 150 milliseconds.
 
 - **Why:** the reader has to know that the press was taken, before anything else happens.
 - **From:** Web for the times. Duotronic also changes a pressed control at once.
-- **Standing:** Adopted. Whether it turns brighter or darker is
-  [open](#where-the-sources-disagree).
+- **Standing:** Adopted. Whether it turns brighter or darker was a [settled
+  conflict](#settled-conflicts).
 
 ## Alerts and reduced motion
 
@@ -138,8 +137,7 @@ should not each flash. The frame may pulse, if all of it pulses together and as
 - **Why:** the change itself is the signal. Many parts flashing apart make the screen unreadable
   when it matters most.
 - **From:** LCARdS for the change of color. Web for the pulse.
-- **Standing:** Adopted. Whether the frame may pulse was a
-  [settled conflict](#settled-conflicts).
+- **Standing:** Adopted. Whether the frame may pulse was a [settled conflict](#settled-conflicts).
 
 ### M11. Motion can be turned down
 
@@ -166,14 +164,6 @@ reading or state may be shown by motion alone.
 | Alert symbol | A sweep of light, every 2 s | A sweep of light, every 2 s | None | None | None |
 | Change of screen | Entrances are optional | None noted | 0.28 s for each part, 0.06 s apart | 0.3 to 0.8 s in its guide, 2.4 s in its code | None noted |
 
-## Where the sources disagree
-
-Each of these is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| A pressed control | Web turns it bright. Duotronic darkens it to 80 to 85% |
-
 ## Settled conflicts
 
 The maintainer's choices, with the positions that were considered.
@@ -185,3 +175,4 @@ The maintainer's choices, with the positions that were considered.
 | Easing | Web moves everything at a constant speed and forbids easing. ESP32 slows its bars as they arrive. LCARdS and Duotronic ease their pulse | Either. The order and the times are what matter (M8) |
 | The frame in an alert | Web pulses the whole frame at 1 Hz. LCARdS changes the colors and lets the alert symbol move. Duotronic also moves only the symbol | The frame may pulse as one (M10) |
 | Blinking with reduced motion | Web keeps its blinks, because they carry a state. LCARdS and Duotronic stop them, unless the designer has marked one as essential | They stop, unless marked essential (M11) |
+| A pressed control | Web turns it bright. Duotronic darkens it to 80 to 85% | Either, as long as it is immediate (M9) |
