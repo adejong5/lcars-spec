@@ -29,10 +29,10 @@ grays with a red accent.
 
 What a page adds beyond the rules it links to is **proposed** until the maintainer confirms it.
 
-## Where the sources disagree
+## Settled conflicts
 
-This is open until the maintainer chooses.
+The maintainer's choices, with the positions that were considered.
 
-| Topic | Positions | Affects |
+| Topic | Positions | Choice |
 |---|---|---|
-| Ends of the pills in a grid | LCARdS and ESP32 draw every pill round at both ends. Duotronic squares an end that is beside another pill, and rounds the outer ends or not at random | [Pill grid](pill-grid.md), [Pill](../components/pill.md) |
+| Ends of the pills in a grid | LCARdS and ESP32 draw every pill round at both ends. Duotronic squares an end that is beside another pill, and rounds the outer ends or not at random | Round at both ends |

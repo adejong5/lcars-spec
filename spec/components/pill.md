@@ -6,7 +6,7 @@ Does one thing when pressed.
 
 | | |
 |---|---|
-| **Parts** | A shape with both ends round, and a name. A button may instead have one round end, or be a square block |
+| **Parts** | A shape with both ends round, and a name. A button may instead have one round end, or be a square block. In a [grid](../patterns/pill-grid.md), every pill is round at both ends |
 | **Size** | Two to four times as wide as it is tall. Pills in a group are the same size |
 | **Color** | A second frame color when it has no state to show. Otherwise the color of its state ([C5](../color.md#c5-parts-that-show-a-state-take-its-color)) |
 | **Text** | The name at the lower right, clear of the curve, about a quarter of the pill's height ([T3](../typography.md#t3-text-is-sized-to-its-block-or-button)). A long name is shortened ([T8](../typography.md#t8-long-labels-are-shortened-never-shrunk)) |
