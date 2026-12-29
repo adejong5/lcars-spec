@@ -77,8 +77,6 @@ def plaque(a):
     width, height, edge, side, bar = 212, 147, 6, 40, 8
     right, bottom, inner, turn = width - edge, height - edge, edge + side, edge + side + 22
     design = f"{a.look}, {a.theme}"
-    if measure(design, 7.5) > right - inner - 20 - measure("Design", 7.5):
-        sys.exit("The theme's name is too long for the plaque")
     title = round(right - measure("LCARS spec test", 10) - 5)
     parts = [
         f'<path d="M{turn} {edge}V{edge + bar}H{inner + 10}A10 10 0 0 0 {inner} {edge + bar + 10}V44H{edge}V{edge + 20}'
@@ -102,7 +100,7 @@ def plaque(a):
 
 
 def meter(a):
-    """One line: ten steps, one lit for each full 10%, then the level, the count and the percentage."""
+    """One line: ten steps, one lit for each full 10%, then the percentage, level, theme and date."""
     height, cap = 28, 12
     x = round(14 + measure("LCARS spec test", cap) + 8)
     parts = [f'<path d="M{x} 0V{height}H14A14 14 0 0 1 14 0Z" fill="{FRAME}"/>',
@@ -112,12 +110,13 @@ def meter(a):
         parts.append(rect(x, 4, 5, 20, DATA if step < a.percent // 10 else UNLIT))
         x += 7
     x += 2
-    for words, color in ((a.level, THIRD), (f"{a.passed} of {a.applied} checks", SECOND)):
+    for words, color in ((f"{a.percent}%", DATA), (a.level, THIRD), (a.theme, SECOND)):
         block = round(measure(words, cap) + 16)
         parts += [rect(x, 0, block, height, color), text(words, x + block - 8, 14, cap, "#000")]
         x += block + 2
-    end = round(x + 8 + measure(f"{a.percent}% match", cap) + 13)
-    parts += [cap_right(x, 0, end, height, DATA), text(f"{a.percent}% match", end - 13, 14, cap, "#000")]
+    date = a.date.isoformat()
+    end = round(x + 8 + measure(date, cap) + 13)
+    parts += [cap_right(x, 0, end, height, FRAME), text(date, end - 13, 14, cap, "#000")]
     return end, height, 14, parts
 
 
@@ -137,11 +136,13 @@ def main():
 
     passed, applied = score(checks(a.level), a.skip, a.fail)
     percent = passed * 100 // applied
+    if measure(a.theme, 7.5) > 85:
+        sys.exit("The theme's name is too long for the badge")
     a.passed, a.applied, a.percent = passed, applied, percent
     look = "*Picard*" if a.look == "picard" else "Classic"
     day = f"{a.date.day} {a.date:%B %Y}"
     label = (f"Tested against lcars-spec, a specification of the LCARS design language: {percent}% match, "
-             f"{passed} of {applied} checks passed, {a.level.capitalize()} level, {day}")
+             f"{passed} of {applied} checks passed, {a.level.capitalize()} level, {a.theme} theme, {day}")
 
     width, height, corner, parts = {"plaque": plaque, "meter": meter}[a.style](a)
     with open(a.out, "w", encoding="utf-8") as f:

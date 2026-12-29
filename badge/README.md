@@ -7,9 +7,9 @@ well it matches. There are two styles, and both of these are examples with made-
 
 [![Example plaque: 95% match with lcars-spec, 43 of 45 checks passed, Console level, 1 January 2027](plaque.svg)](https://github.com/adejong5/lcars-spec)
 
-**Meter,** on one line, with one step lit for each full 10%:
+**Meter,** on one line, with one step lit for each full 10%, then the percentage, level, theme and date:
 
-[![Example meter: 95% match with lcars-spec, 43 of 45 checks passed, Console level](meter.svg)](https://github.com/adejong5/lcars-spec)
+[![Example meter: 95% match with lcars-spec, Console level, TNG 2369 theme, 1 January 2027](meter.svg)](https://github.com/adejong5/lcars-spec)
 
 ## Make one
 
