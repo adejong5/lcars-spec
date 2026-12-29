@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-128 0 640 600" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="An upright screen: the banner at the top, the main display, then readings and controls, with a narrow sweep at the left">
+  <rect x="0" width="384" height="600" fill="#000"/>
+  <path transform="translate(8 8) scale(1 1)" d="M0 60V15A15 15 0 0 1 15 0H100V14H37.5A7.5 7.5 0 0 0 30 21.5V60Z" fill="#FFCC66"/>
+  <rect x="112" y="8" width="102" height="14" fill="#FF9966"/>
+  <rect x="218" y="8" width="158" height="14" fill="#CC99CC"/>
+  <text x="376" y="54" font-size="30" fill="#FF9900" text-anchor="end">BANNER</text>
+  <rect x="8" y="72" width="30" height="34" fill="#FF9966"/>
+  <rect x="8" y="110" width="30" height="50" fill="#CC99CC"/>
+  <rect x="8" y="164" width="30" height="24" fill="#FF9900"/>
+  <rect x="8" y="192" width="30" height="40" fill="#9999CC"/>
+  <rect x="8" y="236" width="30" height="34" fill="#FFCC66"/>
+  <rect x="8" y="274" width="30" height="50" fill="#FF9966"/>
+  <rect x="8" y="328" width="30" height="24" fill="#CC99CC"/>
+  <rect x="8" y="356" width="30" height="40" fill="#FF9900"/>
+  <rect x="8" y="400" width="30" height="34" fill="#9999CC"/>
+  <rect x="8" y="438" width="30" height="50" fill="#FFCC66"/>
+  <rect x="8" y="492" width="30" height="36" fill="#FF9966"/>
+  <path transform="translate(8 592) scale(1 -1)" d="M0 60V15A15 15 0 0 1 15 0H100V14H37.5A7.5 7.5 0 0 0 30 21.5V60Z" fill="#FFCC66"/>
+  <rect x="112" y="578" width="128" height="14" fill="#9999CC"/>
+  <rect x="244" y="578" width="132" height="14" fill="#FF9966"/>
+  <rect x="53" y="67" width="322" height="228" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="214.0" y="186.0" font-size="14" fill="#fff" text-anchor="middle">MAIN DISPLAY</text>
+  <rect x="53" y="303" width="156" height="118" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="131.0" y="367.0" font-size="14" fill="#fff" text-anchor="middle">READINGS</text>
+  <rect x="217" y="303" width="158" height="118" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="296.0" y="367.0" font-size="14" fill="#fff" text-anchor="middle">GAUGES</text>
+  <rect x="54.0" y="430.0" width="158.0" height="42.0" rx="21" fill="#CC99CC"/>
+  <rect x="216.0" y="430.0" width="158.0" height="42.0" rx="21" fill="#CC99CC"/>
+  <rect x="54.0" y="476.0" width="158.0" height="42.0" rx="21" fill="#CC99CC"/>
+  <rect x="216.0" y="476.0" width="158.0" height="42.0" rx="21" fill="#CC99CC"/>
+  <text x="214" y="548" font-size="14" fill="#fff" text-anchor="middle">CONTROLS, NEAR THE HAND</text>
+</svg>

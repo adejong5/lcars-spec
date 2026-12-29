@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A main display in the middle, with a column of small parts on each side and a strip below">
+  <rect width="640" height="384" fill="#000"/>
+  <rect x="9" y="9" width="48" height="366" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="33.0" y="188.5" font-size="12" fill="#fff" text-anchor="middle">EDGE</text><text x="33.0" y="205.5" font-size="12" fill="#fff" text-anchor="middle">PILLS</text>
+  <path transform="translate(64 8) scale(1 1)" d="M0 44V36A36 36 0 0 1 36 0H120V10H90A18 18 0 0 0 72 28V44Z" fill="#FFCC66"/>
+  <rect x="188" y="8" width="151" height="10" fill="#FF9966"/>
+  <rect x="343" y="8" width="85" height="10" fill="#CC99CC"/>
+  <rect x="432" y="8" width="200" height="10" fill="#FFCC66"/>
+  <text x="632" y="46" font-size="24" fill="#FF9900" text-anchor="end">BANNER</text>
+  <rect x="64" y="56" width="34" height="12" fill="#FF9966"/>
+  <rect x="64" y="72" width="34" height="12" fill="#CC99CC"/>
+  <rect x="64" y="88" width="34" height="16" fill="#FF9900"/>
+  <rect x="64" y="108" width="34" height="12" fill="#9999CC"/>
+  <rect x="64" y="124" width="34" height="12" fill="#FFCC66"/>
+  <rect x="64" y="140" width="34" height="16" fill="#FF9966"/>
+  <rect x="64" y="160" width="34" height="12" fill="#CC99CC"/>
+  <rect x="64" y="176" width="34" height="12" fill="#FF9900"/>
+  <rect x="64" y="192" width="34" height="16" fill="#9999CC"/>
+  <rect x="64" y="212" width="34" height="12" fill="#FFCC66"/>
+  <rect x="64" y="228" width="34" height="12" fill="#FF9966"/>
+  <rect x="64" y="244" width="34" height="16" fill="#CC99CC"/>
+  <rect x="64" y="264" width="34" height="12" fill="#FF9900"/>
+  <rect x="64" y="280" width="34" height="12" fill="#9999CC"/>
+  <rect x="64" y="296" width="34" height="14" fill="#FFCC66"/>
+  <rect x="102" y="56" width="34" height="16" fill="#9999CC"/>
+  <rect x="102" y="76" width="34" height="12" fill="#CC99CC"/>
+  <rect x="102" y="92" width="34" height="12" fill="#FF9966"/>
+  <rect x="102" y="108" width="34" height="16" fill="#9999CC"/>
+  <rect x="102" y="128" width="34" height="12" fill="#CC99CC"/>
+  <rect x="102" y="144" width="34" height="12" fill="#FF9966"/>
+  <rect x="102" y="160" width="34" height="16" fill="#9999CC"/>
+  <rect x="102" y="180" width="34" height="12" fill="#CC99CC"/>
+  <rect x="102" y="196" width="34" height="12" fill="#FF9966"/>
+  <rect x="102" y="212" width="34" height="16" fill="#9999CC"/>
+  <rect x="102" y="232" width="34" height="12" fill="#CC99CC"/>
+  <rect x="102" y="248" width="34" height="12" fill="#FF9966"/>
+  <rect x="102" y="264" width="34" height="16" fill="#9999CC"/>
+  <rect x="102" y="284" width="34" height="26" fill="#CC99CC"/>
+  <path transform="translate(64 376) scale(1 -1)" d="M0 62V36A36 36 0 0 1 36 0H120V10H90A18 18 0 0 0 72 28V62Z" fill="#FFCC66"/>
+  <rect x="188" y="366" width="174" height="10" fill="#9999CC"/>
+  <rect x="366" y="366" width="266" height="10" fill="#FF9966"/>
+  <rect x="143" y="55" width="402" height="248" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="344.0" y="184.0" font-size="14" fill="#fff" text-anchor="middle">MAIN DISPLAY</text>
+  <rect x="553" y="55" width="78" height="302" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="592.0" y="194.0" font-size="12" fill="#fff" text-anchor="middle">GAUGES</text><text x="592.0" y="211.0" font-size="12" fill="#fff" text-anchor="middle">AND</text><text x="592.0" y="228.0" font-size="12" fill="#fff" text-anchor="middle">READINGS</text>
+  <rect x="143" y="309" width="402" height="48" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="344.0" y="338.0" font-size="14" fill="#fff" text-anchor="middle">STRIP: TABS OR READOUT ROWS</text>
+</svg>

@@ -18,7 +18,7 @@ take each place, and the pattern keeps its shape.
 The look is where a pattern is at home. A pattern may be used in the other look if it takes on that
 look's sizes and colors ([K2](../looks.md#k2-a-screen-keeps-to-one-look)).
 
-Whole screens, which combine several patterns, are not written yet.
+Whole screens, which combine several patterns, are in [Layouts](../layouts/README.md).
 
 ## How a page is laid out
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="The bracket screen: a bar along the top and the bottom, a sidebar, and one readout inside">
+  <rect width="640" height="384" fill="#000"/>
+  <path transform="translate(8 8) scale(1 1)" d="M0 60V32A32 32 0 0 1 32 0H140V14H80A16 16 0 0 0 64 30V60Z" fill="#CC99CC"/>
+  <rect x="152" y="8" width="26" height="14" fill="#9999CC"/>
+  <rect x="182" y="8" width="46" height="14" fill="#FF9966"/>
+  <rect x="232" y="8" width="21" height="14" fill="#CC99CC"/>
+  <rect x="257" y="8" width="58" height="14" fill="#FF9900"/>
+  <rect x="319" y="8" width="81" height="14" fill="#9999CC"/>
+  <text x="632" y="36" font-size="30" fill="#FF9900" text-anchor="end">BANNER</text>
+  <rect x="8" y="72" width="64" height="26" fill="#FF9966"/>
+  <rect x="8" y="102" width="64" height="40" fill="#CC99CC"/>
+  <rect x="8" y="146" width="64" height="18" fill="#FF9900"/>
+  <rect x="8" y="168" width="64" height="30" fill="#9999CC"/>
+  <rect x="8" y="202" width="64" height="26" fill="#FFCC66"/>
+  <rect x="8" y="232" width="64" height="40" fill="#FF9966"/>
+  <rect x="8" y="276" width="64" height="18" fill="#CC99CC"/>
+  <rect x="8" y="298" width="64" height="22" fill="#FF9900"/>
+  <path transform="translate(8 376) scale(1 -1)" d="M0 52V32A32 32 0 0 1 32 0H140V14H80A16 16 0 0 0 64 30V52Z" fill="#CC99CC"/>
+  <rect x="152" y="362" width="92" height="14" fill="#FF9966"/>
+  <rect x="248" y="362" width="164" height="14" fill="#9999CC"/>
+  <rect x="416" y="362" width="68" height="14" fill="#FF9900"/>
+  <path d="M488 362H625A7 7 0 0 1 625 376H488Z" fill="#CC99CC"/>
+  <rect x="93" y="47" width="370" height="238" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="278.0" y="171.0" font-size="14" fill="#fff" text-anchor="middle">MAIN READOUT</text>
+  <rect x="471" y="47" width="160" height="238" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="551.0" y="162.5" font-size="14" fill="#fff" text-anchor="middle">LIST OF</text><text x="551.0" y="179.5" font-size="14" fill="#fff" text-anchor="middle">READINGS</text>
+  <rect x="93" y="293" width="238" height="60" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="212.0" y="328.0" font-size="14" fill="#fff" text-anchor="middle">READOUT ROWS</text>
+  <rect x="339" y="293" width="292" height="60" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="485.0" y="328.0" font-size="14" fill="#fff" text-anchor="middle">CONTROLS</text>
+</svg>
