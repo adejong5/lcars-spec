@@ -36,9 +36,9 @@ own setting. At first, sounds for presses must be off, and sounds for alerts mus
 
 | Event | Sound | From |
 |---|---|---|
-| **Press** | One tone at about 1600 to 1760 Hz, 50 to 60 ms | Web, ESP32 |
+| **Press, or moving to another screen** | One tone at about 1600 to 1760 Hz, 50 to 60 ms | Web, ESP32 |
 | **Done** | Two tones that rise, from 1200 to 1800 Hz, 60 and 80 ms | ESP32. Web uses one higher tone, at 2200 Hz |
-| **Refused, or moving between screens** | One low tone at about 900 Hz, 80 to 90 ms. Its meaning is [open](#where-the-sources-disagree) | Web, ESP32 |
+| **Refused** | One low tone at about 900 Hz, 80 to 90 ms | Web, ESP32 |
 | **Warning** | Three equal tones at 1400 Hz, 50 ms each, 30 ms apart | ESP32 |
 | **Red alert** | A tone that climbs from 600 to 900 Hz and falls back, over 0.8 seconds | Web |
 | **Started up** | Four tones that rise, 880, 1320, 1760 and 2200 Hz, in about a third of a second | ESP32 |
@@ -47,7 +47,8 @@ A tone may stay at one pitch, or fall quickly to about 60% of it. ESP32 does the
 wave. Web does the second, with a softer sine wave.
 
 - **Why:** the pattern carries the meaning. Rising says yes, low says no, and repeated says look.
-- **Standing:** Proposed, as a combination of the two.
+- **Standing:** Proposed, as a combination of the two. The meaning of the low tone is adopted, and was
+  a [settled conflict](#settled-conflicts).
 
 ### U5. Dragging, hovering and changing values are silent
 
@@ -69,14 +70,6 @@ one.
 - **From:** LCARdS for a sound at the start and the end. The rest is this specification's own.
 - **Standing:** Proposed.
 
-## Where the sources disagree
-
-This is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| What the low tone means | ESP32 uses it for moving to another screen. Web uses it for a press that was refused |
-
 ## Settled conflicts
 
 The maintainer's choices, with the positions that were considered.
@@ -84,3 +77,4 @@ The maintainer's choices, with the positions that were considered.
 | Topic | Positions | Choice |
 |---|---|---|
 | Sound at first | LCARdS is silent until someone turns sound on. ESP32 and Web sound on every press, unless the maker leaves it out | Off, except for alerts (U3) |
+| What the low tone means | ESP32 uses it for moving to another screen. Web uses it for a press that was refused | A press that was refused (U4) |
