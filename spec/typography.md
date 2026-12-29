@@ -36,7 +36,7 @@ any project ship it. Tungsten may be used by those who have it.
 - **Why:** a fallback of normal width runs far wider, breaks the layout and loses the look.
 - **From:** ESP32, Web and Duotronic for Antonio. LCARdS for condensed capitals. Web for the
   fallback. HA-LCARS and Duotronic's draft for Tungsten.
-- **Standing:** Proposed. Duotronic's draft ends its list of faces with system faces that are
+- **Standing:** Adopted. Duotronic's draft ends its list of faces with system faces that are
   not condensed.
 
 ## Size
@@ -73,7 +73,7 @@ that carries information may be drawn smaller.
   FAA's [Human Factors Design Standard](https://hf.tc.faa.gov/hfds/download-hfds/hfds_pdfs/Ch5_Displays_and_printers.pdf),
   since no application gives any. It prefers characters of 20 to 22 minutes of arc, and sets
   15 as the least for one kind of display.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 | Read from | Least, at 15 minutes of arc | Preferred, at 20 |
 |---|---|---|
@@ -98,7 +98,7 @@ should all have the same width.
 - **Why:** digits of the same value then sit under each other, and a changing number does not
   shift.
 - **From:** LCARdS and Web for the alignment. Web for the even digits.
-- **Standing:** Proposed. The equal decimal places are this specification's own.
+- **Standing:** Adopted. The equal decimal places are this specification's own.
 
 ### T7. Text sits on the right
 
@@ -150,8 +150,7 @@ in capitals.
 - **From:** LCARdS and Duotronic for the heading. Duotronic's draft for large text. An example in
   LCARdS's documentation for the small label. Web's title, drawn on its bar, is a little under
   half the bar's height.
-- **Standing:** Adopted for large text, which was a [settled conflict](#settled-conflicts). The
-  sizes for headings and small labels are proposed.
+- **Standing:** Adopted. The size of large text was a [settled conflict](#settled-conflicts).
 
 ## Where the sources disagree
 

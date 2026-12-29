@@ -14,7 +14,7 @@ is, how many colors show at once, how large the title is and what the main displ
 - **Why:** changing colors alone does not turn one production's screen into another's.
 - **From:** Duotronic for themes that change only color. LCARdS for the differences between
   looks.
-- **Standing:** Proposed, as a combination of the two. LCARdS finds that most of a look comes
+- **Standing:** Adopted, as a combination of the two. LCARdS finds that most of a look comes
   from its colors, and that one layout can pass for either look.
 
 ### K2. A screen keeps to one look
