@@ -41,7 +41,7 @@ pixels wide, so its measures are rough and most of its small text cannot be read
 | Measured | Here | The rule |
 |---|---|---|
 | Bar width to bar height | 3.2 for the upper elbow | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
-| Outer curve to bar width | About 0.3, circular | About 0.5, up to 0.67, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-about-half-the-bar-width)) |
+| Outer curve to bar width | About 0.3, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
 | Upper bar to lower bar | 18 pixels and 12 | The same ([G5](../spec/geometry.md#g5-matching-elbows-match-exactly)) |
 | Gaps | 1 to 3 pixels between blocks, 8 to 9 between columns and between the frame and the bezel | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
 | Height of the title's capitals | The full bar, about 9% of the display | The full bar ([T10](../spec/typography.md#t10-text-in-a-bar-is-sized-by-its-job)), 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |
@@ -80,7 +80,7 @@ A production panel, lit from behind and seen square on.
 | Measured | Here | The rule |
 |---|---|---|
 | Bar width to bar height | 7.3 | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
-| Outer curve to bar width | About 0.34, circular | About 0.5, up to 0.67, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-about-half-the-bar-width)) |
+| Outer curve to bar width | About 0.34, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
 | Inner curve to outer curve | About 0.7, circular | About 0.5 ([G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
 | Gaps | 5 to 7 pixels between blocks and segments, 14 between the two bars | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
 | Height of the banner's capitals | About 5% of the display | 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |

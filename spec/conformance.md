@@ -41,7 +41,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | The frame has at least one elbow, with a curved outer and inner corner | [L2](principles.md#l2-elbows-make-the-frame) |
 | ☐ | A black gap parts every block, segment and bar | [L3](principles.md#l3-black-gaps-part-the-pieces) |
 | ☐ | Every part is filled with flat color: no gradient, shadow, bevel or glow | [L4](principles.md#l4-color-is-flat) |
-| ☐ | The curves are circular, and every cap is a half circle | [G2](geometry.md#g2-the-outer-curve-is-about-half-the-bar-width), [G6](geometry.md#g6-a-cap-is-half-a-circle) |
+| ☐ | The curves are circular, and every cap is a half circle | [G2](geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width), [G6](geometry.md#g6-a-cap-is-half-a-circle) |
 | ☐ | Nothing touches an elbow's inner curve | [S2](spacing.md#s2-content-clears-the-inner-curve) |
 | ☐ | There is a banner, and one part is clearly the largest, unless the screen is a tile wall | [Y1](layouts/README.md#regions) |
 

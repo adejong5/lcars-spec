@@ -22,18 +22,18 @@ worked out from those two.
 - **Standing:** Adopted. Duotronic sets each curve by hand for each screen size, and lands on
   similar ratios.
 
-### G2. The outer curve is about half the bar width
+### G2. The outer curve is a third to two thirds of the bar width
 
-An elbow's outer curve should have a radius of half its bar width. Up to two thirds is usual.
+An elbow's outer curve should have a radius of a third to two thirds of its bar width. Half is usual.
 Both of an elbow's curves must be circular, not elliptical.
 
 - **Why:** the corner then sweeps through the vertical part and does not read as a rounded box.
-- **From:** LCARdS and CSS for half. Web for just under half, across the width of its elliptical curve. Duotronic for up to two thirds.
-- **Standing:** Adopted, as a range that covers the four. The shape of the curve was a
-  [settled conflict](#settled-conflicts).
+- **From:** LCARdS and CSS for half. Web for just under half, across the width of its elliptical curve. Duotronic for up to two thirds. The
+  maintainer for a third, to take in the panels below.
+- **Standing:** Adopted. The range and the shape of the curve were
+  [settled conflicts](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), and [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
-  for the circular curves.
-- **Differs in:** the same two images, whose outer curves are about a third of the bar width.
+  with outer curves of about a third.
 
 ### G3. The inner curve is about half the outer curve
 
@@ -126,6 +126,7 @@ ESP32's square outer corner differs from [L2](principles.md), which asks for a c
 
 | Topic | Positions | Choice |
 |---|---|---|
+| Size of the outer curve | LCARdS and CSS use half the bar width, Web just under half, and Duotronic up to two thirds. Two panels from *The Next Generation* show about a third | A third to two thirds, with half as usual (G2) |
 | Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones | Circular only (G2) |
 | Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS's example screens go down to 18 for classic bars and 12 for *Picard* ones. Duotronic's bars are 28 on a large screen and go down to 10 | None. The look decides (G8) |
 | Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. Duotronic, R and CSS make it about five to nine times as thick. LCARdS's example screens range from two to nine | Anywhere from two to nine times (G9) |

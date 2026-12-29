@@ -66,11 +66,15 @@
       },
       "outer-curve": {
         "$value": 0.5,
-        "$description": "G2. Outer curve, as a share of the bar width"
+        "$description": "G2. Usual outer curve, as a share of the bar width"
+      },
+      "outer-curve-min": {
+        "$value": 0.333,
+        "$description": "G2. Smallest outer curve, as a share of the bar width"
       },
       "outer-curve-max": {
         "$value": 0.667,
-        "$description": "G2. Largest usual outer curve, as a share of the bar width"
+        "$description": "G2. Largest outer curve, as a share of the bar width"
       },
       "inner-curve": {
         "$value": 0.5,
