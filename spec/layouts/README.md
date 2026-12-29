@@ -17,7 +17,7 @@ Arrangements of a whole screen, one page each. Choose a layout by the question t
 | What do the measurements show? | [Data screen](data-screen.md) |
 | Who, what or when? | [List](list.md) |
 | How do the two sides compare? | [Wings](wings.md) |
-| Which of these needs me? | [Tile wall](tile-wall.md) |
+| Which of these needs me? |
 | How is the system I choose? | [Switchable display](switchable-display.md) |
 
 If none fits, start from the standard layout. Any layout can be drawn in either look.
@@ -65,6 +65,15 @@ separate groups, with a filler block between them.
 - **Standing:** Adopted. This was a [settled conflict](#settled-conflicts). What parts the groups is
   this specification's own.
 
+### Frames inside the frame
+
+**Y5.** Only a [tile wall](tile-wall.md) may put a frame around every part. Other layouts should
+frame only their groups of controls, and head the rest with [text bars](../components/text-bar.md).
+
+- **Why:** when everything has a frame, everything looks equally important. On a tile wall it is.
+- **From:** Duotronic for the few frames. LCARdS for the tile wall.
+- **Standing:** Adopted. This was a [settled conflict](#settled-conflicts).
+
 ## How a page is laid out
 
 Each page has the question, a drawing, when to use the layout and when not to, a table of its
@@ -90,14 +99,6 @@ What a page adds beyond the rules it links to is **proposed** until the maintain
 | Web | Bridge console, PADD, wall panel | Standard, PADD, tile wall |
 | ESP32 | Standard frame | Standard |
 
-## Where the sources disagree
-
-This is open until the maintainer chooses.
-
-| Topic | Positions | Affects |
-|---|---|---|
-| Frames inside the frame | Duotronic frames only a few groups on a screen, and heads the rest with bars. LCARdS's tile wall frames every tile | [Tile wall](tile-wall.md) |
-
 ## Settled conflicts
 
 The maintainer's choices, with the positions that were considered.
@@ -105,3 +106,4 @@ The maintainer's choices, with the positions that were considered.
 | Topic | Positions | Choice |
 |---|---|---|
 | What the sidebar holds | Duotronic keeps it for moving between screens. LCARdS also puts switches and other controls in it | Both, in separate groups (Y4) |
+| Frames inside the frame | Duotronic frames only a few groups on a screen, and heads the rest with bars. LCARdS's tile wall frames every tile | Every part only on a tile wall (Y5) |
