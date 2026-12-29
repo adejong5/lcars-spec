@@ -95,6 +95,26 @@ A proposed rule becomes adopted when the maintainer confirms it.
 
 A new chapter adds its letter here.
 
+## When a rule changes
+
+A pull request that changes a rule must also recheck every [library](../library/README.md) image
+linked to it. An image is linked when the rule names it, or when the image's page links to the rule.
+
+1. **Find them.** `python3 tools/reviews.py` lists the images whose rules changed.
+2. **Look at each picture again,** beside the new wording.
+3. **Correct what is out of date:** the image's page, which quotes the rule under Measures, and the
+   rule's *Shown in* and *Differs in* lines.
+4. **Look through the other images too.** One that was not linked may now show the rule, or differ
+   from it. The script cannot find these.
+5. **Record it** with `python3 tools/reviews.py --done` and the images' ids, also when nothing had to
+   be corrected.
+
+An image that no longer fits does not block the change. It moves to *Differs in*. Its
+[grade](../library/README.md#grades) stays, because a grade says what kind of picture it is.
+
+A check runs the script on every pull request, and fails until the images are recorded. It knows that
+a rule changed, not whether anyone looked.
+
 ## Must, should and may
 
 | Word | Meaning |
