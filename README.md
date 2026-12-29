@@ -67,6 +67,7 @@ help most:
 ```text
 README.md            this file
 AGENTS.md            rules for AI agents working here
+.github/             the form for a new pull request
 spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
 tokens/              colors, proportions and times, in the Design Tokens format
