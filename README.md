@@ -32,7 +32,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 | [Typography](spec/typography.md) | Draft. Typeface, size and placement of text |
 | [Looks](spec/looks.md) | Draft. Classic and *Picard* screens, and how dense a screen is |
 | [Motion](spec/motion.md) | Draft. Blinks, opening a screen, alerts and flash safety |
-| [Vocabulary](spec/vocabulary.md) | Draft, with one open question |
+| [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values. No example images yet |
 | Everything else | Not started |
 
