@@ -49,7 +49,7 @@ The question *what is this doing, and what can I do about it* belongs to the
 | Bar height | 24 pixels, 3% of the height | [G8](geometry.md#g8-the-look-decides-how-thick-the-frame-is) |
 | Bar width to bar height | 5.3 to 1 | [G9](geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high) |
 | Outer and inner curve | 64 and 32 pixels | [G2](geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width), [G3](geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve) |
-| Gap | 8 pixels everywhere | [S1](spacing.md#s1-one-gap-size-everywhere) |
+| Gaps | 8 pixels between pieces, and 16 between bars, columns and frames | [S1](spacing.md#s1-two-gap-sizes-narrow-and-wide) |
 | Content starts at | 40 pixels right of the sidebar, past the curve | [S2](spacing.md#s2-content-clears-the-inner-curve) |
 
 The header takes a quarter of the height, a little more than the layout suggests, because the quick

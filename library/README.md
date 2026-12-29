@@ -44,7 +44,7 @@ pixels wide, so its measures are rough and most of its small text cannot be read
 | Bar width to bar height | 3.2 for the upper elbow | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
 | Outer curve to bar width | About 0.3, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
 | Upper bar to lower bar | 18 pixels and 12 | The same ([G5](../spec/geometry.md#g5-matching-elbows-match-exactly)) |
-| Gaps | 1 to 3 pixels between blocks, 8 to 9 between columns and between the frame and the bezel | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
+| Gaps | 1 to 3 pixels between blocks, 8 to 9 between columns and between the frame and the bezel | Two sizes, the wide one 2 to 4 times the narrow ([S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
 | Height of the title's capitals | The full bar, about 9% of the display | The full bar ([T10](../spec/typography.md#t10-text-in-a-bar-is-sized-by-its-job)), 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |
 
 The picture is redder than [TNG 2357](../themes/tng-2357.md) by 5 to 20 degrees of hue in OKLCH.
@@ -73,7 +73,7 @@ show around it. The picture is dark, and sharp enough to measure.
 | Bar width to bar height | 5.8 | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
 | Outer curve to bar width | About 0.67 on the upper elbow, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
 | Inner curve to outer curve | About 0.4 | About 0.5 ([G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
-| Gaps | 2 to 3 pixels between blocks and segments, about 10 between the two bars | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
+| Gaps | 2 to 3 pixels between blocks and segments, about 10 between the two bars | Two sizes, the wide one 2 to 4 times the narrow ([S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
 | Height of the banner's capitals | About 7.5% of the display | 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |
 
 Two colors of [TNG 2357](../themes/tng-2357.md) are likely matches by hue, though much darker here:
@@ -118,7 +118,7 @@ A production panel, lit from behind and seen square on.
 | Bar width to bar height | 7.3 | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
 | Outer curve to bar width | About 0.34, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
 | Inner curve to outer curve | About 0.7, circular | About 0.5 ([G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
-| Gaps | 5 to 7 pixels between blocks and segments, 14 between the two bars | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
+| Gaps | 5 to 7 pixels between blocks and segments, 14 between the two bars | Two sizes, the wide one 2 to 4 times the narrow ([S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
 | Height of the banner's capitals | About 5% of the display | 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |
 
 ### `tng-descent-p2`
@@ -134,7 +134,7 @@ Part of a production panel, lit from behind and close up. It may be cropped.
 | Measured | Here | The rule |
 |---|---|---|
 | Pill width to height | 2.3 | 2 to 4 ([pill](../spec/components/pill.md)) |
-| Gaps | About 17 pixels between rows and 22 between columns | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
+| Gaps | About 17 pixels between rows and 22 between columns | Two sizes, the wide one 2 to 4 times the narrow ([S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
 
 ## Clips
 

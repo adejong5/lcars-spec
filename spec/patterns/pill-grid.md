@@ -9,7 +9,7 @@ Sets out many controls of one system so that each can be found again.
 | **Made of** | [Pills](../components/pill.md), and a large number for each group |
 | **Where it goes** | In the content area, or in the deck below a main display |
 | **Arrangement** | Rows and columns, in groups. The number is at the left of its group |
-| **Size** | Every pill in the grid is the same size ([B5](../components/README.md#size-to-press)), with one gap between them ([S1](../spacing.md#s1-one-gap-size-everywhere)). The number uses the large text size |
+| **Size** | Every pill in the grid is the same size ([B5](../components/README.md#size-to-press)), with the narrow gap between them ([S1](../spacing.md#s1-two-gap-sizes-narrow-and-wide)). The number uses the large text size |
 | **Color** | Each group has one or two frame colors, and neighboring groups differ. A pill that shows a state takes the color of its state ([C5](../color.md#c5-parts-that-show-a-state-take-its-color)) |
 | **Text** | A name on every pill that can be pressed ([B4](../components/README.md#control-or-readout)) |
 | **Pill ends** | Round at both ends, also where two pills are side by side. This was a [settled conflict](README.md#settled-conflicts) |

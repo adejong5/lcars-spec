@@ -16,7 +16,7 @@ Parts the title from the content with two bars, one above the other.
 
 **Avoid**
 
-- More than one gap of space between the two bars. They then read as two frames.
+- More than a wide gap between the two bars ([S1](../spacing.md#s1-two-gap-sizes-narrow-and-wide)). They then read as two frames.
 - Content between the bars and the title that belongs to the main display.
 
 **Shown in:** [`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1).

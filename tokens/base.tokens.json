@@ -81,6 +81,14 @@
         "$description": "G3. Inner curve, as a share of the outer curve"
       }
     },
+    "gap-wide-min": {
+      "$value": 2,
+      "$description": "S1. Least wide gap, as a multiple of the narrow gap"
+    },
+    "gap-wide-max": {
+      "$value": 4,
+      "$description": "S1. Greatest wide gap, as a multiple of the narrow gap"
+    },
     "cap-radius": {
       "$value": 0.5,
       "$description": "G6. Radius of a cap, as a share of the bar height"

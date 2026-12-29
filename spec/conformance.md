@@ -137,7 +137,7 @@ A screen can pass every check and still look like an imitation. These *should* r
 the difference:
 
 - Many small parts around one large one ([L8](principles.md#l8-many-small-parts-surround-one-large-one)).
-- One gap size everywhere ([S1](spacing.md#s1-one-gap-size-everywhere)).
+- Two gap sizes, one narrow and one wide ([S1](spacing.md#s1-two-gap-sizes-narrow-and-wide)).
 - Bars and sidebars split into pieces of different lengths ([L3](principles.md#l3-black-gaps-part-the-pieces)).
 - Few places with the accent ([C2](color.md#c2-the-accent-is-rare)).
 - Four text sizes at most, with nothing between large and small ([T11](typography.md#t11-a-screen-uses-four-text-sizes-at-most)).
