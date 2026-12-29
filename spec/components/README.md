@@ -60,7 +60,7 @@ Readouts and patterns are not written yet.
 
 ### Groups of controls
 
-**B3.** Controls that belong together should share a [bezel](bezel.md) with the name of the group.
+**B3.** Controls that belong together, other than those in the sidebar, should share a [bezel](bezel.md) with the name of the group.
 
 - **Why:** the frame says that everything inside it can be pressed.
 - **From:** Duotronic.
@@ -68,8 +68,14 @@ Readouts and patterns are not written yet.
 
 ### Control or readout
 
-[P1](../principles.md#p1-a-control-never-looks-like-a-readout) says that a control must not look like a readout.
-How the two are told apart is [open](#where-the-sources-disagree).
+**B4.** Controls must sit in a framed group of their own or in the [sidebar](sidebar.md), and each
+must carry a name. A readout must not be put in such a group, but may use the same shapes
+elsewhere. Filler has only a code, or no text.
+
+- **Why:** [P1](../principles.md#p1-a-control-never-looks-like-a-readout) says that a control must
+  not look like a readout. One glance at the group shows what can be pressed.
+- **From:** Duotronic.
+- **Standing:** Adopted. How the two are told apart was a [settled conflict](#settled-conflicts).
 
 ## How a page is laid out
 
@@ -84,5 +90,12 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Telling a control from a readout | Duotronic draws both as pills, and marks controls by putting them in a bezel of their own. Its filler blocks have no name. Web makes every colored block a button. LCARdS uses the same blocks for controls and for decoration |
 | Smallest size to press | Web asks for at least 32 pixels. LCARdS's example screens have blocks and pills of 24 to 30 pixels. The others give no limit |
+
+## Settled conflicts
+
+The maintainer's choices, with the positions that were considered.
+
+| Topic | Positions | Choice |
+|---|---|---|
+| Telling a control from a readout | Duotronic draws both as pills, and marks controls by putting them in a bezel of their own. Its filler blocks have no name. Web makes every colored block a button. LCARdS uses the same blocks for controls and for decoration | By its group and its name (B4) |
