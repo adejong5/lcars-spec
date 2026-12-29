@@ -17,7 +17,7 @@
 
 | Region | Size | Holds | Needed |
 |---|---|---|---|
-| **Tiles** | Six to twelve, all the same size | A name, one reading or picture, and at most one row of controls | Yes |
+| **Tiles** | Six to twelve, all the same size | A name, a few readings, one gauge, chart or picture, and at most one row of controls | Yes |
 | **Summary** | One line under the banner | How many are in order and how many are not | May be dropped |
 | **Sidebar** | About 10% of the width | [Blocks](../components/sidebar.md) that open the other screens, switches in a group of their own, and filler | Yes |
 | **Closing bar** | One bar at the foot | The end of the frame | May be dropped |
@@ -31,7 +31,7 @@
 | **State** | A tile that needs attention takes the accent or the alert color on its frame |
 | **Large numbers** | A wall of plain readings may drop the frames and show each value as large as it will go, to be read from across the room |
 | **Classic** | Tiles with a colored [elbow](../components/elbow.md) each |
-| ***Picard*** | Thin gray frames, with one in the accent |
+| ***Picard*** | Thin gray frames closed on all four sides, with a thicker upper bar for the name. The active ones take the accent |
 | **Wide screen** | Four or five columns |
 | **Square screen** | Three by three |
 | **Tall screen** | Two columns |
