@@ -46,8 +46,21 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [A worked example](spec/example.md) | Draft. One screen, from a question to a drawing |
 | [Tokens](tokens/README.md) | Draft. The colors, proportions and times as files a program can read |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
-| [Themes](themes/README.md) | Ten themes with color values |
-| Everything else | Not started |
+| [Themes](themes/README.md) | Ten themes with color values, six colors matched to an image |
+| [Library](library/README.md) | Four images from *The Next Generation*, described and measured. More are wanted |
+
+## Feedback
+
+Comments are welcome as [issues](https://github.com/adejong5/lcars-spec/issues/new), however small. These
+help most:
+
+- **A rule that seems wrong,** or that did not work when you built a screen with it.
+- **A page that is hard to follow,** or a word that is not explained.
+- **An LCARS project that does it differently,** and whose license allows its ideas to be used here.
+- **A screen from an episode or film** that shows a rule, or goes against one. Name the episode and the
+  time, and link to the picture. Do not attach it.
+
+[Contributing](CONTRIBUTING.md) says how to propose a change.
 
 ## Layout
 
