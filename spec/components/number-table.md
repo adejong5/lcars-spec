@@ -19,4 +19,6 @@ Shows many readings in a small space.
 - A box or grid lines around the numbers. They sit on black.
 - A colored header row.
 
+**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1).
+
 **From:** LCARdS.

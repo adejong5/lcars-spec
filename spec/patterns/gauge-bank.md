@@ -8,7 +8,7 @@ Compares several readings of the same kind at a glance.
 |---|---|
 | **Made of** | Upright [gauges](../components/gauge.md), each with a number block at its top and its foot |
 | **Where it goes** | Beside a [code-block column](code-block-column.md), or in a row below the main display |
-| **Arrangement** | Side by side, with one gap between them ([S1](../spacing.md#s1-one-gap-size-everywhere)) |
+| **Arrangement** | Side by side, with one gap between them ([S1](../spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
 | **Size** | Every gauge is the same size, narrow and tall. On a narrow gauge, leave out the numbers on the scale and keep the ticks |
 | **Scale** | One scale for the whole bank, with a long tick at each major step |
 | **Color** | Frame tones, with the accent or the alert color for a value past its limit |

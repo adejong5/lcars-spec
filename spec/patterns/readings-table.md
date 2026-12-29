@@ -19,4 +19,6 @@ Puts the numbers that matter beside the title, in space that would otherwise be 
 - A box around the table.
 - Numbers that mean nothing. That is a [cascade as filler](cascade-filler.md).
 
+**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1), with the table below the title and not beside it.
+
 **From:** LCARdS.

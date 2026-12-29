@@ -7,15 +7,16 @@ The [vocabulary](../spec/vocabulary.md#color) calls such a list a palette, and a
 assignment of its colors to roles. These files hold the colors only. The roles are in
 [Color](../spec/color.md#roles-in-each-theme).
 
-**No color here has been matched to a source image yet.** Every value was copied from another
-project's palette, and none of those projects says which image a color came from. "Seen in"
-therefore reads "Unsourced" throughout. That is not a fault: an image demonstrates a color, and a
-color does not need one.
+**Six colors have been matched to an image,** three each in [TNG 2357](tng-2357.md) and
+[TNG 2369](tng-2369.md). All are approximate.
+Every value was copied from another project's palette, and none of those projects says which image a
+color came from. A color with no known image reads "Unsourced" under "Seen in". That is not a fault:
+an image demonstrates a color, and a color does not need one.
 
 | Theme | Colors | Values from | Matched to an image |
 |---|---|---|---|
-| [TNG 2357](tng-2357.md) | 9 | trekcolors | 0 |
-| [TNG 2369](tng-2369.md) | 8 | trekcolors | 0 |
+| [TNG 2357](tng-2357.md) | 9 | trekcolors | 3 |
+| [TNG 2369](tng-2369.md) | 8 | trekcolors | 3 |
 | [TNG 2375](tng-2375.md) | 8 | trekcolors | 0 |
 | [TNG 2379](tng-2379.md) | 8 | trekcolors | 0 |
 | [Classic](classic.md) | 15 + 24 | TheLCARS.com, Duotronic LCARS | 0 |
@@ -35,11 +36,11 @@ color does not need one.
 | **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colors that look alike |
 | **RGB565** | The 16-bit value for embedded displays |
 | **Contrast** | The contrast ratio with black, rounded down. It is the same for black text on the color and for text in that color on black. Text needs 4.5 ([C8](../spec/color.md#c8-text-has-a-contrast-of-at-least-45-to-1)) |
-| **Seen in** | The ids of the [source images](source-images.md) that show the color, each with where in the picture and the approximate value measured there. "Unsourced" means none is known |
+| **Seen in** | The ids of the [library images](../library/README.md) that show the color, each with where in the picture and the approximate value measured there. "Unsourced" means none is known |
 
 ## Adding a sighting
 
-1. Give the image a row in [`source-images.md`](source-images.md).
+1. Give the image a row in the [library](../library/README.md).
 2. Measure a flat, evenly lit part of the block, away from its edges, and take the median of
    the pixels.
 3. Find the theme color it stands for, as described under
@@ -60,8 +61,8 @@ to equal the theme's.
   the same way. If every block is a little warm or dim, allow for that before matching.
 - **Pick the nearest color in the theme.** If two are about as near, list the sighting under
   both and add "or" and the other's name.
-- **If nothing in the theme is near,** record no match. Note the color in the image's row in
-  `source-images.md`, since it may be one the theme is missing.
+- **If nothing in the theme is near,** record no match. Note the color under the image's entry in
+  the [library](../library/README.md), since it may be one the theme is missing.
 
 There is no numeric limit for "near" yet. One can be set once there are images to test it on.
 

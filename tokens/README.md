@@ -44,9 +44,12 @@ the rule too.
 | `color.level.alert` | `#FF2200` | A value past its limit | [C6](../spec/color.md#c6-levels-run-from-cool-to-warm-to-alert) |
 | `ratio.elbow.bar-width-min` | 2 | Least bar width, as a multiple of the bar height | [G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high) |
 | `ratio.elbow.bar-width-max` | 9 | Greatest bar width, as a multiple of the bar height | [G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high) |
-| `ratio.elbow.outer-curve` | 0.5 | Outer curve, as a share of the bar width | [G2](../spec/geometry.md#g2-the-outer-curve-is-about-half-the-bar-width) |
-| `ratio.elbow.outer-curve-max` | 0.667 | Largest usual outer curve, as a share of the bar width | [G2](../spec/geometry.md#g2-the-outer-curve-is-about-half-the-bar-width) |
+| `ratio.elbow.outer-curve` | 0.5 | Usual outer curve, as a share of the bar width | [G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width) |
+| `ratio.elbow.outer-curve-min` | 0.333 | Smallest outer curve, as a share of the bar width | [G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width) |
+| `ratio.elbow.outer-curve-max` | 0.667 | Largest outer curve, as a share of the bar width | [G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width) |
 | `ratio.elbow.inner-curve` | 0.5 | Inner curve, as a share of the outer curve | [G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve) |
+| `ratio.gap-wide-min` | 2 | Least wide gap, as a multiple of the narrow gap | [S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide) |
+| `ratio.gap-wide-max` | 4 | Greatest wide gap, as a multiple of the narrow gap | [S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide) |
 | `ratio.cap-radius` | 0.5 | Radius of a cap, as a share of the bar height | [G6](../spec/geometry.md#g6-a-cap-is-half-a-circle) |
 | `ratio.text.block` | 0.5 | Cap height in a small block, as a share of its height | [T3](../spec/typography.md#t3-text-is-sized-to-its-block-or-button) |
 | `ratio.text.button` | 0.25 | Cap height of each line on a button, as a share of its height | [T3](../spec/typography.md#t3-text-is-sized-to-its-block-or-button) |

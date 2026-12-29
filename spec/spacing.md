@@ -6,15 +6,21 @@ names of the sources.
 
 ## Rules
 
-### S1. One gap size everywhere
+### S1. Two gap sizes, narrow and wide
 
-Every gap between blocks, segments, bars and frames on a screen should be the same size. The
-space around text and between lines of content is not a gap in this sense.
+A screen should use two sizes of gap and no others. The narrow one parts the pieces of one bar, stack
+or grid. The wide one parts separate bars, columns and frames, and should be two to four times the
+narrow one. The space around text and between lines of content is not a gap in this sense.
 
-- **Why:** an even gap reads as a seam running through the whole screen. An uneven one reads as
-  a mistake.
-- **From:** LCARdS.
-- **Standing:** Adopted. The number of sizes was a [settled conflict](#settled-conflicts).
+- **Why:** the narrow gap reads as a seam within one part, and the wide one shows where the next part
+  begins. Any other size reads as a mistake.
+- **From:** Duotronic and CSS for the two sizes, with the wide one twice the narrow. The maintainer for
+  up to four times, to take in the displays below.
+- **Standing:** Adopted. The number of sizes was a [settled conflict](#settled-conflicts). Most
+  drawings in this specification are simplified and use one size. The [example](example.md) uses both.
+- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), with a wide gap of about twice the narrow one.
+  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1), with three times or more.
+  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1), with about four times.
 
 ### S2. Content clears the inner curve
 
@@ -58,5 +64,5 @@ should have the same height and spacing as those rows.
 
 | Topic | Positions | Choice |
 |---|---|---|
-| One gap or several | LCARdS uses one size everywhere on a screen. Duotronic and CSS use a narrow gap and one twice as wide | One size everywhere (S1) |
-| A unit grid | CSS makes every size a multiple of one unit. The others set sizes one by one | None. Sizes come from the ratios and the one gap |
+| One gap or several | LCARdS uses one size everywhere on a screen. Duotronic and CSS use a narrow gap and one twice as wide. Three displays from *The Next Generation* have a wide gap two to four times the narrow one | Two, narrow and wide (S1) |
+| A unit grid | CSS makes every size a multiple of one unit. The others set sizes one by one | None. Sizes come from the ratios and the two gaps |

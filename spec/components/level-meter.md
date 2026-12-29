@@ -19,4 +19,6 @@ Shows how full or how high one value is, in steps.
 - A blended fill.
 - Meters with different scales side by side, with nothing to say so.
 
+**Shown in:** [`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1), lying on its side and made of cells.
+
 **From:** Duotronic. The number of segments is this specification's own.

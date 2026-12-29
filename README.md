@@ -46,7 +46,7 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [A worked example](spec/example.md) | Draft. One screen, from a question to a drawing |
 | [Tokens](tokens/README.md) | Draft. The colors, proportions and times as files a program can read |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
-| [Themes](themes/README.md) | Ten themes with color values. No example images yet |
+| [Themes](themes/README.md) | Ten themes with color values |
 | Everything else | Not started |
 
 ## Layout

@@ -21,4 +21,8 @@ Runs down one edge as a stack of blocks. It holds navigation and may hold switch
 - Blocks that all have the same height.
 - Blocks that stretch into slabs on a large screen. Add blocks instead.
 
+**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1),
+[`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1),
+[`tng-the-big-goodbye-1`](../../library/README.md#tng-the-big-goodbye-1).
+
 **From:** Duotronic for named and inert blocks. ESP32, Web and R for the column. LCARdS for the sizes and the *Picard* columns.

@@ -41,7 +41,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | The frame has at least one elbow, with a curved outer and inner corner | [L2](principles.md#l2-elbows-make-the-frame) |
 | ☐ | A black gap parts every block, segment and bar | [L3](principles.md#l3-black-gaps-part-the-pieces) |
 | ☐ | Every part is filled with flat color: no gradient, shadow, bevel or glow | [L4](principles.md#l4-color-is-flat) |
-| ☐ | The curves are circular, and every cap is a half circle | [G2](geometry.md#g2-the-outer-curve-is-about-half-the-bar-width), [G6](geometry.md#g6-a-cap-is-half-a-circle) |
+| ☐ | The curves are circular, and every cap is a half circle | [G2](geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width), [G6](geometry.md#g6-a-cap-is-half-a-circle) |
 | ☐ | Nothing touches an elbow's inner curve | [S2](spacing.md#s2-content-clears-the-inner-curve) |
 | ☐ | There is a banner, and one part is clearly the largest, unless the screen is a tile wall | [Y1](layouts/README.md#regions) |
 
@@ -137,7 +137,7 @@ A screen can pass every check and still look like an imitation. These *should* r
 the difference:
 
 - Many small parts around one large one ([L8](principles.md#l8-many-small-parts-surround-one-large-one)).
-- One gap size everywhere ([S1](spacing.md#s1-one-gap-size-everywhere)).
+- Two gap sizes, one narrow and one wide ([S1](spacing.md#s1-two-gap-sizes-narrow-and-wide)).
 - Bars and sidebars split into pieces of different lengths ([L3](principles.md#l3-black-gaps-part-the-pieces)).
 - Few places with the accent ([C2](color.md#c2-the-accent-is-rare)).
 - Four text sizes at most, with nothing between large and small ([T11](typography.md#t11-a-screen-uses-four-text-sizes-at-most)).
@@ -146,5 +146,4 @@ the difference:
 
 ## Standing
 
-The levels, and the way to state them, are this specification's own. They are **proposed** until the
-maintainer confirms them.
+The levels, and the way to state them, are this specification's own. They are **adopted**.
