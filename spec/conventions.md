@@ -79,6 +79,11 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | M | [Motion](motion.md): what may move, how fast and how far |
 | B | [Components](components/README.md): rules shared by every control |
 | Y | [Layouts](layouts/README.md): rules shared by every layout |
+| I | [Information](information.md): what goes on a screen and how much |
+| A | [Alerts and states](alerts.md): trouble, and not knowing |
+| N | [Interaction](interaction.md): what happens on a press |
+| X | [Accessibility](accessibility.md): keyboards and screen readers |
+| U | [Sound](sound.md): what sounds mean |
 
 A new chapter adds its letter here.
 
