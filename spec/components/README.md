@@ -77,20 +77,21 @@ elsewhere. Filler has only a code, or no text.
 - **From:** Duotronic.
 - **Standing:** Adopted. How the two are told apart was a [settled conflict](#settled-conflicts).
 
+### Size to press
+
+**B5.** Anything pressed by finger must have a touch area at least 8 mm wide and 8 mm tall on the
+real screen. The drawn part may be smaller, if the area around it also takes the press.
+
+- **Why:** a finger is the same size on every display, and pixels are not.
+- **From:** Web, whose 32 pixels are 8.5 mm at 96 to the inch.
+- **Standing:** Adopted. The size was a [settled conflict](#settled-conflicts).
+
 ## How a page is laid out
 
 Each page has the part's job, a drawing, a table, a short list of what to avoid, and its sources.
 The table has only the rows that apply: parts, sizes, color, text, states, motion, and how the part
 looks on classic and *Picard* screens. What a page adds beyond the rules it links to is
 **proposed** until the maintainer confirms it.
-
-## Where the sources disagree
-
-Each of these is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| Smallest size to press | Web asks for at least 32 pixels. LCARdS's example screens have blocks and pills of 24 to 30 pixels. The others give no limit |
 
 ## Settled conflicts
 
@@ -99,3 +100,4 @@ The maintainer's choices, with the positions that were considered.
 | Topic | Positions | Choice |
 |---|---|---|
 | Telling a control from a readout | Duotronic draws both as pills, and marks controls by putting them in a bezel of their own. Its filler blocks have no name. Web makes every colored block a button. LCARdS uses the same blocks for controls and for decoration | By its group and its name (B4) |
+| Smallest size to press | Web asks for at least 32 pixels. LCARdS's example screens have blocks and pills of 24 to 30 pixels. The others give no limit | About 8 mm (B5) |
