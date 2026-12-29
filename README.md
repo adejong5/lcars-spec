@@ -58,7 +58,7 @@ help most:
 - **A page that is hard to follow,** or a word that is not explained.
 - **An LCARS project that does it differently,** and whose license allows its ideas to be used here.
 - **A screen from an episode or film** that shows a rule, or goes against one. Name the episode and the
-  time, and link to the picture. Do not attach it.
+  time, and link to the picture.
 
 [Contributing](CONTRIBUTING.md) says how to propose a change.
 
@@ -67,6 +67,7 @@ help most:
 ```text
 README.md            this file
 AGENTS.md            rules for AI agents working here
+.github/             the form for a new pull request
 spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
 tokens/              colors, proportions and times, in the Design Tokens format
@@ -109,7 +110,13 @@ intended for personal and recreational use only.
 
 ## License
 
-lcars-spec is [MIT licensed](LICENSE).
+lcars-spec is [MIT licensed](LICENSE), apart from the images below.
+
+### Images from the shows
+
+The example images in the [library](library/README.md) belong to their owners, and the MIT license
+here does not cover them. They are included as examples, for comment on the design, on the
+understanding that this is fair use. That does not give anyone else permission to reuse them.
 
 ### TheLCARS.com's template
 

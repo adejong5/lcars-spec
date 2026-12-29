@@ -5,16 +5,18 @@ Corrections, rules, sources and example images are welcome. Open an
 you have the text ready.
 
 By contributing, you agree that your work is published under this repository's
-[MIT license](LICENSE).
+[MIT license](LICENSE). Example images from the shows are the exception. They
+[belong to their owners](README.md#images-from-the-shows).
 
 ## A rule
 
-Rules come from working applications, not from measuring the shows.
+A rule can come from a working application or from the shows.
 [Conventions](spec/conventions.md) explains how one is written. A new rule needs:
 
 - **The rule** in one or two sentences, with *must*, *should* or *may*.
 - **Why:** the reason.
-- **From:** the application that states it or does it, with a link to the file.
+- **From:** the application that states it or does it, with a link to the file, or the episode or film
+  that shows it, with the time.
 - **Standing:** always *Proposed*. The maintainer adopts it.
 
 Give it the next free number in its chapter. If it says *must*, add a check to
@@ -24,6 +26,9 @@ If a source disagrees with an existing rule, say so in the chapter, with the pos
 Do not pick a winner. The maintainer decides.
 
 ## A source
+
+The shows and films in [Conventions](spec/conventions.md#which-productions-count) are already sources.
+Cite the episode or film and the time.
 
 An application can be a source if:
 
@@ -37,20 +42,23 @@ Give its link, its author, its license and the commit you read. Add it to the ta
 
 ## An example image
 
-Images from the shows are cited, not included. Add a row to the [library](library/README.md) that
+A still from an episode or film, or a photograph of a production panel, can go in the library as an
+example. Add the file, and a row to the [library](library/README.md) that
 says where the picture is from and what it demonstrates. Its source must be confirmed: name the episode
-or film, or link to where the owner published it. Do not put the file in a pull request.
+or film, or link to where the owner published it. The image is not covered by the MIT license.
 
 ## A theme or a color
 
 Change the [token](tokens/README.md#changing-a-value), and let the script write the tables. Say where
-the value comes from. A color without a source cannot be added.
+the value comes from. That can be an episode or film: give the time, and say that the value is
+approximate. A color without a source cannot be added.
 
 ## What cannot be accepted
 
 - Anything from [TheLCARS.com](https://www.thelcars.com)'s template: HTML, CSS, scripts, images or
   sounds, changed or not. [Its license](https://www.thelcars.com/license/) does not fit with MIT.
-- Frames, clips, sounds or logos from the shows.
+- Clips, sounds or logos from the shows, and images from them outside the library or without a
+  confirmed source. Cite the episode or film instead.
 - Text copied from a project that states no license.
 
 ## Before you open a pull request
