@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A text bar with its title set in a break in the bar, and one with the title on the bar">
+  <rect width="640" height="150" fill="#000"/>
+  <path d="M44 30H35A15 15 0 0 0 35 60H44Z" fill="#FFCC66"/>
+  <rect x="50" y="30" width="316" height="30" fill="#CC99CC"/>
+  <text x="480" y="60" font-size="42" fill="#FF9900" text-anchor="middle">SENSORS</text>
+  <path d="M596 30H605A15 15 0 0 1 605 60H596Z" fill="#FFCC66"/>
+  <path d="M44 98H35A15 15 0 0 0 35 128H44Z" fill="#FFCC66"/>
+  <rect x="50" y="98" width="574" height="30" fill="#CC99CC"/>
+  <text x="614" y="124" font-size="32" fill="#000" text-anchor="end">SENSORS</text>
+</svg>

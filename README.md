@@ -33,7 +33,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 | [Looks](spec/looks.md) | Draft. Classic and *Picard* screens, and how dense a screen is |
 | [Color](spec/color.md) | Draft. Roles, states, contrast and alerts, and the roles in each theme |
 | [Motion](spec/motion.md) | Draft. Blinks, opening a screen, alerts and flash safety |
-| [Components](spec/components/README.md) | Draft. Seven frame parts and five controls, with drawings |
+| [Components](spec/components/README.md) | Draft. Seven frame parts, five controls and thirteen readouts, with drawings |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values. No example images yet |
 | Everything else | Not started |

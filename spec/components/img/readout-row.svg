@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Three readout rows. Names, values and units each line up in their own column">
+  <rect width="640" height="170" fill="#000"/>
+  <path d="M50 20H40A20 20 0 0 0 40 60H50Z" fill="#CC99CC"/>
+  <rect x="56" y="20" width="190" height="40" fill="#CC99CC"/>
+  <text x="236" y="52" font-size="19" fill="#000" text-anchor="end">CORE TEMP</text>
+  <text x="420" y="54" font-size="38" fill="#99CCFF" text-anchor="end">2214.0</text>
+  <rect x="440" y="20" width="16" height="40" fill="#99CCFF"/>
+  <path d="M462 20H512A20 20 0 0 1 512 60H462Z" fill="#CC99CC"/>
+  <text x="506" y="52" font-size="19" fill="#000" text-anchor="end">K</text>
+  <path d="M50 66H40A20 20 0 0 0 40 106H50Z" fill="#CC99CC"/>
+  <rect x="56" y="66" width="190" height="40" fill="#CC99CC"/>
+  <text x="236" y="98" font-size="19" fill="#000" text-anchor="end">PRESSURE</text>
+  <text x="420" y="100" font-size="38" fill="#99CCFF" text-anchor="end">98.6</text>
+  <rect x="440" y="66" width="16" height="40" fill="#99CCFF"/>
+  <path d="M462 66H512A20 20 0 0 1 512 106H462Z" fill="#CC99CC"/>
+  <text x="506" y="98" font-size="19" fill="#000" text-anchor="end">kPa</text>
+  <path d="M50 112H40A20 20 0 0 0 40 152H50Z" fill="#CC99CC"/>
+  <rect x="56" y="112" width="190" height="40" fill="#CC99CC"/>
+  <text x="236" y="144" font-size="19" fill="#000" text-anchor="end">FIELD</text>
+  <text x="420" y="146" font-size="38" fill="#FFAA00" text-anchor="end">412.5</text>
+  <rect x="440" y="112" width="16" height="40" fill="#FFAA00"/>
+  <path d="M462 112H512A20 20 0 0 1 512 152H462Z" fill="#CC99CC"/>
+  <text x="506" y="144" font-size="19" fill="#000" text-anchor="end">mT</text>
+</svg>

@@ -152,13 +152,21 @@ in capitals.
   half the bar's height.
 - **Standing:** Adopted. The size of large text was a [settled conflict](#settled-conflicts).
 
-## Where the sources disagree
+### T11. A screen uses four text sizes at most
 
-Each of these is open until the maintainer chooses.
+A screen should use no more than four sizes of text, with nothing between large and small.
 
-| Topic | Positions |
+| Size | Used for |
 |---|---|
-| How many sizes | LCARdS uses three or four on a screen, with nothing between large and small. ESP32 has a scale of seven |
+| Title | The [banner](components/banner.md) |
+| Large | Large readings, the names of sections and other large text |
+| Small | Names and values in blocks, pills and tables |
+| Tiny | Codes, scales and ticks |
+
+- **Why:** a sharp jump between large and small is much of what makes a screen look like LCARS.
+- **From:** LCARdS.
+- **Standing:** Adopted. The number of sizes was a [settled conflict](#settled-conflicts). Where
+  each size is used is this specification's own summary. The heights still follow the rules above.
 
 ## Settled conflicts
 
@@ -169,3 +177,4 @@ Each of these is open until the maintainer chooses.
 | Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open | They keep their written case (T9) |
 | Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. An example in LCARdS's documentation uses 60%, for a small label. Web's title is a little under half | About 80% (T10) |
 | Button text | LCARdS and Duotronic use about a quarter of the button's height. Duotronic's draft raises it to 40% for each of two lines | About a quarter (T3) |
+| How many sizes | LCARdS uses three or four on a screen, with nothing between large and small. ESP32 has a scale of seven | Four at most (T11) |

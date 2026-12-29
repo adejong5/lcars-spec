@@ -5,6 +5,6 @@
   <rect x="372" y="30" width="40" height="30" fill="#FF9900"/>
   <rect x="418" y="30" width="130" height="30" fill="#CC99CC"/>
   <path d="M554 30H605A15 15 0 0 1 605 60H554Z" fill="#9999CC"/>
-  <text x="358" y="54" font-size="18" fill="#000" text-anchor="end">47-1701</text>
-  <text x="540" y="54" font-size="18" fill="#000" text-anchor="end">13-650</text>
+  <text x="358" y="52" font-size="18" fill="#000" text-anchor="end">47-1701</text>
+  <text x="540" y="52" font-size="18" fill="#000" text-anchor="end">13-650</text>
 </svg>

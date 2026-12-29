@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="A number table with a code, a name, a value and a status word on each row. One value is over its limit">
+  <rect width="640" height="150" fill="#000"/>
+  <text x="20" y="38" font-size="20" fill="#FFCC66" text-anchor="start">01</text>
+  <text x="70" y="38" font-size="20" fill="#FFCC66" text-anchor="start">PLASMA FLOW</text>
+  <text x="370" y="38" font-size="20" fill="#FFCC66" text-anchor="end">1048.2</text>
+  <text x="430" y="38" font-size="20" fill="#FFCC66" text-anchor="start">NOMINAL</text>
+  <text x="20" y="68" font-size="20" fill="#FFCC66" text-anchor="start">02</text>
+  <text x="70" y="68" font-size="20" fill="#FFCC66" text-anchor="start">COOLANT</text>
+  <text x="370" y="68" font-size="20" fill="#FFCC66" text-anchor="end">72.9</text>
+  <text x="430" y="68" font-size="20" fill="#FFCC66" text-anchor="start">NOMINAL</text>
+  <text x="20" y="98" font-size="20" fill="#CC99CC" text-anchor="start">03</text>
+  <text x="70" y="98" font-size="20" fill="#CC99CC" text-anchor="start">INJECTOR</text>
+  <text x="370" y="98" font-size="20" fill="#FF2200" text-anchor="end">318.0</text>
+  <text x="430" y="98" font-size="20" fill="#FF2200" text-anchor="start">HIGH</text>
+  <text x="20" y="128" font-size="20" fill="#CC99CC" text-anchor="start">04</text>
+  <text x="70" y="128" font-size="20" fill="#CC99CC" text-anchor="start">EPS TAP</text>
+  <text x="370" y="128" font-size="20" fill="#CC99CC" text-anchor="end">6.4</text>
+  <text x="430" y="128" font-size="20" fill="#CC99CC" text-anchor="start">NOMINAL</text>
+</svg>

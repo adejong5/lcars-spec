@@ -29,7 +29,25 @@ are darker shades. They show shape and placement, not a finished screen.
 | [Direction pad](direction-pad.md) | Moves something |
 | [Selector strip](selector-strip.md) | Chooses one of several |
 
-Readouts and patterns are not written yet.
+## Readouts
+
+| Readout | Job |
+|---|---|
+| [Text bar](text-bar.md) | Names a section |
+| [Banner](banner.md) | Names the screen |
+| [Readout row](readout-row.md) | Shows one named value on a line |
+| [Number table](number-table.md) | Shows many readings in a small space |
+| [Data cascade](data-cascade.md) | Fills a small area with changing numbers |
+| [Level meter](level-meter.md) | Shows one value in steps |
+| [Gauge](gauge.md) | Shows one value against its range |
+| [Bar chart](bar-chart.md) | Compares a few values |
+| [Trace](trace.md) | Shows a value over time |
+| [Dot rows](dot-rows.md) | Finishes the edge of a frame |
+| [Map with reticle](map.md) | Shows where things are |
+| [Schematic](schematic.md) | Shows the parts of a thing |
+| [Status light](status-light.md) | Shows one state |
+
+Patterns, which combine several of these, are not written yet.
 
 ## Rules for every control
 
