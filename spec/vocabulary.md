@@ -68,7 +68,8 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Role** | A job a color does on a screen, such as the frame, text, the accent or an alert | role | role | `lcars-ui-*` and `lcars-card-*` variables | ESP32: color role. Rulebook: meaning |
 | **Theme** | An assignment of palette colors to roles | theme | theme | theme | ESP32, SDK, R: theme |
 | **Look** | The style of one production era, covering proportions and density as well as color | – | look | – | ESP32: series. Web: era |
-| **Level colors** | The colors that grade a value as cool, warm or alert, the same in every theme | level colors | state colors | – | Rulebook: alert colors |
+| **Level colors** | The colors that grade a value as cool, warm or alert, the same in every theme | level colors | – | – | Rulebook: alert colors |
+| **State colors** | The colors that show whether a thing is on, off or unavailable. They belong to the theme | toggle colors | state colors | – | – |
 
 ## Screens
 
@@ -117,17 +118,14 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | radius | outer curve, inner curve | Says which corner |
 | header, footer | upper bar, lower bar | Says where it is without implying a web page |
 
-## Open questions
+## Settled questions
 
-- [ ] **Sweep and elbow.** Duotronic LCARS treats LCARdS's "sweep" as another word for an
-      elbow. This chapter keeps both, with a sweep as the whole band and an elbow as one
-      turn in it. Confirm, or drop "sweep".
-- [ ] **Name and label.** Taken from the typography draft. Check that LCARdS's name and
-      label fields mean the same two things.
-- [ ] **Level colors.** LCARdS's "state colors" cover on, off and unavailable as well as
-      graded levels. Decide whether one term covers both.
-- [ ] **Blink transition.** A blink is now defined by its depth and rate, not by how it moves
-      between the two levels. LCARS Web Design switches hard on and off. Decide whether the
-      spec requires a hard switch or a fade, or allows both.
-- [ ] **Upper and lower.** Whether the two bars and two elbows of a frame are called upper
-      and lower, as in Duotronic LCARS, or top and bottom.
+These answers are proposed until the maintainer confirms them.
+
+| Question | Answer | Why |
+|---|---|---|
+| Are a sweep and an elbow the same thing? | No. A sweep is the whole band, and an elbow is one turn in it | LCARdS's display sweep runs along the top, down the side and back along the bottom, so one sweep can hold two elbows |
+| Do name and label match LCARdS's fields? | Name does. LCARdS splits the secondary text into two fields, `state` and `label`, and both are labels here | LCARdS's `label` holds a code by default, and a code is already one of the things a label can carry |
+| Does one term cover level colors and state colors? | No. Each has its own term | A level grades a value and is fixed across themes. A state is on, off or unavailable and follows the theme |
+| Does a blink switch or fade? | Either. A fade is the usual form | LCARdS fades, and Duotronic LCARS's item animations follow it. LCARS Web Design and Duotronic LCARS's component library switch hard. Depth and rate define a blink, not the transition |
+| Upper and lower, or top and bottom? | Upper and lower, for a frame's bars and elbows | Duotronic LCARS uses them. Its two elbows can sit one above the other near the top of a screen, where "bottom" would mislead |
