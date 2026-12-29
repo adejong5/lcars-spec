@@ -1,5 +1,5 @@
 {
-  "$description": "Values that are the same in every theme. Each description starts with the id of its rule.",
+  "$description": "Values that do not depend on the theme. The level colors are for a theme that sets none of its own. Each description starts with the id of its rule.",
   "color": {
     "$type": "color",
     "background": {
@@ -15,7 +15,7 @@
       "$description": "L1. The background of every screen"
     },
     "level": {
-      "cool": {
+      "low": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -25,9 +25,9 @@
           ],
           "hex": "#99CCFF"
         },
-        "$description": "C6. A low or normal value"
+        "$description": "C6. A low or normal value, unless the theme sets its own color"
       },
-      "warm": {
+      "medium": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -37,9 +37,9 @@
           ],
           "hex": "#FFAA00"
         },
-        "$description": "C6. A value that is getting high"
+        "$description": "C6. A medium value, one that is getting high, unless the theme sets its own color"
       },
-      "alert": {
+      "high": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
@@ -49,7 +49,7 @@
           ],
           "hex": "#FF2200"
         },
-        "$description": "C6. A value past its limit"
+        "$description": "C6. A high value, one past its limit, unless the theme sets its own color"
       }
     }
   },

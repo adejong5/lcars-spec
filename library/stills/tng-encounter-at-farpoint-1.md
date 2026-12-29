@@ -40,6 +40,7 @@ show around it. The picture is dark, and sharp enough to measure.
 | Outer curve to bar width | About 0.67 on the upper elbow, circular | 0.33 to 0.67, usually 0.5, circular ([G2](../../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
 | Inner curve to outer curve | About 0.4 | About 0.5 ([G3](../../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
 | Gaps | 2 to 3 pixels between blocks and segments, about 10 between the two bars | Two sizes, the wide one 2 to 4 times the narrow ([S1](../../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
+| Level colors | Dark violet, then bright yellow. The map adds dark blue below them | Low, medium and high at a glance, such as from dark to light ([C6](../../spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance)) |
 | Height of the banner's capitals | About 7.5% of the display | 6 to 7% ([T4](../../spec/typography.md#t4-a-screen-has-one-large-title)) |
 
 ## Colors

@@ -5,7 +5,7 @@ The values of this specification as files that a program can read, in the
 
 | File | Holds |
 |---|---|
-| `base.tokens.json` | The values that are the same in every theme: the level colors, proportions, limits and times |
+| `base.tokens.json` | The values that do not depend on the theme: proportions, limits and times, and level colors for a theme that sets none of its own |
 | `<theme>.tokens.json` | One [theme](../themes/README.md): its colors by name, under `color`, and its [roles](../spec/color.md#c1-a-theme-fills-these-roles), under `role`, which point to them |
 
 A design uses `base` and one theme. It should take its colors from `role` and not from `color`, so
@@ -39,9 +39,9 @@ the rule too.
 | Token | Value | What it is | Rule |
 |---|---|---|---|
 | `color.background` | `#000000` | The background of every screen | [L1](../spec/principles.md#l1-the-background-is-black) |
-| `color.level.cool` | `#99CCFF` | A low or normal value | [C6](../spec/color.md#c6-levels-run-from-cool-to-warm-to-alert) |
-| `color.level.warm` | `#FFAA00` | A value that is getting high | [C6](../spec/color.md#c6-levels-run-from-cool-to-warm-to-alert) |
-| `color.level.alert` | `#FF2200` | A value past its limit | [C6](../spec/color.md#c6-levels-run-from-cool-to-warm-to-alert) |
+| `color.level.low` | `#99CCFF` | A low or normal value, unless the theme sets its own color | [C6](../spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance) |
+| `color.level.medium` | `#FFAA00` | A medium value, one that is getting high, unless the theme sets its own color | [C6](../spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance) |
+| `color.level.high` | `#FF2200` | A high value, one past its limit, unless the theme sets its own color | [C6](../spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance) |
 | `ratio.elbow.bar-width-min` | 2 | Least bar width, as a multiple of the bar height | [G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high) |
 | `ratio.elbow.bar-width-max` | 9 | Greatest bar width, as a multiple of the bar height | [G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high) |
 | `ratio.elbow.outer-curve` | 0.5 | Usual outer curve, as a share of the bar width | [G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width) |
