@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 80" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Status lights: steady, blinking and off, each with a word">
+  <rect width="640" height="80" fill="#000"/>
+  <circle cx="40" cy="38" r="9" fill="#99CCFF"/>
+  <text x="60" y="45" font-size="19" fill="#fff" text-anchor="start">ONLINE</text>
+  <circle cx="180" cy="38" r="9" fill="#FF2200"/>
+  <text x="200" y="45" font-size="19" fill="#fff" text-anchor="start">FAULT</text>
+  <circle cx="300" cy="38" r="9" fill="none" stroke="#FF2200" stroke-width="2.5"/>
+  <text x="320" y="45" font-size="19" fill="#fff" text-anchor="start">FAULT, BLINKED DIM</text>
+  <circle cx="560" cy="38" r="9" fill="#664C66"/>
+  <text x="580" y="45" font-size="19" fill="#fff" text-anchor="start">OFF</text>
+</svg>
