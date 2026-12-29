@@ -24,11 +24,14 @@ worked out from those two.
 
 ### G2. The outer curve is about half the bar width
 
-An elbow's outer curve should have a radius of half its bar width. Up to two thirds is usual.
+An elbow's outer curve should have a radius of half its bar width. Up to two thirds is usual. The
+curve may be circular, or elliptical and wider than it is tall. The ratio of an elliptical curve
+is measured across its width.
 
 - **Why:** the corner then sweeps through the vertical part and does not read as a rounded box.
 - **From:** LCARdS and CSS for half. Web for just under half. Duotronic for up to two thirds.
-- **Standing:** Proposed, as a range that covers the four.
+- **Standing:** Proposed, as a range that covers the four. The shape of the curve was a
+  [settled conflict](#settled-conflicts).
 
 ### G3. The inner curve is about half the outer curve
 
@@ -97,9 +100,14 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones |
 | Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. LCARdS's examples, Duotronic, R and CSS make it about four to nine times as thick |
 | Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS uses bars of 10 to 16 pixels for *Picard* screens, and Duotronic's go down to 10 |
 
-The last two may depend on the look, since LCARdS gives *Picard* screens thin frames and
+Both may depend on the look, since LCARdS gives *Picard* screens thin frames and
 classic ones thick frames. They can be settled in the looks chapter.
+
+## Settled conflicts
+
+| Topic | Positions | Choice |
+|---|---|---|
+| Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones | Both are allowed (G2) |
