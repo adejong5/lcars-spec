@@ -19,6 +19,6 @@ Says which screen this is.
 - Two banners on one screen.
 - A banner that touches the parts around it.
 
-**Shown in:** [`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1).
+**Shown in:** [`tng-encounter-at-farpoint-1`](../../library/stills/tng-encounter-at-farpoint-1.md).
 
 **From:** LCARdS, Duotronic and R.

@@ -35,6 +35,6 @@
 | **Tall screen** | Several [stacked traces](../patterns/stacked-traces.md) in place of one display |
 | **Everyday example** | The temperature over the last day, inside and out |
 
-**Shown in:** [`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1).
+**Shown in:** [`tng-encounter-at-farpoint-1`](../../library/stills/tng-encounter-at-farpoint-1.md).
 
 **From:** LCARdS.

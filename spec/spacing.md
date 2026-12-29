@@ -18,9 +18,9 @@ narrow one. The space around text and between lines of content is not a gap in t
   up to four times, to take in the displays below.
 - **Standing:** Adopted. The number of sizes was a [settled conflict](#settled-conflicts). Most
   drawings in this specification are simplified and use one size. The [example](example.md) uses both.
-- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), with a wide gap of about twice the narrow one.
-  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1), with three times or more.
-  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1), with about four times.
+- **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md), with a wide gap of about twice the narrow one.
+  [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md), with three times or more.
+  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), with about four times.
 
 ### S2. Content clears the inner curve
 

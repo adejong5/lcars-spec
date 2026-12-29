@@ -19,6 +19,6 @@ Boxes a group inside the content area. It should be used for main groups, above 
 - A bezel around every section. Use [bars](bar.md) for smaller divisions.
 - A grid of equal boxes. It reads as a web page.
 
-**Shown in:** [`tng-the-big-goodbye-1`](../../library/README.md#tng-the-big-goodbye-1).
+**Shown in:** [`tng-the-big-goodbye-1`](../../library/stills/tng-the-big-goodbye-1.md).
 
 **From:** Duotronic, HA-LCARS and LCARdS.

@@ -18,7 +18,7 @@ Breaks a long bar into pieces of different color and length.
 - Segments of equal length. They read as a ruler or as tabs.
 - More than five segments, except in the top bar of a bracket screen, which may run on in many short coded ones.
 
-**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1),
-[`tng-encounter-at-farpoint-1`](../../library/README.md#tng-encounter-at-farpoint-1).
+**Shown in:** [`tng-descent-p1`](../../library/stills/tng-descent-p1.md),
+[`tng-encounter-at-farpoint-1`](../../library/stills/tng-encounter-at-farpoint-1.md).
 
 **From:** LCARdS, which uses two to four. Duotronic, which uses five.
