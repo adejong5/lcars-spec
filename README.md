@@ -67,11 +67,11 @@ help most:
 ```text
 README.md            this file
 AGENTS.md            rules for AI agents working here
-.github/             the form for a new pull request
+.github/             the form for a new pull request, and the check that runs on each
 spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
 tokens/              colors, proportions and times, in the Design Tokens format
-tools/               the script that writes the tables and checks the links
+tools/               the scripts that write the tables, check the links and find images to recheck
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```
