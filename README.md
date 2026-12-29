@@ -32,7 +32,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 | [Typography](spec/typography.md) | Draft. Typeface, size and placement of text |
 | [Looks](spec/looks.md) | Draft. Classic and *Picard* screens, and how dense a screen is |
 | [Vocabulary](spec/vocabulary.md) | Draft, with one open question |
-| [Themes](themes/README.md) | Ten themes with color values. No color matched to a source image yet |
+| [Themes](themes/README.md) | Ten themes with color values. No example images yet |
 | Everything else | Not started |
 
 ## Layout
@@ -41,7 +41,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 README.md            this file
 AGENTS.md            rules for AI agents working here
 spec/                the specification, one chapter per file
-library/             the stills and clips the specification is checked against
+library/             stills and clips that demonstrate the rules
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```

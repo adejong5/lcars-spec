@@ -8,7 +8,8 @@ assignment of its colors to roles. These files hold the colors only. No roles ar
 
 **No color here has been matched to a source image yet.** Every value was copied from another
 project's palette, and none of those projects says which image a color came from. "Seen in"
-therefore reads "Unsourced" throughout.
+therefore reads "Unsourced" throughout. That is not a fault: an image demonstrates a color, and a
+color does not need one.
 
 | Theme | Colors | Values from | Matched to an image |
 |---|---|---|---|
