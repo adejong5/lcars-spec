@@ -24,7 +24,7 @@ A theme must give a color to each role below.
 | **Data** | Readings, gauges, traces and the lines of a schematic |
 | **Text** | Words and numbers on black |
 | **On, off, unavailable** | The state of a control or an indicator |
-| **Cool, warm, alert** | The levels of a graded value |
+| **Cool, warm, alert** | The levels of a graded value. The same in every theme |
 | **Alert** | The whole screen during an alert |
 
 - **Why:** a part that asks for a role, not a color, still works when the theme changes.
@@ -76,14 +76,15 @@ parts may mix the second frame colors freely.
 ### C6. Levels run from cool to warm to alert
 
 A graded value should go from a cool color when low or normal, through a warm one, to the alert
-color. Each theme may choose its own three. The colors must change in flat steps, as separate
-blocks, and not blend into each other.
+color. The three should be the same in every theme. Duotronic's are `ice` (`#99CCFF`), `gold`
+(`#FFAA00`) and `mars` (`#FF2200`). The colors must change in flat steps, as separate blocks, and
+not blend into each other.
 
 - **Why:** the order carries the meaning. A reader who knows one gauge can read them all.
 - **From:** Duotronic for the order. Web for the flat steps. ESP32 marks good, warning and error
   the same way, with blue, gold and red.
-- **Standing:** Adopted. Duotronic's guide says its level colors are the same in every theme, but
-  three of its own themes change them. Whether a gauge may blend was a [settled
+- **Standing:** Adopted. The vocabulary says that level colors are fixed across themes. So does
+  Duotronic's guide, but three of its own themes change them. Whether a gauge may blend was a [settled
   conflict](#settled-conflicts), and Duotronic's pill gauge differs from this specification there.
 
 ### C7. Color is never the only sign
