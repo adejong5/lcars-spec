@@ -8,7 +8,7 @@ are gathered here so that they can be checked in one pass. The three requirement
 | Need | Rule | Limit |
 |---|---|---|
 | **Contrast** | [C8](color.md#c8-usable-controls-have-a-contrast-of-at-least-45-to-1) | The text of usable controls at least 4.5:1 |
-| **Color vision** | [C7](color.md#c7-color-is-never-the-only-sign) | Color is never the only sign |
+| **Color vision** | [C7](color.md#c7-on-a-readout-color-is-never-the-only-sign) | On a readout, color is never the only sign |
 | **Text size** | [T5](typography.md#t5-text-is-never-smaller-than-its-reader-can-see) | Set by the distance: at 2 m, a cap height of at least 8.7 mm |
 | **Touch size** | [B5](components/README.md#size-to-press) | At least 8 mm each way |
 | **Flash safety** | [M5](motion.md#m5-fast-flashing-has-a-size-limit) | Above three flashes a second, small parts only |

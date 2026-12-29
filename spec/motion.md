@@ -144,8 +144,8 @@ should not each flash. The frame may pulse, if all of it pulses together and as
 
 Where a viewer or a device can ask for less motion, a screen must follow it. Parts that build up
 appear finished, gauges jump to their value, and scrolling, cascades and decoration stop. Blinks,
-strobes and pulses stop too, unless the designer has marked one as essential, such as an alarm. No
-reading or state may be shown by motion alone.
+strobes and pulses stop too, unless the designer has marked one as essential, such as an alarm or
+the state of a control. No reading may be shown by motion alone.
 
 - **Why:** motion makes some people ill, and they ask for less of it for that reason.
 - **From:** LCARdS, Duotronic and Web.

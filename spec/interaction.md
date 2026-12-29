@@ -3,15 +3,13 @@
 What happens when someone uses a screen. How a control looks in each state is in
 [Components](components/README.md#states).
 
-### N1. A press is answered in two steps
+### N1. A press is answered at once
 
-A control must show the press at once ([M9](motion.md#m9-a-press-shows-at-once)), and must show its
-new state when the system reports it ([B2](components/README.md#reported-state)). If the system does
-not answer within a few seconds, the control returns to its old state and says that it failed.
+A control must show the press at once ([M9](motion.md#m9-a-press-shows-at-once)), and then its current
+state ([B2](components/README.md#showing-the-state)).
 
-- **Why:** the first step says *heard*, and the second says *done*. They are not the same.
-- **From:** Web for the first. Duotronic and LCARdS for the second. What happens on a failure is this
-  specification's own.
+- **Why:** the reader knows that the press was felt, and then what it did.
+- **From:** Web for the press. Duotronic and LCARdS for the state.
 - **Standing:** Adopted.
 
 ### N2. A dangerous action asks first

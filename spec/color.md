@@ -88,14 +88,15 @@ not blend into each other.
   conflict](#settled-conflicts), and Duotronic's pill gauge differs from this specification there.
 - **Shown in:** [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), for the flat steps from a cool color to a warm one.
 
-### C7. Color is never the only sign
+### C7. On a readout, color is never the only sign
 
-A state or a level must also be shown by a word, a number, a shape or a place. Gold beside
+A state or a level on a readout must also be shown by a word, a number, a shape or a place. A control
+shows its state without text ([B2](components/README.md#showing-the-state)). Gold beside
 red-orange and pale blue beside lilac are the pairs most easily confused.
 
 - **Why:** many people cannot tell some of these colors apart, and a screen may be seen in poor
   light.
-- **From:** Web.
+- **From:** Web. The maintainer for the exception.
 - **Standing:** Adopted.
 
 ## Text and contrast
@@ -135,7 +136,7 @@ in one of them needs white text, and they should not be used for text on black:
 During an alert, the frame, the second frame colors, the accent and the data colors should all move
 to the alert's color, as [C10](#c10-there-are-five-alerts) describes. They should stay different
 shades, so that the parts can still be told apart. Level colors shift too, so a gauge depends on
-[C7](#c7-color-is-never-the-only-sign) during an alert. Controls that can be used must still meet
+[C7](#c7-on-a-readout-color-is-never-the-only-sign) during an alert. Controls that can be used must still meet
 [C8](#c8-usable-controls-have-a-contrast-of-at-least-45-to-1).
 
 - **Why:** the alert has to be seen from anywhere in the room, whichever part of the screen is in

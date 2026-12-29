@@ -62,7 +62,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | The theme has a color for every role | [C1](color.md#c1-a-theme-fills-these-roles) |
 | ☐ | Alert and level colors are not used as decoration, and mean the same everywhere | [P3](principles.md#p3-color-is-assigned-by-role) |
 | ☐ | Levels go from cool to warm to alert, in flat steps | [C6](color.md#c6-levels-run-from-cool-to-warm-to-alert) |
-| ☐ | Every state and level is also shown by a word, a number, a shape or a place | [C7](color.md#c7-color-is-never-the-only-sign) |
+| ☐ | Every state and level on a readout is also shown by a word, a number, a shape or a place | [C7](color.md#c7-on-a-readout-color-is-never-the-only-sign) |
 
 ### Motion, if anything moves
 
@@ -73,7 +73,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | Blinks all fade, or all switch hard | [M2](motion.md#m2-a-blink-stays-readable-while-dim) |
 | ☐ | Numbers change in one step | [M6](motion.md#m6-numbers-change-at-once) |
 | ☐ | The opening of a screen plays once | [M8](motion.md#m8-a-screen-builds-outward-from-its-elbows-once) |
-| ☐ | The screen follows a request for less motion, and no reading or state is shown by motion alone | [M11](motion.md#m11-motion-can-be-turned-down) |
+| ☐ | The screen follows a request for less motion, and no reading is shown by motion alone | [M11](motion.md#m11-motion-can-be-turned-down) |
 
 ## Console
 
@@ -96,7 +96,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 |---|---|---|
 | ☐ | Everything that is pressed by finger has a touch area of at least 8 mm each way | [B5](components/README.md#size-to-press) |
 | ☐ | A press shows at once | [M9](motion.md#m9-a-press-shows-at-once) |
-| ☐ | A control shows the state that the system reports, not the one that was asked for | [B2](components/README.md#reported-state), [N1](interaction.md#n1-a-press-is-answered-in-two-steps) |
+| ☐ | A pill or button shows its current state with color, visibility or animation, and not with text | [B2](components/README.md#showing-the-state), [N1](interaction.md#n1-a-press-is-answered-at-once) |
 | ☐ | An action that is dangerous or hard to undo asks first | [N2](interaction.md#n2-a-dangerous-action-asks-first) |
 | ☐ | The main action is a single press, and nothing is reached only by holding or hovering | [N6](interaction.md#n6-nothing-depends-on-hover-a-hold-or-a-double-press-alone) |
 

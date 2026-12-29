@@ -18,6 +18,6 @@ Shows one named value on a line. Rows stack into a panel of instruments.
 **Avoid**
 
 - Values that start at a different place on each row.
-- A level shown only by color. The number carries it too ([C7](../color.md#c7-color-is-never-the-only-sign)).
+- A level shown only by color. The number carries it too ([C7](../color.md#c7-on-a-readout-color-is-never-the-only-sign)).
 
 **From:** Duotronic for the full row and the dashes. ESP32 for the simplest form. LCARdS for the *Picard* form.

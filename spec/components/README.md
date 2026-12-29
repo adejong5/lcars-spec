@@ -68,13 +68,15 @@ are darker shades. They show shape and placement, not a finished screen.
   [C4](../color.md#c4-on-off-and-unavailable-look-different).
 - **Standing:** Adopted.
 
-### Reported state
+### Showing the state
 
-**B2.** A control must show the state the system reports, and change when something else changes it.
+**B2.** A pill or other button must show its current state with its color, its visibility or
+animation, and not with text. Its text is only its name. A readout shows a state with text as well.
 
-- **Why:** a light may be switched at the wall, and a command may fail.
-- **From:** Duotronic and LCARdS.
-- **Standing:** Adopted.
+- **Why:** the control itself is the sign, and its name stays where it was in every state.
+- **From:** the maintainer. LCARdS and Duotronic for the color.
+- **Standing:** Adopted. The number beside a slider is a readout, and may stay.
+- **Shown in:** [`tng-descent-p2`](../../library/stills/tng-descent-p2.md), whose pills carry only names.
 
 ### Groups of controls
 

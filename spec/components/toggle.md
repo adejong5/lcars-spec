@@ -6,10 +6,10 @@ Switches one thing on or off, and shows which it is.
 
 | | |
 |---|---|
-| **Parts** | A pill or a tab, the name, and the state as a word |
+| **Parts** | A pill or a tab, and the name |
 | **Color** | The accent when on, a dim color when off, darker still when unavailable ([C4](../color.md#c4-on-off-and-unavailable-look-different)) |
-| **Text** | The name, with ON or OFF below it and smaller |
-| **States** | All of those in [States](README.md#states). It shows the state the system reports, not the one that was asked for |
+| **Text** | The name only. The state is not written ([B2](README.md#showing-the-state)) |
+| **States** | All of those in [States](README.md#states) |
 | **Motion** | None when it changes. The color switches at once |
 | **Classic** | A pill whose whole shape changes color |
 | ***Picard*** | A dark tab with a line along its top. The line takes the accent when on |
@@ -17,6 +17,6 @@ Switches one thing on or off, and shows which it is.
 **Avoid**
 
 - A sliding knob. It belongs to phones.
-- Color as the only sign of the state.
+- ON or OFF as text. The color says it.
 
-**From:** Duotronic for the pill and the reported state. LCARdS for the tab. The word for the state follows [C7](../color.md#c7-color-is-never-the-only-sign). The point about a knob is this specification's own.
+**From:** Duotronic for the pill. LCARdS for the tab. The point about a knob is this specification's own.

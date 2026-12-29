@@ -101,7 +101,7 @@ A value that should have changed by now, and has not, should be dimmed and show 
 
 ## All the states together
 
-| State | Color | Word or mark |
+| State | Color | Word or mark on a readout |
 |---|---|---|
 | **On** | The accent | ON, or the state's own word |
 | **Off** | A dim color of the frame | OFF |
@@ -109,3 +109,5 @@ A value that should have changed by now, and has not, should be dimmed and show 
 | **Old** | The value's own color, dimmed | Its age |
 | **Past its limit** | The alert color | The number, and a word such as HIGH |
 | **Whole screen cut off** | A notice over the screen | What was lost |
+
+A pill or other button has no word for its state ([B2](components/README.md#showing-the-state)).
