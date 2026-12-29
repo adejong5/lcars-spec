@@ -20,18 +20,6 @@ Everything a sound says must also be shown on the screen.
 - **From:** This specification, to match [C7](color.md#c7-on-a-readout-color-is-never-the-only-sign).
 - **Standing:** Adopted.
 
-### U3. Sound can be turned off, by kind
-
-A design may let its viewers turn off all sound, or turn off sounds for presses without turning off
-those for alerts. It may offer a volume, and a setting for each device. Which sounds are on at first is
-a detail of the implementation, and this specification does not set it.
-
-- **Why:** a kitchen and a bedroom need different answers. An alert should be heard, while a beep at
-  every press is a matter of taste.
-- **From:** LCARdS.
-- **Standing:** Adopted. Which sounds start on was a
-  [settled conflict](#settled-conflicts).
-
 ### U4. These events have sounds
 
 | Event | Sound | From |
@@ -76,5 +64,5 @@ The maintainer's choices, with the positions that were considered.
 
 | Topic | Positions | Choice |
 |---|---|---|
-| Sound at first | LCARdS is silent until someone turns sound on. ESP32 and Web sound on every press, unless the maker leaves it out | Left to the implementation (U3) |
+| Sound at first | LCARdS is silent until someone turns sound on. ESP32 and Web sound on every press, unless the maker leaves it out | None. It is a detail of the implementation. The id U3 belonged to a rule about it, which was removed |
 | What the low tone means | ESP32 uses it for moving to another screen. Web uses it for a press that was refused | A press that was refused (U4) |

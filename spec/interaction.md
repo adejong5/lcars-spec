@@ -44,21 +44,18 @@ consoles, each with the screens that its own readers need.
 - **From:** Duotronic.
 - **Standing:** Adopted.
 
-### N5. A slider follows the finger, and acts when let go
+### N5. A slider follows the finger
 
-The fill and the number should follow the finger while it moves. The new value should be sent when
-the finger lifts, or a few times a second if the effect can be seen, such as the brightness of a
-lamp.
+The fill and the number should follow the finger while it moves.
 
-- **Why:** a hundred commands for one movement can leave a device far behind the hand.
+- **Why:** the reader sees the value they are choosing.
 - **From:** This specification.
 - **Standing:** Adopted.
 
-### N6. Nothing depends on hover, a hold or a double press alone
+### N6. The main action is a single press
 
-A control may have more actions on a long or a double press, but its main action must be a single
-press. Anything found only by holding or by hovering must also be reachable another way.
+The main action of a control must be a single press.
 
-- **Why:** a touch screen has no hover, and nothing on the screen shows that a hold will work.
-- **From:** LCARdS for the extra actions. The limit is this specification's own.
+- **Why:** nothing on the screen shows that a hold or a double press will work.
+- **From:** This specification.
 - **Standing:** Adopted.

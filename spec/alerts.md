@@ -57,10 +57,10 @@ stay until the alert is over.
   specification's own.
 - **Standing:** Adopted.
 
-### A5. An alert reaches every screen, and ends on every screen
+### A5. An alert shows on every screen
 
-An alert should start and end on all the screens of a set together. A screen that is opened during
-an alert must show it. Ending an alert must take a deliberate act, or the end of its cause.
+An alert should show on all the screens of a set together, and end on all of them together. A screen
+that is opened during an alert must show it.
 
 - **Why:** two screens that disagree are worse than none.
 - **From:** LCARdS and Duotronic for all the screens at once. In both, a screen opened during an

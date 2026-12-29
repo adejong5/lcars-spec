@@ -12,7 +12,7 @@ are gathered here so that they can be checked in one pass. The three requirement
 | **Text size** | [T5](typography.md#t5-text-is-never-smaller-than-its-reader-can-see) | Set by the distance: at 2 m, a cap height of at least 8.7 mm |
 | **Touch size** | [B5](components/README.md#size-to-press) | At least 8 mm each way |
 | **Flash safety** | [M5](motion.md#m5-fast-flashing-has-a-size-limit) | Above three flashes a second, small parts only |
-| **Less motion** | [M11](motion.md#m11-motion-can-be-turned-down) | Follow the viewer's or the device's setting |
+| **Less motion** | [M11](motion.md#m11-a-calmer-screen-keeps-every-reading) | In a calmer form of a screen, no reading is lost |
 | **Blinking text** | [M2](motion.md#m2-a-blink-stays-readable-while-dim) | Never dims below 15% |
 | **Telling controls apart** | [B4](components/README.md#control-or-readout) | By group and by name |
 | **Sound** | [U2](sound.md#u2-a-sound-is-never-the-only-sign) | Never the only sign |

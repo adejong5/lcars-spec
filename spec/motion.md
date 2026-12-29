@@ -140,14 +140,14 @@ should not each flash. The frame may pulse, if all of it pulses together and as
 - **From:** LCARdS for the change of color. Web for the pulse.
 - **Standing:** Adopted. Whether the frame may pulse was a [settled conflict](#settled-conflicts).
 
-### M11. Motion can be turned down
+### M11. A calmer screen keeps every reading
 
-Where a viewer or a device can ask for less motion, a screen must follow it. Parts that build up
-appear finished, gauges jump to their value, and scrolling, cascades and decoration stop. Blinks,
-strobes and pulses stop too, unless the designer has marked one as essential, such as an alarm or
-the state of a control. No reading may be shown by motion alone.
+A screen may have a calmer form, with less motion. In it, parts that build up appear finished, gauges
+jump to their value, and scrolling, cascades and decoration stop. Blinks, strobes and pulses stop too,
+unless the designer has marked one as essential, such as an alarm or the state of a control. No reading
+may be shown by motion alone, so that the calmer form loses nothing.
 
-- **Why:** motion makes some people ill, and they ask for less of it for that reason.
+- **Why:** motion makes some people ill.
 - **From:** LCARdS, Duotronic and Web.
 - **Standing:** Adopted. The last sentence is this specification's own. What a blink does was a
   [settled conflict](#settled-conflicts).

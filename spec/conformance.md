@@ -73,7 +73,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | Blinks all fade, or all switch hard | [M2](motion.md#m2-a-blink-stays-readable-while-dim) |
 | ☐ | Numbers change in one step | [M6](motion.md#m6-numbers-change-at-once) |
 | ☐ | The opening of a screen plays once | [M8](motion.md#m8-a-screen-builds-outward-from-its-elbows-once) |
-| ☐ | The screen follows a request for less motion, and no reading is shown by motion alone | [M11](motion.md#m11-motion-can-be-turned-down) |
+| ☐ | No reading is shown by motion alone | [M11](motion.md#m11-a-calmer-screen-keeps-every-reading) |
 
 ## Console
 
@@ -98,7 +98,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | A press shows at once | [M9](motion.md#m9-a-press-shows-at-once) |
 | ☐ | A pill or button shows its current state with color, visibility or animation, and not with text | [B2](components/README.md#showing-the-state), [N1](interaction.md#n1-a-press-is-answered-at-once) |
 | ☐ | An action that is dangerous or hard to undo asks first | [N2](interaction.md#n2-a-dangerous-action-asks-first) |
-| ☐ | The main action is a single press, and nothing is reached only by holding or hovering | [N6](interaction.md#n6-nothing-depends-on-hover-a-hold-or-a-double-press-alone) |
+| ☐ | The main action of a control is a single press | [N6](interaction.md#n6-the-main-action-is-a-single-press) |
 
 ### Alerts and missing values
 
@@ -109,7 +109,7 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | The whole screen goes to an alert only for something that concerns everyone | [A1](alerts.md#a1-the-size-of-the-sign-matches-the-size-of-the-trouble) |
 | ☐ | An alert shows its name in words | [A3](alerts.md#a3-an-alert-says-what-it-is-in-words) |
 | ☐ | The alert's symbol is easy to put away, and does not stay over the controls | [A4](alerts.md#a4-an-alert-does-not-hide-the-way-to-act-on-it) |
-| ☐ | A screen opened during an alert shows it, and an alert ends only by a deliberate act or with its cause | [A5](alerts.md#a5-an-alert-reaches-every-screen-and-ends-on-every-screen) |
+| ☐ | A screen opened during an alert shows it | [A5](alerts.md#a5-an-alert-shows-on-every-screen) |
 | ☐ | A missing value shows dashes, never zero or an unmarked old value | [A6](alerts.md#a6-a-missing-value-shows-dashes) |
 
 ### Sound, if there is any
