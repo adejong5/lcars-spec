@@ -15,6 +15,7 @@ space around text and between lines of content is not a gap in this sense.
   a mistake.
 - **From:** LCARdS.
 - **Standing:** Adopted. The number of sizes was a [settled conflict](#settled-conflicts).
+- **Differs in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), where the gap between the two bars is about twice the others.
 
 ### S2. Content clears the inner curve
 

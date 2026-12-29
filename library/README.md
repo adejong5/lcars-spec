@@ -13,10 +13,63 @@ does not hold them. The files are kept privately, in the project's own files, un
 
 ## Stills
 
-None yet.
-
 | Id | Grade | Series or film | Episode | Time | What it shows | Example of | Captured from | Size |
 |---|---|---|---|---|---|---|---|---|
+| [`tng-descent-p1`](#tng-descent-p1) | B | *The Next Generation* | "Descent" and "Interface" | – | A sensor display: a planet in a ring, two tables and a banner | Elbow, sidebar, segmented bar, number table, map | Photograph in a [sale listing](https://www.worthpoint.com/worthopedia/screen-used-lcars-okudagram-star-trek-1938265332) | 1385 × 1080 |
+| [`tng-descent-p2`](#tng-descent-p2) | B | *The Next Generation* | "Descent" and "Interface" | – | A grid of pills on both sides of a tall block, with large numbers | Pill, pill grid | The same listing | 1466 × 592 |
+
+The listing could not be opened for this specification, so the episodes, and that the colors have
+faded slightly, are as the maintainer reported them.
+
+### Colors in the two images
+
+Both images look yellower than [TNG 2369](../themes/tng-2369.md) by about the same amount, 10 to 15
+degrees of hue in OKLCH. Allowing for that, three of its colors are likely matches: `golden-tanoi`,
+`atomic-tangerine` and `melrose`. These have no near match in that theme:
+
+| Color | Image | About |
+|---|---|---|
+| Cream of the frame | `tng-descent-p1` | `#E2CB9F`. The nearest is `tanoi` in [TNG 2357](../themes/tng-2357.md) |
+| Pale blue of the upper segment | `tng-descent-p1` | `#BAC4FA` |
+| Pale gray of many pills | `tng-descent-p2` | `#B4B3BE` |
+| Violet of other pills | `tng-descent-p2` | `#9070B5` |
+
+### `tng-descent-p1`
+
+A production panel, lit from behind and seen square on.
+
+- **Frame:** an upper and a lower elbow at the left, facing each other across a gap. Each one's side
+  runs on as a sidebar of blocks of different heights, with a code at the right of most of them. Each
+  one's bar runs on as a segmented bar: a long violet or pale blue segment, a short yellow one, then
+  a cream one to the right edge. A black slot with a small white block in it cuts into both bars.
+- **Top:** the banner, SENSOR 247-059, at the top right. Below it is a table of six rows, each with a
+  name, an oval and several long numbers, in mixed colors.
+- **Middle:** a yellow wireframe planet inside a broken pale blue ring, over a violet grid whose cells
+  have tiny codes. A small ring marks one place, with CLASSIFICATION - BORG beside it.
+- **Sides:** a table of numbers at the left and another at the right, each under an underlined heading.
+
+| Measured | Here | The rule |
+|---|---|---|
+| Bar width to bar height | 7.3 | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
+| Outer curve to bar width | About 0.34, circular | About 0.5, up to 0.67, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-about-half-the-bar-width)) |
+| Inner curve to outer curve | About 0.7, circular | About 0.5 ([G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
+| Gaps | 5 to 7 pixels between blocks and segments, 14 between the two bars | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
+| Height of the banner's capitals | About 5% of the display | 6 to 7% ([T4](../spec/typography.md#t4-a-screen-has-one-large-title)) |
+
+### `tng-descent-p2`
+
+Part of a production panel, lit from behind and close up. It may be cropped.
+
+- **Middle:** a tall yellow block with four black windows, and an orange block below it.
+- **Either side:** six rows of pills in yellow, orange, tan, violet and pale gray, with no color kept
+  to a row or a column. Each has a short name in small black letters, low on the left.
+- **Beside the tall block:** at the left, square blocks with their names at the right, each followed
+  by a large number as tall as the row. The pills next to a vertical gap are flat on that side.
+
+| Measured | Here | The rule |
+|---|---|---|
+| Pill width to height | 2.3 | 2 to 4 ([pill](../spec/components/pill.md)) |
+| Gaps | About 17 pixels between rows and 22 between columns | One size ([S1](../spec/spacing.md#s1-one-gap-size-everywhere)) |
 
 ## Clips
 
@@ -28,7 +81,8 @@ None yet.
 ## Filling in an entry
 
 - **Id:** series, episode title and a number, such as `voy-the-swarm-1`. A clip's number starts
-  with c: `voy-the-swarm-c1`. The file has the id as its name.
+  with c: `voy-the-swarm-c1`. A photograph of a surviving panel
+  starts with p: `tng-descent-p1`. The file has the id as its name.
 - **Grade:** A, B, C or D, from [Grades](#grades).
 - **Time:** the position in the episode, as hours, minutes and seconds.
 - **What it shows:** in the words of the [vocabulary](../spec/vocabulary.md), so that a reader
@@ -84,10 +138,26 @@ One of each is enough to begin.
 
 | Wanted | Shows |
 |---|---|
-| A clear, square-on TNG wall panel or console, whole display in frame | Colors, one component and one layout |
+| A TNG wall panel or console as seen in an episode, whole display in frame | Colors as shown, and one layout |
 | A clip of a part that blinks slowly | Blink |
 | A clip of a part that flashes fast | Strobe |
 | A clip of a part that brightens and fades | Pulse |
 | A clip of columns of changing numbers | Data cascade |
 | A red alert display, as a clip | Alert colors and motion |
 | A master systems display | Schematic, leader lines, layout |
+
+## Images to check
+
+Other sources mention these. Nobody has opened them for this specification, so no color is
+credited to them.
+
+| What it shows | Mentioned by | Theme it may bear on |
+|---|---|---|
+| Chakotay at an LCARS interface, *Voyager*, "The Swarm" | [TheLCARS.com](https://www.thelcars.com/) | [Voyager](../themes/voyager.md) |
+| The hologram of Lewis Zimmerman at an LCARS display, *Voyager*, "The Swarm" | [TheLCARS.com](https://www.thelcars.com/) | [Voyager](../themes/voyager.md) |
+| "A standard LCARS display circa 2379" | [Memory Alpha](https://memory-alpha.fandom.com/wiki/Library_Computer_Access_and_Retrieval_System) | [TNG 2379](../themes/tng-2379.md), [Nemesis Blue](../themes/nemesis-blue.md) |
+| "LCARS interface, 2399" | [Memory Alpha](https://memory-alpha.fandom.com/wiki/Library_Computer_Access_and_Retrieval_System) | [Picard](../themes/picard.md) |
+| "A holographic LCARS display circa 2399" | [Memory Alpha](https://memory-alpha.fandom.com/wiki/Library_Computer_Access_and_Retrieval_System) | [Picard](../themes/picard.md) |
+| A monitor in the red alert colors, *Sovereign* class | [Memory Alpha](https://memory-alpha.fandom.com/wiki/Library_Computer_Access_and_Retrieval_System) | None yet |
+| *Deep Space Nine* medical panel, runabout navigation panel and dot matrix display | [LCARS rulebook](https://github.com/TeMPOraL/lcars-app-guide/blob/main/LCARS-RULEBOOK.md) | None yet |
+| *The Next Generation* transporter panel | [LCARS rulebook](https://github.com/TeMPOraL/lcars-app-guide/blob/main/LCARS-RULEBOOK.md) | [TNG 2357](../themes/tng-2357.md), [TNG 2369](../themes/tng-2369.md) |

@@ -58,6 +58,8 @@ Each rule has:
 - **Standing,** from the table below.
 - **Shown in,** the ids of images in the [library](../library/README.md) that demonstrate it,
   once there are any. A rule with none is still a rule.
+- **Differs in,** the ids of images that plainly show something else. The rule stands until the
+  maintainer changes it.
 
 | Standing | Meaning |
 |---|---|

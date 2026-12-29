@@ -62,6 +62,7 @@ about 3 to 4% of the screen's height in the *Picard* look, and 6 to 7% in the cl
 - **Why:** the title says where the viewer is, and can be found first only if nothing competes.
 - **From:** LCARdS, with its measured sizes.
 - **Standing:** Adopted. A single large reading may be bigger than the title.
+- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1). Its title is a little smaller, at about 5%.
 
 ### T5. Text is never smaller than its reader can see
 
@@ -99,6 +100,8 @@ should all have the same width.
   shift.
 - **From:** LCARdS and Web for the alignment. Web for the even digits.
 - **Standing:** Adopted. The equal decimal places are this specification's own.
+- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), in the tables at its left and right.
+- **Differs in:** the same image, whose upper table lines up on the left.
 
 ### T7. Text sits on the right
 
@@ -108,6 +111,8 @@ right-aligned.
 - **Why:** a sidebar's text then ends in one straight edge beside the content it belongs to.
 - **From:** LCARdS and Duotronic for both. R for the title.
 - **Standing:** Adopted. The side was a [settled conflict](#settled-conflicts).
+- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1).
+- **Differs in:** [`tng-descent-p2`](../library/README.md#tng-descent-p2), whose pills have their names low on the left.
 
 ### T8. Long labels are shortened, never shrunk
 

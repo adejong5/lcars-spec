@@ -31,6 +31,8 @@ Both of an elbow's curves must be circular, not elliptical.
 - **From:** LCARdS and CSS for half. Web for just under half, across the width of its elliptical curve. Duotronic for up to two thirds.
 - **Standing:** Adopted, as a range that covers the four. The shape of the curve was a
   [settled conflict](#settled-conflicts).
+- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), for the circular curves.
+- **Differs in:** the same image, whose outer curve is about a third of the bar width.
 
 ### G3. The inner curve is about half the outer curve
 
@@ -39,6 +41,7 @@ An elbow's inner curve should have a radius of about half its outer curve.
 - **Why:** a tighter inner corner lets the wide part narrow smoothly into the thin one.
 - **From:** LCARdS, Web and CSS for half. Duotronic for 0.38 to 0.46 at most screen sizes.
 - **Standing:** Adopted.
+- **Differs in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), whose inner curve is about 0.7 of the outer one.
 
 ### G4. A thin band keeps its width round the bend
 
@@ -96,6 +99,7 @@ is an exception.
 - **From:** LCARdS for the whole range. Web and ESP32 are at the low end, and Duotronic, R and CSS
   at the middle and the high end.
 - **Standing:** Adopted. The range was a [settled conflict](#settled-conflicts).
+- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1).
 
 ## What the sources use
 

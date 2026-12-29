@@ -20,4 +20,6 @@ Shows where things are, and picks one of them out.
 - A pin or a teardrop marker. It belongs to phone maps.
 - Every point named in large text.
 
+**Shown in:** [`tng-descent-p1`](../../library/README.md#tng-descent-p1).
+
 **From:** Duotronic for the planet and its reticle. LCARdS for the rings, the sweeping line and the names. The point about pins is this specification's own.

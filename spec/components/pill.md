@@ -20,4 +20,6 @@ Does one thing when pressed.
 - A pill that does nothing when pressed, among pills that do.
 - Text that runs into the round end.
 
+**Shown in:** [`tng-descent-p2`](../../library/README.md#tng-descent-p2).
+
 **From:** Duotronic, LCARdS, ESP32, Web and R.
