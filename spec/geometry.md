@@ -32,8 +32,8 @@ Both of an elbow's curves must be circular, not elliptical.
   maintainer for a third, to take in the panels below.
 - **Standing:** Adopted. The range and the shape of the curve were
   [settled conflicts](#settled-conflicts).
-- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), and [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
-  with outer curves of about a third. [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1), with about two thirds.
+- **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md), and [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
+  with outer curves of about a third. [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), with about two thirds.
 
 ### G3. The inner curve is about half the outer curve
 
@@ -42,8 +42,8 @@ An elbow's inner curve should have a radius of about half its outer curve.
 - **Why:** a tighter inner corner lets the wide part narrow smoothly into the thin one.
 - **From:** LCARdS, Web and CSS for half. Duotronic for 0.38 to 0.46 at most screen sizes.
 - **Standing:** Adopted.
-- **Differs in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1), whose inner curve is about 0.7 of the outer one.
-- **Shown in:** [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
+- **Differs in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md), whose inner curve is about 0.7 of the outer one.
+- **Shown in:** [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md).
 
 ### G4. A thin band keeps its width round the bend
 
@@ -62,7 +62,7 @@ same curves, even when their lengths differ.
 - **Why:** the eye compares them directly.
 - **From:** LCARdS.
 - **Standing:** Adopted.
-- **Differs in:** [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1), whose lower bar is thinner than its upper one.
+- **Differs in:** [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md), whose lower bar is thinner than its upper one.
 
 ### G6. A cap is half a circle
 
@@ -72,7 +72,7 @@ A cap on a bar must be a half circle, with a radius of half the bar's height.
   have one.
 - **From:** ESP32, Web, CSS, Duotronic.
 - **Standing:** Adopted.
-- **Shown in:** [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1).
+- **Shown in:** [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md).
 
 ### G7. The frame keeps its size
 
@@ -103,9 +103,9 @@ is an exception.
 - **From:** LCARdS for the whole range. Web and ESP32 are at the low end, and Duotronic, R and CSS
   at the middle and the high end.
 - **Standing:** Adopted. The range was a [settled conflict](#settled-conflicts).
-- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1),
-  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1),
-  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
+- **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md),
+  [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
+  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md).
 
 ## What the sources use
 

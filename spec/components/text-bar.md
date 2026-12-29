@@ -18,6 +18,6 @@ Names a section, and parts it from the one above.
 - A line of the bar's color above or below a title set in a break. The title must have only black around it.
 - A title larger than the [banner](banner.md).
 
-**Shown in:** [`tng-the-big-goodbye-1`](../../library/README.md#tng-the-big-goodbye-1), in its classic form.
+**Shown in:** [`tng-the-big-goodbye-1`](../../library/stills/tng-the-big-goodbye-1.md), in its classic form.
 
 **From:** Duotronic, LCARdS, HA-LCARS and Web.

@@ -54,8 +54,8 @@ few dark, muted tones.
   makes a *Picard* one.
 - **From:** LCARdS. Duotronic's classic theme also mixes colors.
 - **Standing:** Adopted. The number of colors was a [settled conflict](#settled-conflicts).
-- **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1),
-  [`tng-encounter-at-farpoint-1`](../library/README.md#tng-encounter-at-farpoint-1).
+- **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md),
+  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md).
 
 ## The two profiles
 
