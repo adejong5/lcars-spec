@@ -68,7 +68,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Role** | A job a color does on a screen, such as the frame, text, the accent or an alert | role | role | `lcars-ui-*` and `lcars-card-*` variables | ESP32: color role. Rulebook: meaning |
 | **Theme** | An assignment of palette colors to roles | theme | theme | theme | ESP32, SDK, R: theme |
 | **Look** | The style of one production era, covering proportions and density as well as color | – | look | – | ESP32: series. Web: era |
-| **Level colors** | The colors that grade a value as cool, warm or alert, the same in every theme | level colors | – | – | Rulebook: alert colors |
+| **Level colors** | The colors that grade a value as low, medium or high. They belong to the theme | level colors | – | – | Rulebook: alert colors |
 | **State colors** | The colors that show whether a thing is on, off or unavailable. They belong to the theme | toggle colors | state colors | – | – |
 
 ## Screens
@@ -124,5 +124,5 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 |---|---|---|
 | Are a sweep and an elbow the same thing? | No. A sweep is the whole band, and an elbow is one turn in it | LCARdS's display sweep runs along the top, down the side and back along the bottom, so one sweep can hold two elbows |
 | Do name and label match LCARdS's fields? | Name does. LCARdS splits the secondary text into two fields, `state` and `label`, and both are labels here | LCARdS's `label` holds a code by default, and a code is already one of the things a label can carry |
-| Does one term cover level colors and state colors? | No. Each has its own term | A level grades a value and is fixed across themes. A state is on, off or unavailable and follows the theme |
+| Does one term cover level colors and state colors? | No. Each has its own term | A level grades a value as low, medium or high. A state is on, off or unavailable |
 | Upper and lower, or top and bottom? | Upper and lower, for a frame's bars and elbows | Duotronic LCARS uses them. Its two elbows can sit one above the other near the top of a screen, where "bottom" would mislead |

@@ -38,13 +38,13 @@ behind them. When the look and legibility conflict, legibility wins.
 ### P3. Color is assigned by role
 
 Each color on a screen should come from a role, such as frame, data, accent or alert. The colors
-that mean an alert or a level must keep that meaning in every theme, and must not be used as
+that mean an alert must keep that meaning in every theme. Alert and level colors must not be used as
 decoration.
 
 - **Why:** a viewer learns a color once. If it also appears as decoration, it stops telling
   them anything.
-- **From:** LCARdS, Duotronic, ESP32, Web, HA-LCARS. The fixed alert and level colors
-  are Duotronic's.
+- **From:** LCARdS, Duotronic, ESP32, Web, HA-LCARS. The fixed alert
+  colors are Duotronic's.
 - **Standing:** Adopted. Duotronic lets a designer pick a palette color as decoration, so the
   first sentence is a *should*, and the bar on decorating with alert colors is this
   specification's own.

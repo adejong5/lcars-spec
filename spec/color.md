@@ -24,7 +24,7 @@ A theme must give a color to each role below.
 | **Data** | Readings, gauges, traces and the lines of a schematic |
 | **Text** | Words and numbers on black |
 | **On, off, unavailable** | The state of a control or an indicator |
-| **Cool, warm, alert** | The levels of a graded value. The same in every theme |
+| **Low, medium, high** | The levels of a graded value |
 | **Alert** | The whole screen during an alert |
 
 - **Why:** a part that asks for a role, not a color, still works when the theme changes.
@@ -73,20 +73,30 @@ parts may mix the second frame colors freely.
 - **Standing:** Adopted. LCARdS recommends it and allows other choices, so the *must* is this
   specification's own.
 
-### C6. Levels run from cool to warm to alert
+### C6. Levels read as low, medium and high at a glance
 
-A graded value should go from a cool color when low or normal, through a warm one, to the alert
-color. The three should be the same in every theme. Duotronic's are `ice` (`#99CCFF`), `gold`
-(`#FFAA00`) and `mars` (`#FF2200`). The colors must change in flat steps, as separate blocks, and
+A graded value should have three colors, for low, medium and high. Each theme may choose its own. A
+reader should see at once which one is low and which is high, without a key. Two orders do this:
+
+- **From cool to hot,** such as blue, yellow and red.
+- **From dark to light,** such as a dark, a middle and a light shade of one color. The dark one should
+  still stand out from the empty part of the gauge.
+
+Three colors with no clear order do not. The colors must change in flat steps, as separate blocks, and
 not blend into each other.
 
-- **Why:** the order carries the meaning. A reader who knows one gauge can read them all.
-- **From:** Duotronic for the order. Web for the flat steps. ESP32 marks good, warning and error
-  the same way, with blue, gold and red.
-- **Standing:** Adopted. The vocabulary says that level colors are fixed across themes. So does
-  Duotronic's guide, but three of its own themes change them. Whether a gauge may blend was a [settled
-  conflict](#settled-conflicts), and Duotronic's pill gauge differs from this specification there.
-- **Shown in:** [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), for the flat steps from a cool color to a warm one.
+A theme that sets no level colors can use Duotronic's: `ice` (`#99CCFF`), `gold` (`#FFAA00`) and `mars`
+(`#FF2200`).
+
+- **Why:** the order carries the meaning. A reader who has never seen the screen can still tell a high
+  reading from a low one.
+- **From:** Duotronic for the order from cool to hot. Web for the flat steps. ESP32 marks good, warning
+  and error the same way, with blue, gold and red. The order from dark to light is the maintainer's.
+- **Standing:** Adopted. Whether every theme shares the same three colors, and whether a gauge may
+  blend, were [settled conflicts](#settled-conflicts).
+- **Shown in:** [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), whose
+  level bars step from a dark violet to a bright yellow, and whose map goes from dark blue through
+  violet to yellow.
 
 ### C7. On a readout, color is never the only sign
 
@@ -198,4 +208,5 @@ The maintainer's choices, with the positions that were considered.
 | What a color family means | ESP32 fixes it by job: warm for the frame, blue for data, purple for the accent. Web fixes it by department, such as gold for command and blue for science. LCARdS, HA-LCARS and Duotronic let each theme choose | Each theme chooses (C3) |
 | What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest | Every color shifts (C9) |
 | Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red | All five (C10) |
-| Graded gauges | Duotronic's pill gauge blends its fill from cool to alert. Web forbids gradients everywhere | Flat steps, with no blend (C6) |
+| Level colors | Duotronic's guide fixes one set for every theme, but three of its own themes change them | Each theme may choose, if the order is clear at a glance (C6) |
+| Graded gauges | Duotronic's pill gauge blends its fill from low to high. Web forbids gradients everywhere | Flat steps, with no blend (C6) |

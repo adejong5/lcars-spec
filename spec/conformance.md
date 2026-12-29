@@ -60,8 +60,8 @@ This is a statement by the maker. Nobody checks it or approves it.
 | | Check | Rule |
 |---|---|---|
 | ☐ | The theme has a color for every role | [C1](color.md#c1-a-theme-fills-these-roles) |
-| ☐ | Alert and level colors are not used as decoration, and mean the same everywhere | [P3](principles.md#p3-color-is-assigned-by-role) |
-| ☐ | Levels go from cool to warm to alert, in flat steps | [C6](color.md#c6-levels-run-from-cool-to-warm-to-alert) |
+| ☐ | Alert and level colors are not used as decoration, and alert colors mean the same everywhere | [P3](principles.md#p3-color-is-assigned-by-role) |
+| ☐ | Levels can be told apart at a glance as low, medium and high, and change in flat steps | [C6](color.md#c6-levels-read-as-low-medium-and-high-at-a-glance) |
 | ☐ | Every state and level on a readout is also shown by a word, a number, a shape or a place | [C7](color.md#c7-on-a-readout-color-is-never-the-only-sign) |
 
 ### Motion, if anything moves
