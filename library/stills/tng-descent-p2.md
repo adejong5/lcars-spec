@@ -2,6 +2,10 @@
 
 ![Part of a production panel: six rows of pills in yellow, orange, tan, violet and gray on both sides of a tall yellow block, with large numbers at its left](tng-descent-p2.jpg)
 
+Panel from *Star Trek: The Next Generation*, © CBS Studios Inc. Photograph from a
+[WorthPoint listing](https://www.worthpoint.com/worthopedia/screen-used-lcars-okudagram-star-trek-1938265332),
+© its owner, who is not named here.
+
 | | |
 |---|---|
 | **Id** | `tng-descent-p2` |

@@ -32,6 +32,8 @@ None yet.
 ## Filling in an entry
 
 - **Page:** a still has a page named by its id in `stills/`, beside its file, with the picture at the top.
+  A caption under it names the show, the episode and the owner of the copyright, as the
+  [official site](https://www.startrek.com/) gives it. A photograph also credits where it came from.
 - **Id:** series, episode title and a number, such as `voy-the-swarm-1`. A clip's number starts
   with c: `voy-the-swarm-c1`. A photograph of a surviving
   panel starts with p: `tng-descent-p1`. The file has the id as its name.

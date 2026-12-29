@@ -2,6 +2,8 @@
 
 ![A display titled MAGNETIC FLUX DENSITY ANALYSIS 4077, with two level bars above a map in violet and yellow, and parts of other displays around it](tng-encounter-at-farpoint-1.jpg)
 
+From *Star Trek: The Next Generation*, "Encounter at Farpoint". © CBS Studios Inc.
+
 | | |
 |---|---|
 | **Id** | `tng-encounter-at-farpoint-1` |

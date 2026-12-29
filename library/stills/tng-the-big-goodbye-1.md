@@ -2,6 +2,8 @@
 
 ![A wall panel titled HOLODECK PROGRAMMING in cream and orange, seen past the back of a character's head](tng-the-big-goodbye-1.jpg)
 
+From *Star Trek: The Next Generation*, "The Big Goodbye". © CBS Studios Inc. Copy marked yourprops.com.
+
 | | |
 |---|---|
 | **Id** | `tng-the-big-goodbye-1` |

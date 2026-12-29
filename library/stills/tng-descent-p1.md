@@ -2,6 +2,10 @@
 
 ![A production panel in black: two facing elbows at the left, a table under the title SENSOR 247-059, and a yellow planet in a ring over a violet grid](tng-descent-p1.jpg)
 
+Panel from *Star Trek: The Next Generation*, © CBS Studios Inc. Photograph from a
+[WorthPoint listing](https://www.worthpoint.com/worthopedia/screen-used-lcars-okudagram-star-trek-1938265332),
+© its owner, who is not named here.
+
 | | |
 |---|---|
 | **Id** | `tng-descent-p1` |
