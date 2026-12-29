@@ -33,7 +33,7 @@ the largest. The tile wall is the exception: its tiles are equal.
 - **From:** [L2](../principles.md#l2-elbows-make-the-frame),
   [L8](../principles.md#l8-many-small-parts-surround-one-large-one) and
   [T4](../typography.md#t4-a-screen-has-one-large-title), taken together.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### The frame stays
 
@@ -43,7 +43,7 @@ same places. Only the content changes.
 - **Why:** the reader learns once where to look, and a change of screen is not a search.
 - **From:** Duotronic, whose frame and outer columns are the same on every screen. LCARdS, whose
   switchable display keeps its frame.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### Larger and smaller screens
 
@@ -53,7 +53,7 @@ On a smaller one, regions that may be dropped go first, and text is not made sma
 - **Why:** a stretched layout turns its blocks into slabs, and a shrunken one cannot be read.
 - **From:** LCARdS for the fixed sizes.
   [T5](../typography.md#t5-text-is-never-smaller-than-its-reader-can-see) for the text.
-- **Standing:** Proposed.
+- **Standing:** Adopted.
 
 ### The sidebar
 
@@ -86,7 +86,7 @@ regions, and a table of how it works in each look and on other shapes of screen.
 - The drawings use the colors of [TNG 2369](../../themes/tng-2369.md). A dashed outline marks a
   region, and is not part of the screen. Codes are left out.
 
-What a page adds beyond the rules it links to is **proposed** until the maintainer confirms it.
+What a page adds beyond the rules it links to is **adopted** too, unless the page says otherwise.
 
 ## How the sources' layouts map to these
 
