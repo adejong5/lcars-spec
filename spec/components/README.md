@@ -110,8 +110,7 @@ real screen. The drawn part may be smaller, if the area around it also takes the
 Each page has the part's job, a drawing, a table, a short list of what to avoid, and its sources.
 The table has only the rows that apply: parts, sizes, color, text, states, motion, and how the part
 looks on classic and *Picard* screens. What a page adds beyond the rules it links to is
-**adopted** too, unless the page says otherwise. What the readout pages add is **proposed** until
-the maintainer confirms it.
+**adopted** too, unless the page says otherwise.
 
 ## Settled conflicts
 
