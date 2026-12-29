@@ -45,10 +45,21 @@ Nine*, *Voyager*, the films and *Lower Decks* are themes of the classic look.
 - **From:** LCARdS for the two looks.
 - **Standing:** Adopted. The number of looks was a [settled conflict](#settled-conflicts).
 
+### K5. The look sets how many colors a frame has
+
+A classic frame may mix several color families side by side. A *Picard* frame should keep to a
+few dark, muted tones.
+
+- **Why:** the mix of pastels is much of what makes a classic screen, and restraint is what
+  makes a *Picard* one.
+- **From:** LCARdS. Duotronic's classic theme also mixes colors.
+- **Standing:** Adopted. The number of colors was a [settled conflict](#settled-conflicts).
+
 ## The two profiles
 
-The words are from LCARdS's design guide, which measured the first three classic productions. The sizes come from the
-example screens in its documentation, which are 1600 pixels wide and most of them 960 tall.
+The words are from LCARdS's design guide, which measured the first three classic productions.
+The sizes come from the example screens in its documentation, which are 1600 pixels wide and most
+of them 960 tall.
 
 | | Classic | *Picard* |
 |---|---|---|
@@ -81,16 +92,9 @@ How the sources describe each production's colors. Values are in the theme files
 ESP32 and Web disagree on *Lower Decks*: ESP32 gives it purple, magenta and cyan, and Web gives
 it orange. The [theme file](../themes/lower-decks.md) has the orange set.
 
-## Where the sources disagree
-
-This is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| Colors on the frame | Web keeps one color family for the frame of a screen. LCARdS mixes several on classic screens |
-
 ## Settled conflicts
 
 | Topic | Positions | Choice |
 |---|---|---|
 | How many looks | LCARdS has two, classic and *Picard*. ESP32 and Web describe one for each production, though mostly by color | Two, classic and *Picard* (K4) |
+| Colors on the frame | Web keeps one color family for the frame of a screen. LCARdS mixes several on classic screens | Several on classic, few on *Picard* (K5) |
