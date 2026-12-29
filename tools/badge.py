@@ -11,12 +11,12 @@ passed, so go through the whole list first.
 It writes the badge and prints the lines to paste into a readme. It needs Python 3 and nothing else.
 badge/README.md explains the badge.
 """
-import argparse, datetime, os, re, subprocess, sys
+import argparse, datetime, json, os, re, subprocess, sys
 from html import escape
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 REPOSITORY = "https://github.com/adejong5/lcars-spec"
-FRAME, SECOND, THIRD, DATA = "#FFCC66", "#FF9966", "#CC99CC", "#9999FF"  # TNG 2369
+DEFAULT = "TNG 2369"  # whose colors a theme that is not in themes/ gets
 UNLIT = "#333344"
 CAP = 0.859  # Antonio's cap height, as a share of the font size
 WIDTHS = {letter: width / 1000 for width, letters in {
@@ -52,6 +52,34 @@ def score(rows, skipped, failed):
     return applied - sum(fail), applied
 
 
+def colors(theme):
+    """The colors of a theme's roles, from its file in tokens/. None if the theme has no file."""
+    name = re.sub(r"[^a-z0-9]+", "-", theme.lower()).strip("-")
+    path = os.path.join(ROOT, "tokens", f"{name}.tokens.json")
+    if name == "base" or not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        tokens = json.load(f)
+
+    def role(*names):
+        value = next(tokens["role"][n]["$value"] for n in names if n in tokens["role"])
+        found = tokens
+        for part in value.strip("{}").split("."):
+            found = found[part]
+        return found["$value"]["hex"]
+    return argparse.Namespace(upper=role("frame", "frame-1"), lower=role("frame", "frame-2"),
+                              second=role("second-frame-1"), third=role("second-frame-2", "second-frame-1"),
+                              data=role("data"), text=role("text"))
+
+
+def ink(color):
+    """Black or white, whichever has the higher contrast with the color (rule C8)."""
+    red, green, blue = (c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+                        for c in (int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)))
+    light = 0.2126 * red + 0.7152 * green + 0.0722 * blue
+    return "#000" if (light + 0.05) / 0.05 >= 1.05 / (light + 0.05) else "#FFF"
+
+
 def measure(words, cap):
     """The width of some capitals. A letter that is not in the table counts as a wide one."""
     return sum(WIDTHS.get(c, max(WIDTHS.values())) for c in words.upper()) * cap / CAP
@@ -76,47 +104,48 @@ def plaque(a):
     """A small LCARS screen, with every detail."""
     width, height, edge, side, bar = 212, 134, 6, 40, 8
     right, bottom, inner, turn = width - edge, height - edge, edge + side, edge + side + 22
-    design = f"{a.look}, {a.theme}"
+    c = a.colors
+    design = a.theme if a.theme.lower() == a.look else f"{a.look}, {a.theme}"
     title = round(right - measure("LCARS spec test", 10) - 5)
     parts = [
         f'<path d="M{turn} {edge}V{edge + bar}H{inner + 10}A10 10 0 0 0 {inner} {edge + bar + 10}V44H{edge}V{edge + 20}'
-        f'A20 20 0 0 1 {edge + 20} {edge}Z" fill="{FRAME}"/>',
-        rect(edge, 46, side, 14, SECOND),
-        rect(edge, 62, side, 24, THIRD),
+        f'A20 20 0 0 1 {edge + 20} {edge}Z" fill="{c.upper}"/>',
+        rect(edge, 46, side, 14, c.second),
+        rect(edge, 62, side, 24, c.third),
         f'<path d="M{turn} {bottom}V{bottom - bar}H{inner + 10}A10 10 0 0 1 {inner} {bottom - bar - 10}V88H{edge}V{bottom - 20}'
-        f'A20 20 0 0 0 {edge + 20} {bottom}Z" fill="{FRAME}"/>',
-        rect(turn + 2, edge, title - turn - 2, bar, SECOND),
-        text("LCARS spec test", right, edge + 5, 10, FRAME),
-        rect(turn + 2, bottom - bar, 40, bar, THIRD),
-        cap_right(turn + 44, bottom - bar, right, bar, SECOND),
-        text(f"{a.percent}%", round(right - measure("Match", 7.5) - 6), 38, 24, DATA),
-        text("Match", right, 46.25, 7.5, SECOND),
+        f'A20 20 0 0 0 {edge + 20} {bottom}Z" fill="{c.lower}"/>',
+        rect(turn + 2, edge, title - turn - 2, bar, c.second),
+        text("LCARS spec test", right, edge + 5, 10, c.text),
+        rect(turn + 2, bottom - bar, 40, bar, c.third),
+        cap_right(turn + 44, bottom - bar, right, bar, c.second),
+        text(f"{a.percent}%", round(right - measure("Match", 7.5) - 6), 38, 24, c.data),
+        text("Match", right, 46.25, 7.5, c.text),
     ]
     rows = [("Checks passed", f"{a.passed} of {a.applied}"), ("Level", a.level), ("Design", design),
             ("Tested", a.date.isoformat())]
     for i, (name, value) in enumerate(rows):
-        parts += [text(name, inner + 14, 63 + 13 * i, 7.5, SECOND, "start"), text(value, right, 63 + 13 * i, 7.5, DATA)]
+        parts += [text(name, inner + 14, 63 + 13 * i, 7.5, c.text, "start"), text(value, right, 63 + 13 * i, 7.5, c.data)]
     return width, height, 6, parts
 
 
 def meter(a):
     """One line: ten steps, one lit for each full 10%, then the percentage, level, theme and date."""
-    height, cap = 28, 12
+    c, height, cap = a.colors, 28, 12
     x = round(14 + measure("LCARS spec test", cap) + 8)
-    parts = [f'<path d="M{x} 0V{height}H14A14 14 0 0 1 14 0Z" fill="{FRAME}"/>',
-             text("LCARS spec test", x - 8, 14, cap, "#000")]
+    parts = [f'<path d="M{x} 0V{height}H14A14 14 0 0 1 14 0Z" fill="{c.upper}"/>',
+             text("LCARS spec test", x - 8, 14, cap, ink(c.upper))]
     x += 4
     for step in range(10):
-        parts.append(rect(x, 4, 5, 20, DATA if step < a.percent // 10 else UNLIT))
+        parts.append(rect(x, 4, 5, 20, c.data if step < a.percent // 10 else UNLIT))
         x += 7
     x += 2
-    for words, color in ((f"{a.percent}%", DATA), (a.level, THIRD), (a.theme, SECOND)):
+    for words, color in ((f"{a.percent}%", c.data), (a.level, c.third), (a.theme, c.second)):
         block = round(measure(words, cap) + 16)
-        parts += [rect(x, 0, block, height, color), text(words, x + block - 8, 14, cap, "#000")]
+        parts += [rect(x, 0, block, height, color), text(words, x + block - 8, 14, cap, ink(color))]
         x += block + 2
     date = a.date.isoformat()
     end = round(x + 8 + measure(date, cap) + 13)
-    parts += [cap_right(x, 0, end, height, FRAME), text(date, end - 13, 14, cap, "#000")]
+    parts += [cap_right(x, 0, end, height, c.lower), text(date, end - 13, 14, cap, ink(c.lower))]
     return end, height, 14, parts
 
 
@@ -125,7 +154,7 @@ def main():
     p.add_argument("--style", default="plaque", choices=("plaque", "meter"), help="the plaque if left out")
     p.add_argument("--level", required=True, choices=("look", "console"))
     p.add_argument("--look", required=True, choices=("classic", "picard"))
-    p.add_argument("--theme", required=True, help="the theme's name, such as \"TNG 2369\", or a name of your own")
+    p.add_argument("--theme", required=True, help="the theme's name, such as \"TNG 2369\". The badge takes its colors")
     p.add_argument("--skip", nargs="*", default=[], metavar="ID", help="checks that do not apply")
     p.add_argument("--fail", nargs="*", default=[], metavar="ID", help="checks that do not pass, or were not looked at")
     p.add_argument("--date", type=datetime.date.fromisoformat, default=datetime.date.today(),
@@ -138,6 +167,10 @@ def main():
     percent = passed * 100 // applied
     if measure(a.theme, 7.5) > 85:
         sys.exit("The theme's name is too long for the badge")
+    a.colors = colors(a.theme)
+    if not a.colors:
+        print(f"{a.theme} is not in themes/, so the badge has the colors of {DEFAULT}", file=sys.stderr)
+        a.colors = colors(DEFAULT)
     a.passed, a.applied, a.percent = passed, applied, percent
     look = "*Picard*" if a.look == "picard" else "Classic"
     day = f"{a.date.day} {a.date:%B %Y}"

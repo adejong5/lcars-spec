@@ -1,8 +1,8 @@
 # Badge
 
 A badge for a project's readme. It says that the project was tested against this specification, and how
-well it matches. There are two styles, and the whole of each is a
-link to this repository. Both of these are examples with made-up results.
+well it matches. There are two styles, in the colors of the [theme](../themes/README.md) that was
+tested. The whole badge is a link to this repository. These examples have made-up results.
 
 **Plaque,** with every detail:
 
@@ -28,6 +28,9 @@ You need Python 3 and a copy of this repository.
 
    It counts the checks, works out the [percentage](../spec/conformance.md#match-percentage) and draws the
    badge. Use `--style meter` for the other style, and `--date 2027-01-31` if you did not check today.
+
+   The badge takes its colors from the theme's file in [`tokens/`](../tokens/README.md). If your theme is
+   not one of those, it has the colors of TNG 2369.
 3. Put `lcars-badge.svg` in your project, next to its readme.
 4. Paste the lines that the script prints into the readme. The first is the badge, which links to this
    repository. The second is the [statement](../spec/conformance.md#saying-so) that goes with it, and it
