@@ -21,8 +21,8 @@ such as filler blocks and code numbers, may be used within that limit.
   nothing misleads.
 - **From:** Duotronic. LCARdS and Duotronic both use decorative parts.
 - **Standing:** Adopted. Decoration was a [settled conflict](#settled-conflicts). Duotronic also
-  shows sensor states in pills, so shape alone does not tell the two apart. What does is left to
-  the components chapters.
+  shows sensor states in pills, so shape alone does not tell the two apart. What does is
+  the group they sit in, and their names ([B4](components/README.md#control-or-readout)).
 
 ### P2. A screen can be read from where it is used
 
@@ -158,8 +158,7 @@ This is open until the maintainer chooses.
 |---|---|---|
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 
-Conflicts over sizes are in [Geometry](geometry.md#where-the-sources-disagree) and
-[Spacing](spacing.md#where-the-sources-disagree).
+A conflict over sizes is in [Spacing](spacing.md#where-the-sources-disagree).
 
 ## Settled conflicts
 

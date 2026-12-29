@@ -86,6 +86,17 @@ given for its look in [Looks](looks.md#the-two-profiles), and may be thinner.
 - **From:** LCARdS for the sizes of each look.
 - **Standing:** Adopted. A smallest thickness was a [settled conflict](#settled-conflicts).
 
+### G9. An elbow is two to nine times as wide as its bar is high
+
+An elbow's bar width should be from two to nine times its bar height. The designer chooses within
+that range. A band that is equally thin all round, as in [G4](#g4-a-thin-band-keeps-its-width-round-the-bend),
+is an exception.
+
+- **Why:** the change from a wide side to a narrow bar is what makes the shape an LCARS elbow.
+- **From:** LCARdS for the whole range. Web and ESP32 are at the low end, and Duotronic, R and CSS
+  at the middle and the high end.
+- **Standing:** Adopted. The range was a [settled conflict](#settled-conflicts).
+
 ## What the sources use
 
 For comparison. Sizes are in each source's own pixels or units.
@@ -103,17 +114,10 @@ For comparison. Sizes are in each source's own pixels or units.
 
 ESP32's square outer corner differs from [L2](principles.md), which asks for a curve.
 
-## Where the sources disagree
-
-This is open until the maintainer chooses.
-
-| Topic | Positions |
-|---|---|
-| Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. Duotronic, R and CSS make it about five to nine times as thick. LCARdS's example screens range from two to nine |
-
 ## Settled conflicts
 
 | Topic | Positions | Choice |
 |---|---|---|
 | Circular or elliptical curves | Web uses curves wider than they are tall, and says circular ones look like a web page. LCARdS, Duotronic, ESP32 and CSS use circular ones | Circular only (G2) |
 | Smallest thickness | Web wants a bar height of at least 48 pixels and a bar width of at least 96 on any display. LCARdS's example screens go down to 18 for classic bars and 12 for *Picard* ones. Duotronic's bars are 28 on a large screen and go down to 10 | None. The look decides (G8) |
+| Bar width to bar height | Web and ESP32 make the vertical part about twice as thick as the horizontal one. Duotronic, R and CSS make it about five to nine times as thick. LCARdS's example screens range from two to nine | Anywhere from two to nine times (G9) |

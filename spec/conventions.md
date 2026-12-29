@@ -77,6 +77,7 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | T | [Typography](typography.md): typeface, size and placement of text |
 | C | [Color](color.md): roles, states, contrast and alerts |
 | M | [Motion](motion.md): what may move, how fast and how far |
+| B | [Components](components/README.md): rules shared by every control |
 
 A new chapter adds its letter here.
 
