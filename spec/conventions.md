@@ -84,7 +84,7 @@ A new chapter adds its letter here.
 
 ## Which productions count
 
-**Proposed.** The look described here is the one used in *The Next Generation*, *Deep Space
+The look described here is the one used in *The Next Generation*, *Deep Space
 Nine* (Federation displays), *Voyager*, the films from *Generations* to *Nemesis*, *Lower
 Decks* and *Picard*. The sources cover these.
 

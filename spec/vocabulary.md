@@ -120,8 +120,6 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 
 ## Settled questions
 
-These answers are proposed until the maintainer confirms them.
-
 | Question | Answer | Why |
 |---|---|---|
 | Are a sweep and an elbow the same thing? | No. A sweep is the whole band, and an elbow is one turn in it | LCARdS's display sweep runs along the top, down the side and back along the bottom, so one sweep can hold two elbows |

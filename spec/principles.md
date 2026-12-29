@@ -33,7 +33,7 @@ behind them. When the look and legibility conflict, legibility wins.
   has lost its purpose.
 - **From:** Web, which tests a screen from 2 meters. ESP32, on why the style looks as it does.
   Duotronic, which holds text on a generated theme's fills to a contrast of 4.5:1.
-- **Standing:** Proposed, as a combination of the three.
+- **Standing:** Adopted, as a combination of the three.
 
 ### P3. Color is assigned by role
 
@@ -45,7 +45,7 @@ decoration.
   them anything.
 - **From:** LCARdS, Duotronic, ESP32, Web, HA-LCARS. The fixed alert and level colors
   are Duotronic's.
-- **Standing:** Proposed. Duotronic lets a designer pick a palette color as decoration, so the
+- **Standing:** Adopted. Duotronic lets a designer pick a palette color as decoration, so the
   first sentence is a *should*, and the bar on decorating with alert colors is this
   specification's own.
 
@@ -117,7 +117,7 @@ edge of the screen, should be square.
 - **Why:** a round end says the band stops here. A square one says it carries on.
 - **From:** ESP32 and Duotronic for the cap. ESP32 for the joined end. LCARdS for the edge of
   the screen.
-- **Standing:** Proposed, as a combination of the three.
+- **Standing:** Adopted, as a combination of the three.
 
 ### L6. Text is condensed capitals
 
