@@ -80,13 +80,15 @@ and its unit. It must not show zero, or the last value with nothing to mark it.
 
 ### A7. A screen that has lost its source says so
 
-When a screen no longer receives values, it must say so over the whole screen within a few seconds,
+When a screen no longer receives values, it should say so over the whole screen within a few seconds,
 and clear the notice by itself when the values return. LCARdS waits 2.5 seconds, so that a short
-break passes unseen. Controls must not appear to work in the meantime.
+break passes unseen. Controls should not appear to work in the meantime.
 
 - **Why:** a screen that looks alive and is not is the most dangerous state of all.
 - **From:** LCARdS. The last sentence is this specification's own.
 - **Standing:** Adopted.
+- **Note:** this rule is helpful, but the shows do not support it. There are many cases where a control
+  is visible as usual, and only when it is pressed does the crew find that the item is "not responding".
 
 ### A8. An old value is marked
 

@@ -112,7 +112,6 @@ This is a statement by the maker. Nobody checks it or approves it.
 | ☐ | The alert's symbol is easy to put away, and does not stay over the controls | [A4](alerts.md#a4-an-alert-does-not-hide-the-way-to-act-on-it) |
 | ☐ | A screen opened during an alert shows it, and an alert ends only by a deliberate act or with its cause | [A5](alerts.md#a5-an-alert-reaches-every-screen-and-ends-on-every-screen) |
 | ☐ | A missing value shows dashes, never zero or an unmarked old value | [A6](alerts.md#a6-a-missing-value-shows-dashes) |
-| ☐ | A screen that has lost its source says so within a few seconds | [A7](alerts.md#a7-a-screen-that-has-lost-its-source-says-so) |
 
 ### Sound, if there is any
 
