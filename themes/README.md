@@ -7,14 +7,15 @@ The [vocabulary](../spec/vocabulary.md#color) calls such a list a palette, and a
 assignment of its colors to roles. These files hold the colors only. The roles are in
 [Color](../spec/color.md#roles-in-each-theme).
 
-**Three colors have been matched to an image,** all in [TNG 2369](tng-2369.md) and all approximate.
+**Six colors have been matched to an image,** three each in [TNG 2357](tng-2357.md) and
+[TNG 2369](tng-2369.md). All are approximate.
 Every value was copied from another project's palette, and none of those projects says which image a
 color came from. A color with no known image reads "Unsourced" under "Seen in". That is not a fault:
 an image demonstrates a color, and a color does not need one.
 
 | Theme | Colors | Values from | Matched to an image |
 |---|---|---|---|
-| [TNG 2357](tng-2357.md) | 9 | trekcolors | 0 |
+| [TNG 2357](tng-2357.md) | 9 | trekcolors | 3 |
 | [TNG 2369](tng-2369.md) | 8 | trekcolors | 3 |
 | [TNG 2375](tng-2375.md) | 8 | trekcolors | 0 |
 | [TNG 2379](tng-2379.md) | 8 | trekcolors | 0 |

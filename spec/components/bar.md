@@ -20,4 +20,6 @@ Carries the frame along an edge, or parts one area from another. A cap finishes 
 - A round end pressed against another part.
 - A slightly rounded corner in place of a full cap.
 
+**Shown in:** [`tng-the-big-goodbye-1`](../../library/README.md#tng-the-big-goodbye-1), for the caps.
+
 **From:** ESP32, Web, CSS, Duotronic and LCARdS.

@@ -63,6 +63,7 @@ about 3 to 4% of the screen's height in the *Picard* look, and 6 to 7% in the cl
 - **From:** LCARdS, with its measured sizes.
 - **Standing:** Adopted. A single large reading may be bigger than the title.
 - **Shown in:** [`tng-descent-p1`](../library/README.md#tng-descent-p1). Its title is a little smaller, at about 5%.
+  [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1) has a larger one, at about 9%.
 
 ### T5. Text is never smaller than its reader can see
 
@@ -156,6 +157,7 @@ in capitals.
   LCARdS's documentation for the small label. Web's title, drawn on its bar, is a little under
   half the bar's height.
 - **Standing:** Adopted. The size of large text was a [settled conflict](#settled-conflicts).
+- **Shown in:** [`tng-the-big-goodbye-1`](../library/README.md#tng-the-big-goodbye-1), for the heading.
 
 ### T11. A screen uses four text sizes at most
 
