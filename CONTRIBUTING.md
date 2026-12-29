@@ -38,7 +38,8 @@ Give its link, its author, its license and the commit you read. Add it to the ta
 ## An example image
 
 Images from the shows are cited, not included. Add a row to the [library](library/README.md) that
-says where the picture is from and what it demonstrates. Do not put the file in a pull request.
+says where the picture is from and what it demonstrates. Its source must be confirmed: name the episode
+or film, or link to where the owner published it. Do not put the file in a pull request.
 
 ## A theme or a color
 
