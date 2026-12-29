@@ -1,4 +1,5 @@
-# Fails when the design skill's copy of the specification is out of date.
+# Fails when the design skill's copy of the specification is out of date, or when a drawing with text
+# does not hold the typeface.
 # It also runs on pull requests from strangers, so it can only read, and it uses no secrets.
 name: Design skill
 
@@ -19,3 +20,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/skill.py --check
+      - run: git ls-files -z 'spec/*.svg' 'themes/*.svg' | xargs -0 python3 skills/lcars-design/scripts/embed_font.py --check
