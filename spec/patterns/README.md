@@ -27,7 +27,7 @@ with rows for what the pattern is made of, where it goes and how it is arranged.
 classic patterns in the colors of [TNG 2369](../../themes/tng-2369.md), and *Picard* ones in dark
 grays with a red accent.
 
-What a page adds beyond the rules it links to is **proposed** until the maintainer confirms it.
+What a page adds beyond the rules it links to is **adopted** too, unless the page says otherwise.
 
 ## Settled conflicts
 
