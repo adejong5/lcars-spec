@@ -29,7 +29,7 @@ A theme must give a color to each role below.
 
 - **Why:** a part that asks for a role, not a color, still works when the theme changes.
 - **From:** LCARdS, HA-LCARS, ESP32 and Duotronic. Each has these roles under its own names.
-- **Standing:** Proposed, as a combination of the four.
+- **Standing:** Adopted, as a combination of the four.
 
 ### C2. The accent is rare
 
@@ -48,8 +48,8 @@ be blue. No color family has a fixed meaning beyond that, and each theme chooses
 - **Why:** the eye can then separate what is measured from what holds it.
 - **From:** ESP32 and Web for blue data on a warm frame. LCARdS, which picks data colors to read
   against the frame.
-- **Standing:** Proposed for frames that are not warm. That each theme chooses is adopted, and was
-  a [settled conflict](#settled-conflicts).
+- **Standing:** Adopted. For frames that are not warm it is this specification's own. That each
+  theme chooses was a [settled conflict](#settled-conflicts).
 
 ## State and level
 
@@ -173,7 +173,7 @@ The names are those in each theme's file. Colors are listed from most used to le
 | [Picard](../themes/picard.md) | `light-gray` | `primary-gray`, `medium-dark-gray`, `dark-gray` | `orange-red` | `blue` | `light-gray` | HA-LCARS and LCARdS, to the nearest name |
 | [Voyager](../themes/voyager.md) | `science-blue` | `sky`, `silver`, `command-gold` | `autumn-leaves` | `frost` | `sky` | This specification |
 
-Rows from this specification are proposed. No application assigns those colors, so they follow the
+No application assigns the colors in the rows from this specification, so they follow the
 rules above and each production's colors in [Looks](looks.md#color-by-production). In Classic, the
 upper elbow is `bluey` and the lower one `red`. Nemesis Blue, Lower Decks and the PADD theme do not
 follow [C3](#c3-data-stands-apart-from-the-frame): their data stays in the frame's family, and is
