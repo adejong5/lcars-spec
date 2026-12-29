@@ -23,11 +23,11 @@ are MIT licensed. The version read is given so that a rule can be checked.
 | [HA-LCARS](https://github.com/th3jesta/ha-lcars) | HA-LCARS | `99fcf0b` | Color roles and theme names |
 | [lcars for R](https://github.com/leonawicz/lcars) | R | `b8d76cf` | Any rule |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | CSS | `2885f10` | Any rule |
-| [Modern LCARS](https://github.com/DarrellBest/modern-lcars) | Modern | `1f70553` | Any rule. It redesigns the look on purpose, so whether it counts is open. It states MIT in its package file, without a license file |
 
 These are not sources of rules:
 
 - **The LCARS rulebook and app guide,** until its author states a license.
+- **Modern LCARS,** which redesigns the look on purpose, with glass, glow and constant motion.
 - **LCARS SDK and Supergraphic Panel,** which are not MIT licensed.
 - **TheLCARS.com's template,** which this repository must not use. Some of the applications
   credit that site. A part they took from it is not used here either, apart from the color

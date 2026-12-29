@@ -57,7 +57,6 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | [LCARS-ESP32](https://github.com/dorofino/LCARS-ESP32) | dorofino | MIT | Vocabulary, principles |
 | [LCARS Web Design](https://github.com/Nishargo/lcars-web-design) | Nishargo | MIT | Vocabulary, principles |
 | [lcars for R](https://github.com/leonawicz/lcars) | leonawicz | MIT | Principles |
-| [Modern LCARS](https://github.com/DarrellBest/modern-lcars) | DarrellBest | MIT, in its package file | Principles |
 | [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |
 | [TheLCARS.com](https://www.thelcars.com/colors.php) | Jim Robertus | [TheLCARS.com's own license](https://www.thelcars.com/license/), non-commercial. See [TheLCARS.com's template](#thelcarscoms-template) | Theme colors |
 

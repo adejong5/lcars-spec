@@ -42,7 +42,7 @@ decoration.
 
 - **Why:** a viewer learns a color once. If it also appears as decoration, it stops telling
   them anything.
-- **From:** LCARdS, Duotronic, ESP32, Web, HA-LCARS, Modern. The fixed alert and level colors
+- **From:** LCARdS, Duotronic, ESP32, Web, HA-LCARS. The fixed alert and level colors
   are Duotronic's.
 - **Standing:** Proposed. Duotronic lets a designer pick a palette color as decoration, so the
   first sentence is a *should*, and the bar on decorating with alert colors is this
@@ -55,7 +55,7 @@ should mark a condition that needs attention.
 
 - **Why:** the eye goes to whatever moves. If everything moves, nothing stands out.
 - **From:** LCARdS, which finds about a twentieth of a screen moving at a time. Duotronic.
-- **Standing:** Open, because [Modern](#where-the-sources-disagree) keeps everything moving.
+- **Standing:** Adopted.
 
 ### P5. One screen does one job
 
@@ -84,7 +84,7 @@ A screen must be framed by at least one elbow, where a horizontal bar turns 90°
 vertical one with a curved outer and inner corner.
 
 - **Why:** the elbow is the signature shape of the style.
-- **From:** LCARdS, Duotronic, ESP32, Web, Modern.
+- **From:** LCARdS, Duotronic, ESP32, Web.
 - **Standing:** Adopted, except on [handheld screens](#where-the-sources-disagree), where it is
   open.
 
@@ -94,7 +94,7 @@ Neighboring blocks, segments and bars must be separated by a black gap, and must
 Long bars and sidebars should be split into pieces of different lengths.
 
 - **Why:** the gaps make one band read as many parts.
-- **From:** LCARdS, Duotronic, ESP32, Modern for the gap. LCARdS for the varied lengths.
+- **From:** LCARdS, Duotronic, ESP32 for the gap. LCARdS for the varied lengths.
 - **Standing:** Adopted. The size of the gap is left to the measures chapters.
 
 ### L4. Color is flat
@@ -105,8 +105,8 @@ reading.
 
 - **Why:** the original panels were evenly lit film.
 - **From:** Duotronic, ESP32, Web. The gauge is Duotronic's pill gauge.
-- **Standing:** Open, because [Modern](#where-the-sources-disagree) uses gradients and glow. The
-  gauge is an exception that only Duotronic makes.
+- **Standing:** Adopted for frame parts and controls. The exception for a gauge is
+  [open](#where-the-sources-disagree).
 
 ### L5. Free ends are round, joined ends are square
 
@@ -125,8 +125,7 @@ running text may use mixed case.
 
 - **Why:** condensed capitals fit a readable height into a narrow block, and they carry much
   of the look.
-- **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R and Modern for
-  the exception.
+- **From:** LCARdS, ESP32, Web and Duotronic for the face and the capitals. R for the exception.
 - **Standing:** Adopted for the condensed face and for capitals on names, labels and titles.
   Mixed case for long text is [open](#where-the-sources-disagree). Units such as mW and kWh
   are left to the typography chapter.
@@ -157,10 +156,9 @@ Each of these is open until the maintainer chooses.
 | Topic | Positions | Affects |
 |---|---|---|
 | Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | P1 |
-| Movement at rest | Modern keeps everything gently moving. LCARdS and Duotronic keep a screen mostly still | P4 |
 | Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | L2 |
-| Flat color | Modern uses glass, glow and gradients. Duotronic, ESP32 and Web forbid them on the frame | L4 |
-| Long text | ESP32 and Web put all text in capitals. R and Modern allow mixed case where it reads better | L6 |
+| Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
+| Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | L6 |
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 | Colors at once | Web allows one frame color family on a screen. LCARdS mixes several roles on classic screens and few on *Picard* ones | The looks chapter |
 
