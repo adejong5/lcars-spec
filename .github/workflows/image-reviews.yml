@@ -1,0 +1,21 @@
+# Fails when a rule changed and the library images linked to it were not rechecked.
+# It also runs on pull requests from strangers, so it can only read, and it uses no secrets.
+name: Image reviews
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  image-reviews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/reviews.py

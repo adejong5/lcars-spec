@@ -22,6 +22,9 @@ A rule can come from a working application or from the shows.
 Give it the next free number in its chapter. If it says *must*, add a check to
 [Conformance](spec/conformance.md). If it holds a value, add a [token](tokens/README.md).
 
+If you change a rule, recheck the library images linked to it, as
+[Conventions](spec/conventions.md#when-a-rule-changes) explains.
+
 If a source disagrees with an existing rule, say so in the chapter, with the position of each source.
 Do not pick a winner. The maintainer decides.
 
@@ -49,6 +52,9 @@ shows the picture at the top, with a caption that names the owner of the copyrig
 confirmed: name the episode or film, or link to where the owner published it. The image is not covered
 by the MIT license.
 
+When its page is ready and the rules it shows are linked, run `python3 tools/reviews.py --done` with
+its id. That records which wording of each rule it was checked against.
+
 ## A theme or a color
 
 Change the [token](tokens/README.md#changing-a-value), and let the script write the tables. Say where
@@ -65,7 +71,7 @@ approximate. A color without a source cannot be added.
 
 ## Before you open a pull request
 
-- Run `python3 tools/tables.py --check`. It must print nothing.
+- Run `python3 tools/tables.py --check` and `python3 tools/reviews.py`. Both must print nothing.
 - Use the words in the [vocabulary](spec/vocabulary.md), and American spelling.
 - Draw your own diagrams, as SVG, in the colors of a theme.
 - Write rules for any device, not for one toolkit.
