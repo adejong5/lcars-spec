@@ -83,11 +83,13 @@ The background must be pure black, and content must sit on black, not on colored
 
 A screen must be framed by at least one elbow, where a horizontal bar turns 90° into a
 vertical one with a curved outer and inner corner. This includes handheld screens, where the
-frame may be narrower.
+frame may be narrower. A frame may be weighted to one side, or have matching left and right
+halves.
 
 - **Why:** the elbow is the signature shape of the style.
 - **From:** LCARdS, Duotronic, ESP32, Web.
-- **Standing:** Adopted. Handheld screens were a [settled conflict](#settled-conflicts).
+- **Standing:** Adopted. Handheld screens and matching halves were
+  [settled conflicts](#settled-conflicts).
 
 ### L3. Black gaps part the pieces
 
@@ -150,16 +152,6 @@ the remaining space.
 - **Standing:** Adopted. LCARdS's counts are in [K3](looks.md) and its sizes in the measures
   chapters.
 
-## Where the sources disagree
-
-This is open until the maintainer chooses.
-
-| Topic | Positions | Affects |
-|---|---|---|
-| Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
-
-A conflict over sizes is in [Spacing](spacing.md#where-the-sources-disagree).
-
 ## Settled conflicts
 
 The maintainer's choices, with the positions that were considered.
@@ -169,3 +161,4 @@ The maintainer's choices, with the positions that were considered.
 | Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | Allowed, as long as it never looks like a control (P1) |
 | Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | The elbow stays (L2) |
 | Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | Mixed case is allowed for long text. Names, labels and titles stay in capitals (L6) |
+| Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | Matching halves are allowed (L2) |

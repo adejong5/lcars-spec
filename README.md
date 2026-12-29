@@ -26,7 +26,7 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 |---|---|
 | [Survey of existing specifications](existing-specs/README.md) | First pass, 26 December 2026 |
 | [Conventions](spec/conventions.md) | Draft. How rules are written and where they come from |
-| [Principles](spec/principles.md) | Draft. Thirteen ground rules, with the conflicts between sources left open |
+| [Principles](spec/principles.md) | Draft. Thirteen ground rules |
 | [Geometry](spec/geometry.md) | Draft. Elbows, bars and caps, as ratios |
 | [Spacing](spec/spacing.md) | Draft. Gaps and alignment |
 | [Typography](spec/typography.md) | Draft. Typeface, size and placement of text |
