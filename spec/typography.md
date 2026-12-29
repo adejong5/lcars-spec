@@ -98,13 +98,21 @@ should all have the same width.
 - **From:** LCARdS and Web for the alignment. Web for the even digits.
 - **Standing:** Proposed. The equal decimal places are this specification's own.
 
+### T7. Text sits on the right
+
+The screen's title should be at its top right. Text in a block or button should be
+right-aligned.
+
+- **Why:** a sidebar's text then ends in one straight edge beside the content it belongs to.
+- **From:** LCARdS and Duotronic for both. R for the title.
+- **Standing:** Adopted. The side was a [settled conflict](#settled-conflicts).
+
 ## Where the sources disagree
 
 Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Which side text sits on | LCARdS and Duotronic put the title at the top right and right-align the text in blocks. R's titles are on the right by default. Web and ESP32 put the title at the left of the upper bar. ESP32 centers button text, and Web right-aligns or centers it |
 | Text that does not fit | LCARdS shrinks it to 60% of its size, wraps it to two lines, then cuts it with an ellipsis. Duotronic's draft never shrinks it: it drops a word, abbreviates, then cuts it |
 | Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open |
 | Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. LCARdS's example uses 60%. Web's title is a little under half |
@@ -112,3 +120,9 @@ Each of these is open until the maintainer chooses.
 
 A title that interrupts a bar, with black on either side of it, is a different case from text
 drawn on a bar. LCARdS and Duotronic both give it about the full height of the bar.
+
+## Settled conflicts
+
+| Topic | Positions | Choice |
+|---|---|---|
+| Which side text sits on | LCARdS and Duotronic put the title at the top right and right-align the text in blocks. R's titles are on the right by default. Web and ESP32 put the title at the left of the upper bar. ESP32 centers button text, and Web right-aligns or centers it | The right (T7) |
