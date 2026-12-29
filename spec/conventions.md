@@ -78,6 +78,7 @@ A proposed rule becomes adopted when the maintainer confirms it.
 | C | [Color](color.md): roles, states, contrast and alerts |
 | M | [Motion](motion.md): what may move, how fast and how far |
 | B | [Components](components/README.md): rules shared by every control |
+| Y | [Layouts](layouts/README.md): rules shared by every layout |
 
 A new chapter adds its letter here.
 

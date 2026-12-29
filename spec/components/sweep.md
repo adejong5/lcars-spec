@@ -16,7 +16,7 @@ Frames a large area with one continuous band. It is made of bars joined by one o
 
 **Avoid**
 
-- Closing the frame on all four sides. A closed frame is rare, and reads as a box.
+- Closing the frame on all four sides. A closed frame reads as a box, and belongs only to the tiles of a [tile wall](../layouts/tile-wall.md).
 - Content that touches the inner curve. See [S2](../spacing.md#s2-content-clears-the-inner-curve).
 
 **From:** LCARdS for the display sweep, the facing sweeps and the sizes. R for the S sweep.

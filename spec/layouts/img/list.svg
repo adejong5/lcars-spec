@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="Rows of text under a split header, with a row of controls below">
+  <rect width="640" height="384" fill="#000"/>
+  <path transform="translate(8 84) scale(1 -1)" d="M0 76V32A32 32 0 0 1 32 0H140V10H80A16 16 0 0 0 64 26V76Z" fill="#FFCC66"/>
+  <rect x="152" y="74" width="236" height="10" fill="#FF9966"/>
+  <rect x="392" y="74" width="68" height="10" fill="#FF9900"/>
+  <rect x="464" y="74" width="168" height="10" fill="#CC99CC"/>
+  <path transform="translate(8 88) scale(1 1)" d="M0 52V32A32 32 0 0 1 32 0H140V10H80A16 16 0 0 0 64 26V52Z" fill="#CC99CC"/>
+  <rect x="152" y="88" width="92" height="10" fill="#9999CC"/>
+  <rect x="248" y="88" width="384" height="10" fill="#FF9966"/>
+  <rect x="8" y="144" width="64" height="26" fill="#FF9966"/>
+  <rect x="8" y="174" width="64" height="40" fill="#CC99CC"/>
+  <rect x="8" y="218" width="64" height="18" fill="#FF9900"/>
+  <rect x="8" y="240" width="64" height="30" fill="#9999CC"/>
+  <rect x="8" y="274" width="64" height="26" fill="#FFCC66"/>
+  <rect x="8" y="304" width="64" height="40" fill="#FF9966"/>
+  <rect x="8" y="348" width="64" height="28" fill="#CC99CC"/>
+  <text x="632" y="40" font-size="30" fill="#FF9900" text-anchor="end">BANNER</text>
+  <rect x="93" y="9" width="258" height="56" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="222.0" y="42.0" font-size="14" fill="#fff" text-anchor="middle">SUMMARY READINGS</text>
+  <text x="100" y="128" font-size="15" fill="#FF9966" text-anchor="start">NAME</text>
+  <text x="270" y="128" font-size="15" fill="#FF9966" text-anchor="start">POST</text>
+  <text x="390" y="128" font-size="15" fill="#FF9966" text-anchor="start">STATUS</text>
+  <text x="100" y="149" font-size="15" fill="#FFCC66" text-anchor="start">T'LANA</text>
+  <text x="270" y="149" font-size="15" fill="#FFCC66" text-anchor="start">HELM</text>
+  <text x="390" y="149" font-size="15" fill="#FFCC66" text-anchor="start">ON DUTY</text>
+  <text x="100" y="170" font-size="15" fill="#FFCC66" text-anchor="start">OKORO</text>
+  <text x="270" y="170" font-size="15" fill="#FFCC66" text-anchor="start">OPS</text>
+  <text x="390" y="170" font-size="15" fill="#FFCC66" text-anchor="start">ON DUTY</text>
+  <text x="100" y="191" font-size="15" fill="#FFCC66" text-anchor="start">BRANDT</text>
+  <text x="270" y="191" font-size="15" fill="#FFCC66" text-anchor="start">SCIENCE</text>
+  <text x="390" y="191" font-size="15" fill="#FFCC66" text-anchor="start">ON DUTY</text>
+  <text x="100" y="212" font-size="15" fill="#CC99CC" text-anchor="start">VESS</text>
+  <text x="270" y="212" font-size="15" fill="#CC99CC" text-anchor="start">MEDICAL</text>
+  <text x="390" y="212" font-size="15" fill="#CC99CC" text-anchor="start">OFF DUTY</text>
+  <text x="100" y="233" font-size="15" fill="#CC99CC" text-anchor="start">IDOWU</text>
+  <text x="270" y="233" font-size="15" fill="#CC99CC" text-anchor="start">SECURITY</text>
+  <text x="390" y="233" font-size="15" fill="#CC99CC" text-anchor="start">OFF DUTY</text>
+  <text x="100" y="254" font-size="15" fill="#CC99CC" text-anchor="start">MARLOW</text>
+  <text x="270" y="254" font-size="15" fill="#CC99CC" text-anchor="start">ENGINEERING</text>
+  <text x="390" y="254" font-size="15" fill="#CC99CC" text-anchor="start">OFF DUTY</text>
+  <text x="100" y="275" font-size="15" fill="#CC99CC" text-anchor="start">SOREN</text>
+  <text x="270" y="275" font-size="15" fill="#CC99CC" text-anchor="start">TACTICAL</text>
+  <text x="390" y="275" font-size="15" fill="#CC99CC" text-anchor="start">OFF DUTY</text>
+  <rect x="501" y="111" width="130" height="178" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="566.0" y="205.0" font-size="14" fill="#fff" text-anchor="middle">COUNTS</text>
+  <rect x="92.0" y="308.0" width="104.8" height="32.0" rx="16" fill="#FF9966"/>
+  <rect x="200.8" y="308.0" width="104.8" height="32.0" rx="16" fill="#CC99CC"/>
+  <rect x="309.6" y="308.0" width="104.8" height="32.0" rx="16" fill="#CC99CC"/>
+  <rect x="418.4" y="308.0" width="104.8" height="32.0" rx="16" fill="#9999CC"/>
+  <rect x="527.2" y="308.0" width="104.8" height="32.0" rx="16" fill="#9999CC"/>
+  <rect x="92.0" y="344.0" width="104.8" height="32.0" rx="16" fill="#FF9966"/>
+  <rect x="200.8" y="344.0" width="104.8" height="32.0" rx="16" fill="#CC99CC"/>
+  <rect x="309.6" y="344.0" width="104.8" height="32.0" rx="16" fill="#CC99CC"/>
+  <rect x="418.4" y="344.0" width="104.8" height="32.0" rx="16" fill="#9999CC"/>
+  <rect x="527.2" y="344.0" width="104.8" height="32.0" rx="16" fill="#9999CC"/>
+</svg>

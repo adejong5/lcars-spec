@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" font-family="Antonio, 'Arial Narrow', sans-serif" role="img" aria-label="The standard layout: a sidebar at the left, two bars across the top, the banner above them and the content below">
+  <rect width="640" height="384" fill="#000"/>
+  <path transform="translate(8 84) scale(1 -1)" d="M0 76V32A32 32 0 0 1 32 0H140V10H80A16 16 0 0 0 64 26V76Z" fill="#FFCC66"/>
+  <rect x="152" y="74" width="236" height="10" fill="#FF9966"/>
+  <rect x="392" y="74" width="68" height="10" fill="#FF9900"/>
+  <rect x="464" y="74" width="168" height="10" fill="#CC99CC"/>
+  <path transform="translate(8 88) scale(1 1)" d="M0 52V32A32 32 0 0 1 32 0H140V10H80A16 16 0 0 0 64 26V52Z" fill="#CC99CC"/>
+  <rect x="152" y="88" width="92" height="10" fill="#9999CC"/>
+  <rect x="248" y="88" width="384" height="10" fill="#FF9966"/>
+  <rect x="8" y="144" width="64" height="26" fill="#FF9966"/>
+  <rect x="8" y="174" width="64" height="40" fill="#CC99CC"/>
+  <rect x="8" y="218" width="64" height="18" fill="#FF9900"/>
+  <rect x="8" y="240" width="64" height="30" fill="#9999CC"/>
+  <rect x="8" y="274" width="64" height="26" fill="#FFCC66"/>
+  <rect x="8" y="304" width="64" height="26" fill="#FF9966"/>
+  <path transform="translate(8 376) scale(1 -1)" d="M0 42V32A32 32 0 0 1 32 0H140V10H80A16 16 0 0 0 64 26V42Z" fill="#FFCC66"/>
+  <rect x="152" y="366" width="140" height="10" fill="#CC99CC"/>
+  <rect x="296" y="366" width="212" height="10" fill="#FF9966"/>
+  <rect x="512" y="366" width="120" height="10" fill="#9999CC"/>
+  <text x="632" y="40" font-size="30" fill="#FF9900" text-anchor="end">BANNER</text>
+  <rect x="424.0" y="48.0" width="66.7" height="20.0" rx="10" fill="#CC99CC"/>
+  <rect x="494.7" y="48.0" width="66.7" height="20.0" rx="10" fill="#CC99CC"/>
+  <rect x="565.3" y="48.0" width="66.7" height="20.0" rx="10" fill="#9999CC"/>
+  <text x="416" y="63" font-size="13" fill="#fff" text-anchor="end">QUICK CONTROLS</text>
+  <rect x="89" y="109" width="266" height="118" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="222.0" y="173.0" font-size="14" fill="#fff" text-anchor="middle">READOUTS</text>
+  <rect x="89" y="233" width="266" height="124" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="222.0" y="300.0" font-size="14" fill="#fff" text-anchor="middle">READOUTS</text>
+  <rect x="361" y="109" width="270" height="248" fill="none" stroke="#7777AA" stroke-width="1.5" stroke-dasharray="6 5"/><text x="496.0" y="238.0" font-size="14" fill="#fff" text-anchor="middle">CONTROLS, IN A BEZEL</text>
+  <text x="66" y="240" font-size="1" fill="#fff" text-anchor="start"></text>
+</svg>
