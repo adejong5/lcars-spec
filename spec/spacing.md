@@ -21,6 +21,8 @@ narrow one. The space around text and between lines of content is not a gap in t
 - **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md), with a wide gap of about twice the narrow one.
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md), with three times or more.
   [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), with about four times.
+- **Differs in:** [`tng-descent-p2`](../library/stills/tng-descent-p2.md), whose gaps between columns are only about 1.3 times those
+  between rows.
 
 ### S2. Content clears the inner curve
 
