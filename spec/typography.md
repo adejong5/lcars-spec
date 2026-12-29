@@ -107,13 +107,31 @@ right-aligned.
 - **From:** LCARdS and Duotronic for both. R for the title.
 - **Standing:** Adopted. The side was a [settled conflict](#settled-conflicts).
 
+### T8. Long labels are shortened, never shrunk
+
+A name or label too wide for its space must keep its text size. It should be shortened in this
+order, stopping at the first form that fits:
+
+| Step | Rule | Result |
+|---|---|---|
+| 0 | The full text | BEDROOM LIGHT |
+| 1 | Drop the word that says what kind of thing it is | BEDROOM |
+| 2 | Abbreviate the words that remain | BDRM |
+| 3 | Cut it, and end it with an ellipsis | BD… |
+
+A short form chosen by the screen's designer comes before steps 1 and 2.
+
+- **Why:** labels of one size keep a row of blocks even, and stay readable from the same
+  distance. The kind of thing can go first because its component and color often show it.
+- **From:** Duotronic's draft.
+- **Standing:** Adopted. Shortening or shrinking was a [settled conflict](#settled-conflicts).
+
 ## Where the sources disagree
 
 Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| Text that does not fit | LCARdS shrinks it to 60% of its size, wraps it to two lines, then cuts it with an ellipsis. Duotronic's draft never shrinks it: it drops a word, abbreviates, then cuts it |
 | Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open |
 | Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. LCARdS's example uses 60%. Web's title is a little under half |
 | How many sizes | LCARdS uses three or four on a screen, with nothing between large and small. ESP32 has a scale of seven |
@@ -126,3 +144,4 @@ drawn on a bar. LCARdS and Duotronic both give it about the full height of the b
 | Topic | Positions | Choice |
 |---|---|---|
 | Which side text sits on | LCARdS and Duotronic put the title at the top right and right-align the text in blocks. R's titles are on the right by default. Web and ESP32 put the title at the left of the upper bar. ESP32 centers button text, and Web right-aligns or centers it | The right (T7) |
+| Text that does not fit | LCARdS shrinks it to 60% of its size, wraps it to two lines, then cuts it with an ellipsis. Duotronic's draft never shrinks it: it drops a word, abbreviates, then cuts it | Shorten it, never shrink it (T8) |
