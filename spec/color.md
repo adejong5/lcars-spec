@@ -127,12 +127,13 @@ need white text and must not be used for text on black:
 
 During an alert, the frame, the second frame colors, the accent and the data colors should all
 move to the alert's color family. They should stay different shades, so that the parts can still
-be told apart. Text must still meet [C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
+be told apart. Level colors shift too, so a gauge depends on [C7](#c7-color-is-never-the-only-sign)
+during an alert. Text must still meet [C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
 
 - **Why:** the alert has to be seen from anywhere in the room, whichever part of the screen is in
   view.
 - **From:** LCARdS, whose method Duotronic uses. ESP32's red alert theme. HA-LCARS's alert themes.
-- **Standing:** Open. See [below](#where-the-sources-disagree).
+- **Standing:** Adopted. How much changes was a [settled conflict](#settled-conflicts).
 
 ## Roles in each theme
 
@@ -169,7 +170,6 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest |
 | Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red |
 | Graded gauges | Duotronic's pill gauge blends its fill from cool to alert. Web forbids gradients everywhere |
 
@@ -180,3 +180,4 @@ The maintainer's choices, with the positions that were considered.
 | Topic | Positions | Choice |
 |---|---|---|
 | What a color family means | ESP32 fixes it by job: warm for the frame, blue for data, purple for the accent. Web fixes it by department, such as gold for command and blue for science. LCARdS, HA-LCARS and Duotronic let each theme choose | Each theme chooses (C3) |
+| What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest | Every color shifts (C9) |
