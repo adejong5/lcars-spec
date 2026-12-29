@@ -94,6 +94,7 @@ credited where they are used, and each is described in [`existing-specs/`](exist
 | [lcars for R](https://github.com/leonawicz/lcars) | leonawicz | MIT | Principles, geometry, typography, components |
 | [LCARS CSS framework](https://github.com/joernweissenborn/lcars) | joernweissenborn | MIT | Geometry, spacing, motion, components |
 | [trekcolors](https://github.com/leonawicz/trekcolors) | leonawicz | MIT | Theme colors |
+| [Antonio](https://github.com/googlefonts/antonioFont) | The Antonio Project Authors | [SIL Open Font License 1.1](skills/lcars-design/assets/antonio-OFL.txt) | The typeface in the drawings |
 | [TheLCARS.com](https://www.thelcars.com/colors.php) | Jim Robertus | [TheLCARS.com's own license](https://www.thelcars.com/license/), non-commercial. See [TheLCARS.com's template](#thelcarscoms-template) | Theme colors |
 
 If the rulebook's author chooses different terms, or declines, the material drawn from it
@@ -112,7 +113,8 @@ intended for personal and recreational use only.
 
 ## License
 
-lcars-spec is [MIT licensed](LICENSE), apart from the images below.
+lcars-spec is [MIT licensed](LICENSE), apart from the images below and the typeface Antonio, which has
+[its own license](skills/lcars-design/assets/antonio-OFL.txt).
 
 ### Images from the shows
 

@@ -239,7 +239,8 @@ class Drawing:
         tag = node.tag.split("}")[-1]
         if tag in ("linearGradient", "radialGradient", "filter", "pattern"):
             self.effects.add(tag)
-        if tag == "style" or node.get("class") or tag in ("use", "image", "foreignObject", "switch"):
+        fonts_only = tag == "style" and not re.sub(r"/\*.*?\*/|@font-face\s*\{[^}]*\}", "", node.text or "", flags=re.S).strip()
+        if tag == "style" and not fonts_only or node.get("class") or tag in ("use", "image", "foreignObject", "switch"):
             self.unread.add("class" if node.get("class") else tag)
         if tag in SKIP:
             for child in node:
