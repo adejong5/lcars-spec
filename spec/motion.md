@@ -23,15 +23,15 @@ line.
 
 ### M2. A blink stays readable while dim
 
-A blink should dim to between 15% and 40%, not to nothing. A blinking light may instead switch
+A blink should run at 0.4 to 1 Hz, and dim to between 15% and 40%, not to nothing. A blinking light may instead switch
 between two colors, or between a filled shape and its outline. It may fade or switch hard, but one
 screen must use only one of the two.
 
 - **Why:** a part that vanishes cannot be read for half the time, and looks missing.
 - **From:** Web for 15% and for two colors. LCARdS for 30%. CSS for 40%. ESP32 for the outline.
-- **Standing:** Proposed. Duotronic's own class goes to nothing. The choice between a fade
-  and a hard switch is adopted, and was a [settled conflict](#settled-conflicts). How fast a blink
-  is stays [open](#where-the-sources-disagree).
+- **Standing:** Proposed. Duotronic's own class goes to nothing. The rate, and the choice
+  between a fade and a hard switch, are adopted. Both were [settled
+  conflicts](#settled-conflicts).
 
 ### M3. A strobe is fast, and small
 
@@ -45,12 +45,14 @@ only on small parts, within the limit in [M5](#m5-fast-flashing-has-a-size-limit
 
 ### M4. A pulse gets brighter
 
-A pulse should rise to about 135 to 140% of normal brightness and return. It may also grow, by no
+A pulse should run at 0.4 to 1 Hz, rising to about 135 to 140% of normal brightness and
+returning. It may also grow, by no
 more than 15%.
 
 - **Why:** getting brighter sets it apart from a blink, which gets dimmer.
 - **From:** LCARdS for 140% and the growth, which Duotronic follows for its items. Web for 135%.
-- **Standing:** Adopted. The vocabulary already settled the direction. Duotronic's own class dims
+- **Standing:** Adopted. The vocabulary settled the direction, and the rate was a
+  [settled conflict](#settled-conflicts). Duotronic's own class dims
   to 55%, and differs from this specification there.
 
 ### M5. Fast flashing has a size limit
@@ -167,7 +169,6 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| How fast a blink or pulse is | The vocabulary says around 0.5 to 1 Hz. LCARdS's default is a little slower, at 0.42 Hz. Duotronic's slow class is 0.29 Hz. Web's fast one is 2 Hz |
 | Easing | Web moves everything at a constant speed and forbids easing. ESP32 slows its bars as they arrive. LCARdS and Duotronic ease their pulse |
 | A pressed control | Web turns it bright. Duotronic darkens it to 80 to 85% |
 | The frame in an alert | Web pulses the whole frame at 1 Hz. LCARdS changes the colors and lets the alert symbol move. Duotronic also moves only the symbol |
@@ -180,3 +181,4 @@ The maintainer's choices, with the positions that were considered.
 | Topic | Positions | Choice |
 |---|---|---|
 | How a blink changes | LCARdS and CSS fade between bright and dim, and Duotronic's items follow LCARdS. Web and ESP32 switch hard, as does Duotronic's own class. Web forbids fades | Either, but only one on a screen (M2) |
+| How fast a blink or pulse is | The vocabulary first said around 0.5 to 1 Hz. LCARdS's default is a little slower, at 0.42 Hz. Duotronic's slow class is 0.29 Hz. Web's fast one is 2 Hz | 0.4 to 1 Hz (M2, M4) |
