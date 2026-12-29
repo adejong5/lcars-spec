@@ -36,14 +36,23 @@ about 25 to 45. No empty area should be larger than about a tenth of the screen.
   [P5](principles.md) come first: text is not made too small, or a screen given a second job,
   to reach a count.
 
+### K4. There are two looks
+
+This specification has two looks, classic and *Picard*. *The Next Generation*, *Deep Space
+Nine*, *Voyager*, the films and *Lower Decks* are themes of the classic look.
+
+- **Why:** their screens share their shapes and differ mostly in color.
+- **From:** LCARdS for the two looks.
+- **Standing:** Adopted. The number of looks was a [settled conflict](#settled-conflicts).
+
 ## The two profiles
 
-LCARdS describes two broad looks. The words are from its design guide. The sizes come from the
+The words are from LCARdS's design guide, which measured the first three classic productions. The sizes come from the
 example screens in its documentation, which are 1600 pixels wide and most of them 960 tall.
 
 | | Classic | *Picard* |
 |---|---|---|
-| Productions | *The Next Generation*, *Deep Space Nine*, *Voyager* | *Picard*, season 3 |
+| Productions | *The Next Generation*, *Deep Space Nine*, *Voyager*, the films, *Lower Decks* | *Picard*, season 3 |
 | Structure | Thick blocks of color | Thin frames |
 | Colors | Several pastel colors side by side | Mostly black and a few dark, muted tones |
 | Accent color | More, and mixed freely | About a tenth of the screen |
@@ -74,9 +83,14 @@ it orange. The [theme file](../themes/lower-decks.md) has the orange set.
 
 ## Where the sources disagree
 
-Each of these is open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions |
 |---|---|
-| How many looks | LCARdS has two, classic and *Picard*. ESP32 and Web describe one for each production, though mostly by color |
 | Colors on the frame | Web keeps one color family for the frame of a screen. LCARdS mixes several on classic screens |
+
+## Settled conflicts
+
+| Topic | Positions | Choice |
+|---|---|---|
+| How many looks | LCARdS has two, classic and *Picard*. ESP32 and Web describe one for each production, though mostly by color | Two, classic and *Picard* (K4) |
