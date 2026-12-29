@@ -29,7 +29,7 @@ Both of an elbow's curves must be circular, not elliptical.
 
 - **Why:** the corner then sweeps through the vertical part and does not read as a rounded box.
 - **From:** LCARdS and CSS for half. Web for just under half, across the width of its elliptical curve. Duotronic for up to two thirds.
-- **Standing:** Proposed, as a range that covers the four. The shape of the curve was a
+- **Standing:** Adopted, as a range that covers the four. The shape of the curve was a
   [settled conflict](#settled-conflicts).
 
 ### G3. The inner curve is about half the outer curve
