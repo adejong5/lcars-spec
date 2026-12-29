@@ -146,5 +146,4 @@ the difference:
 
 ## Standing
 
-The levels, and the way to state them, are this specification's own. They are **proposed** until the
-maintainer confirms them.
+The levels, and the way to state them, are this specification's own. They are **adopted**.
