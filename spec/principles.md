@@ -107,7 +107,7 @@ reading.
 - **Why:** the original panels were evenly lit film.
 - **From:** Duotronic, ESP32, Web. The gauge is Duotronic's pill gauge.
 - **Standing:** Adopted for frame parts and controls. The exception for a gauge is
-  [open](#where-the-sources-disagree). ESP32's guide asks for flat color, but its own engine
+  [open](color.md#where-the-sources-disagree). ESP32's guide asks for flat color, but its own engine
   shades each elbow slightly from corner to corner.
 
 ### L5. Free ends are round, joined ends are square
@@ -153,11 +153,10 @@ the remaining space.
 
 ## Where the sources disagree
 
-Each of these is open until the maintainer chooses.
+This is open until the maintainer chooses.
 
 | Topic | Positions | Affects |
 |---|---|---|
-| Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
 
 Conflicts over sizes are in [Geometry](geometry.md#where-the-sources-disagree) and

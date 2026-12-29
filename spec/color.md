@@ -1,0 +1,175 @@
+# Color
+
+Which color does which job, how state and alerts are shown, and which colors text can be read in.
+The values themselves are in [`themes/`](../themes/README.md). The words palette, role, theme,
+level colors and state colors are defined in the [vocabulary](vocabulary.md#color). How to read a
+rule is in [Conventions](conventions.md).
+
+Three rules elsewhere come first. The background is black ([L1](principles.md#l1-the-background-is-black)),
+every color comes from the theme's palette ([L7](principles.md#l7-colors-come-from-one-named-palette)),
+and color is given by role ([P3](principles.md#p3-color-is-assigned-by-role)).
+
+## Roles
+
+### C1. A theme fills these roles
+
+A theme must give a color to each role below.
+
+| Role | Used for |
+|---|---|
+| **Frame** | The elbows and the bars that leave them |
+| **Second frame colors** | Sidebar blocks, bar segments and bezels. One to four colors |
+| **Accent** | What is on, selected or in need of attention |
+| **Data** | Readings, gauges, traces and the lines of a schematic |
+| **Text** | Words and numbers on black |
+| **On, off, unavailable** | The state of a control or an indicator |
+| **Cool, warm, alert** | The levels of a graded value |
+| **Alert** | The whole screen during an alert |
+
+- **Why:** a part that asks for a role, not a color, still works when the theme changes.
+- **From:** LCARdS, HA-LCARS, ESP32 and Duotronic. Each has these roles under its own names.
+- **Standing:** Proposed, as a combination of the four.
+
+### C2. The accent is rare
+
+The accent should mark only what is on, selected or in need of attention. On a *Picard* screen it
+should cover about a tenth of the area. A classic screen may carry more.
+
+- **Why:** the accent stands out because the rest does not use it.
+- **From:** LCARdS. Duotronic and HA-LCARS also give it to what is on or selected.
+- **Standing:** Adopted.
+
+### C3. Data stands apart from the frame
+
+Readings should be in a color of a different family from the frame. With a warm frame they should
+be blue.
+
+- **Why:** the eye can then separate what is measured from what holds it.
+- **From:** ESP32 and Web for blue data on a warm frame. LCARdS, which picks data colors to read
+  against the frame.
+- **Standing:** Proposed for frames that are not warm. Whether each family has a fixed meaning is
+  [open](#where-the-sources-disagree).
+
+## State and level
+
+### C4. On, off and unavailable look different
+
+A thing that is on should take the accent. One that is off should take a dimmer color of the
+frame. One that is unavailable should be darker still, and must not look the same as off.
+
+- **Why:** a sensor that has failed is not a sensor that reads off.
+- **From:** Duotronic and LCARdS.
+- **Standing:** Adopted.
+
+### C5. Parts that show a state take its color
+
+A part tied to a real state must take that state's color, by the same rule on every screen. Other
+parts may mix the second frame colors freely.
+
+- **Why:** most of the classic look comes from mixed colors. They are safe where they mean
+  nothing, and misleading where they seem to.
+- **From:** LCARdS.
+- **Standing:** Adopted. LCARdS recommends it and allows other choices, so the *must* is this
+  specification's own.
+
+### C6. Levels run from cool to warm to alert
+
+A graded value should go from a cool color when low or normal, through a warm one, to the alert
+color. Each theme may choose its own three.
+
+- **Why:** the order carries the meaning. A reader who knows one gauge can read them all.
+- **From:** Duotronic for the order. ESP32 marks good, warning and error the same way, with blue,
+  gold and red.
+- **Standing:** Adopted. Duotronic's guide says its level colors are the same in every theme, but
+  three of its own themes change them.
+
+### C7. Color is never the only sign
+
+A state or a level must also be shown by a word, a number, a shape or a place. Gold beside
+red-orange and pale blue beside lilac are the pairs most easily confused.
+
+- **Why:** many people cannot tell some of these colors apart, and a screen may be seen in poor
+  light.
+- **From:** Web.
+- **Standing:** Adopted.
+
+## Text and contrast
+
+### C8. Text has a contrast of at least 4.5 to 1
+
+Text must have a contrast of at least 4.5:1 with what is behind it. On a color, use black or
+white, whichever is higher. One of the two always passes.
+
+- **Why:** a label that blends into its block cannot be read across a room.
+- **From:** Duotronic for the limit and for choosing between black and white. The limit is also
+  [WCAG 2.2's](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
+- **Standing:** Adopted. ESP32 puts white on its red alert bars, at 3.8:1 on the brighter of its
+  two reds. Black gives 5.5:1 there.
+
+The theme files give each color's contrast with black. One number serves both ways round, for
+black text on the color and for text in that color on black. These colors fall short, so they
+need white text and must not be used for text on black:
+
+| Theme | Colors that need white text |
+|---|---|
+| TNG 2357 | `eggplant`, `mariner`, `bahama-blue` |
+| TNG 2375 | `indigo`, `cosmic`, `medium-carmine` |
+| TNG 2379 | `dodger-soft`, `near-blue`, `navy-blue`, `rust`, `tamarillo` |
+| Classic | `brown` (TheLCARS.com), `dirty-mauve` (TheLCARS.com), `gray` (Duotronic), `red` (Duotronic) |
+| Nemesis Blue | `cardinal`, `evening`, `galaxy-gray`, `leather`, `midnight`, `red-brown` |
+| Lower Decks PADD | `night-cloud`, `night-rain` |
+| Picard | `dark-blue`, `dark-gray`, `medium-dark-blue`, `medium-dark-gray` |
+| Voyager | `rust`, `smoke` |
+
+## Alerts
+
+### C9. An alert recolors the whole theme
+
+During an alert, the frame, the second frame colors, the accent and the data colors should all
+move to the alert's color family. They should stay different shades, so that the parts can still
+be told apart. Text must still meet [C8](#c8-text-has-a-contrast-of-at-least-45-to-1).
+
+- **Why:** the alert has to be seen from anywhere in the room, whichever part of the screen is in
+  view.
+- **From:** LCARdS, whose method Duotronic uses. ESP32's red alert theme. HA-LCARS's alert themes.
+- **Standing:** Open. See [below](#where-the-sources-disagree).
+
+## Roles in each theme
+
+The names are those in each theme's file. Colors are listed from most used to least.
+
+| Theme | Frame | Second frame colors | Accent | Data | Text | From |
+|---|---|---|---|---|---|---|
+| [TNG 2357](../themes/tng-2357.md) | `golden-tanoi` | `tanoi`, `neon-carrot`, `lilac` | `pale-canary` | `anakiwa` | `neon-carrot` | This specification |
+| [TNG 2369](../themes/tng-2369.md) | `golden-tanoi` | `orange-peel`, `lilac`, `hopbush` | `atomic-tangerine` | `melrose` | `atomic-tangerine` | Web, except the data color |
+| [TNG 2375](../themes/tng-2375.md) | `sandy-brown` | `bourbon`, `lavender-purple`, `medium-carmine` | `red-damask` | `danub` | `sandy-brown` | This specification |
+| [TNG 2379](../themes/tng-2379.md) | `dodger-pale` | `dodger-soft`, `rust` | `husk` | `periwinkle` | `periwinkle` | This specification |
+| [Classic](../themes/classic.md#duotronic-lcars) | `bluey`, `red` | `butterscotch`, `orange`, `african-violet` | `gold` | `ice` | `african-violet` | Duotronic |
+| [Nemesis Blue](../themes/nemesis-blue.md) | `evening` | `cool`, `honey`, `galaxy-gray` | `tangerine` | `cool` | `cool` | Duotronic |
+| [Lower Decks](../themes/lower-decks.md) | `october-sunset` | `orange`, `harvestgold`, `honey` | `harvestgold` | `butter` | `daybreak` | Duotronic |
+| [Lower Decks PADD](../themes/lower-decks-padd.md) | `alpha-blue` | `beta-blue`, `night-rain`, `arctic-ice` | `radioactive` | `arctic-ice` | `beta-blue` | Duotronic, to the nearest name |
+| [Picard](../themes/picard.md) | `light-gray` | `primary-gray`, `medium-dark-gray`, `dark-gray` | `orange-red` | `blue` | `light-gray` | HA-LCARS and LCARdS, to the nearest name |
+| [Voyager](../themes/voyager.md) | `science-blue` | `sky`, `silver`, `command-gold` | `autumn-leaves` | `frost` | `sky` | This specification |
+
+Rows from this specification are proposed. No application assigns those colors, so they follow the
+rules above and each production's colors in [Looks](looks.md#color-by-production). In Classic, the
+upper elbow is `bluey` and the lower one `red`. Nemesis Blue, Lower Decks and the PADD theme do not
+follow [C3](#c3-data-stands-apart-from-the-frame): their data stays in the frame's family, and is
+set apart by lightness.
+
+## Where the values come from
+
+The four TNG themes come from trekcolors, which is MIT licensed. The others come from TheLCARS.com,
+apart from Duotronic's own table in Classic. No independent source was found for those: HA-LCARS,
+ESP32 and Web all credit the same page. The values stay, with their credit.
+
+## Where the sources disagree
+
+Each of these is open until the maintainer chooses.
+
+| Topic | Positions |
+|---|---|
+| What a color family means | ESP32 fixes it by job: warm for the frame, blue for data, purple for the accent. Web fixes it by department, such as gold for command and blue for science. LCARdS, HA-LCARS and Duotronic let each theme choose |
+| What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest |
+| Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red |
+| Graded gauges | Duotronic's pill gauge blends its fill from cool to alert. Web forbids gradients everywhere |
