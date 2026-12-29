@@ -41,16 +41,18 @@ any project ship it. Tungsten may be used by those who have it.
 
 ## Size
 
-### T3. Text in a block is about half its height
+### T3. Text is sized to its block or button
 
-One line of text in a block or button should have a cap height of about half the height of the
-block. Two lines should each have about 40%, with the rest split into equal gaps above, between
-and below them.
+| Part | Cap height of each line |
+|---|---|
+| A small block, one line, such as a code in a column of blocks | About half the block's height |
+| A full-size button, one line or two | About a quarter of the button's height |
 
-- **Why:** text sized to its block fills it without crowding it, at any size of screen.
-- **From:** LCARdS for one line, measured from its reference screens. Duotronic's draft for two.
-- **Standing:** Proposed, as a combination of the two. Duotronic's own buttons are smaller today,
-  at about 24%.
+- **Why:** a small block needs most of its height for one line to be readable. A button has room
+  for a name and a label, and at this size longer names fit.
+- **From:** LCARdS for both. Its guide measures blocks of about 64 by 24 pixels, and its standard
+  button is 56 pixels tall with 16-pixel text. Duotronic for the button, at 24%.
+- **Standing:** Adopted. Button text was a [settled conflict](#settled-conflicts).
 
 ### T4. A screen has one large title
 
@@ -167,3 +169,4 @@ Each of these is open until the maintainer chooses.
 | Text that does not fit | LCARdS shrinks it to 60% of its size, wraps it to two lines, then cuts it with an ellipsis. Duotronic's draft never shrinks it: it drops a word, abbreviates, then cuts it | Shorten it, never shrink it (T8) |
 | Units | ESP32 puts all text in capitals, which turns mW into MW. Duotronic's draft leaves the question open | They keep their written case (T9) |
 | Text on a bar | Duotronic's draft uses a cap height of 80% of the bar. An example in LCARdS's documentation uses 60%, for a small label. Web's title is a little under half | About 80% (T10) |
+| Button text | LCARdS and Duotronic use about a quarter of the button's height. Duotronic's draft raises it to 40% for each of two lines | About a quarter (T3) |
