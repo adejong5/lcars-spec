@@ -20,8 +20,9 @@ such as filler blocks and code numbers, may be used within that limit.
 - **Why:** a viewer has to know what can be touched before touching it. A button that does
   nothing misleads.
 - **From:** Duotronic. LCARdS and Duotronic both use decorative parts.
-- **Standing:** Adopted. Decoration was a [settled conflict](#settled-conflicts). Duotronic also shows sensor states in pills, so shape
-  alone does not tell the two apart. What does is left to the components chapters.
+- **Standing:** Adopted. Decoration was a [settled conflict](#settled-conflicts). Duotronic also
+  shows sensor states in pills, so shape alone does not tell the two apart. What does is left to
+  the components chapters.
 
 ### P2. A screen can be read from where it is used
 
@@ -81,12 +82,12 @@ The background must be pure black, and content must sit on black, not on colored
 ### L2. Elbows make the frame
 
 A screen must be framed by at least one elbow, where a horizontal bar turns 90° into a
-vertical one with a curved outer and inner corner.
+vertical one with a curved outer and inner corner. This includes handheld screens, where the
+frame may be narrower.
 
 - **Why:** the elbow is the signature shape of the style.
 - **From:** LCARdS, Duotronic, ESP32, Web.
-- **Standing:** Adopted, except on [handheld screens](#where-the-sources-disagree), where it is
-  open.
+- **Standing:** Adopted. Handheld screens were a [settled conflict](#settled-conflicts).
 
 ### L3. Black gaps part the pieces
 
@@ -155,7 +156,6 @@ Each of these is open until the maintainer chooses.
 
 | Topic | Positions | Affects |
 |---|---|---|
-| Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | L2 |
 | Graded gauges | Duotronic's pill gauge grades its fill from cool to alert. Web forbids gradients everywhere | L4 |
 | Long text | ESP32 and Web put all text in capitals. R allows mixed case where it reads better | L6 |
 | Symmetry | ESP32 says a screen is never symmetrical. LCARdS has screens with matching halves and facing sweeps | The layouts chapters |
@@ -171,3 +171,4 @@ The maintainer's choices, with the positions that were considered.
 | Topic | Positions | Choice |
 |---|---|---|
 | Decoration | Web removes anything without a function. LCARdS fills spare areas with structure and code numbers, with at most one decorative cascade. Duotronic allows filler blocks and filler numbers | Allowed, as long as it never looks like a control (P1) |
+| Handheld screens | Web's handheld layout has no elbow. Duotronic's keeps the frame and narrows it | The elbow stays (L2) |
