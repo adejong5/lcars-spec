@@ -8,8 +8,17 @@
 that could not be judged. Name a check by any rule id in its row of references/spec/conformance.md. Every
 check that is not named counts as passed, so go through the whole list first.
 
-It writes lcars-plaque.svg and lcars-meter.svg, and prints the lines to paste into a readme. It needs
-Python 3 and nothing else. https://github.com/adejong5/lcars-spec/tree/main/badge explains the badges.
+It writes lcars-plaque.svg and lcars-meter.svg, and prints the lines to paste into a readme.
+
+    python3 badge.py --tests tests.json --out-dir results
+
+This puts several tests in one badge, lcars-summary.svg, with a row for each. The file holds a list:
+
+    [{"name": "Bridge", "level": "console", "look": "classic", "theme": "TNG 2369", "fail": ["N2"]}, ...]
+
+A test can also have skip, unchecked and date. Its name is its theme if left out.
+
+It needs Python 3 and nothing else. https://github.com/adejong5/lcars-spec/tree/main/badge explains the badges.
 """
 import argparse, datetime, json, os, re, subprocess, sys
 from html import escape
@@ -19,6 +28,7 @@ REFERENCES = os.path.join(HERE, "..", "references")
 REPOSITORY = "https://github.com/adejong5/lcars-spec"
 DEFAULT = "TNG 2369"  # whose colors a theme that is not in themes/ gets
 UNLIT = "#333344"
+LEVELS, LOOKS = ("look", "console"), ("classic", "picard")
 CAP = 0.859  # Antonio's cap height, as a share of the font size
 WIDTHS = {letter: width / 1000 for width, letters in {
     226: ",", 241: " ", 242: "I", 307: "T", 337: "Z", 339: "L", 340: "-", 365: "F", 369: "E", 389: "X",
@@ -150,53 +160,139 @@ def meter(a):
     return end, height, 14, parts
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--style", choices=("plaque", "meter"), help="draw only this one")
-    p.add_argument("--level", required=True, choices=("look", "console"))
-    p.add_argument("--look", required=True, choices=("classic", "picard"))
-    p.add_argument("--theme", required=True, help="the theme's name, such as \"TNG 2369\". The badge takes its colors")
-    p.add_argument("--skip", nargs="*", default=[], metavar="ID", help="checks that do not apply")
-    p.add_argument("--fail", nargs="*", default=[], metavar="ID", help="checks that do not pass")
-    p.add_argument("--unchecked", nargs="*", default=[], metavar="ID", help="checks that could not be judged. They count as not passed")
-    p.add_argument("--date", type=datetime.date.fromisoformat, default=datetime.date.today(),
-                   help="the day it was checked, as 2027-01-31. Today if left out")
-    p.add_argument("--out-dir", default=".", help="the folder to write to. This one if left out")
-    a = p.parse_args()
-    a.skip, a.fail, a.unchecked = [[rule.upper() for rule in rules] for rules in (a.skip, a.fail, a.unchecked)]
+def summary(tests):
+    """Several tests in one screen: a row for each, in the colors of its own theme."""
+    c, edge, side, bar, cap, row = tests[0].colors, 6, 40, 8, 8, 17
+    inner, turn, left = edge + side, edge + side + 22, edge + side + 14
+    names = round(max(measure(t.name, cap) for t in tests) + 16)
+    percents = round(measure("100%", cap) + 10)
+    levels = round(max(measure(t.level, cap) for t in tests) + 16)
+    right = max(left + names + 60 + percents + 2 + levels, left + 200)
+    names = right - left - 60 - percents - 2 - levels
+    width, bottom = right + edge, 54 + len(tests) * (row + 2) + 16
+    height = bottom + edge
+    title = round(right - measure("LCARS spec test", 10) - 5)
+    low, high = min(t.percent for t in tests), max(t.percent for t in tests)
+    first, last = min(t.date for t in tests), max(t.date for t in tests)
+    parts = [
+        f'<path d="M{turn} {edge}V{edge + bar}H{inner + 10}A10 10 0 0 0 {inner} {edge + bar + 10}V38H{edge}V{edge + 20}'
+        f'A20 20 0 0 1 {edge + 20} {edge}Z" fill="{c.upper}"/>',
+        rect(edge, 40, side, 12, c.second),
+        rect(edge, 54, side, bottom - 34 - 54, c.third),
+        f'<path d="M{turn} {bottom}V{bottom - bar}H{inner + 10}A10 10 0 0 1 {inner} {bottom - bar - 10}V{bottom - 32}H{edge}'
+        f'V{bottom - 20}A20 20 0 0 0 {edge + 20} {bottom}Z" fill="{c.lower}"/>',
+        rect(turn + 2, edge, title - turn - 2, bar, c.second),
+        text("LCARS spec test", right, edge + 5, 10, c.text),
+        rect(turn + 2, bottom - bar, 40, bar, c.third),
+        cap_right(turn + 44, bottom - bar, right, bar, c.second),
+        text(f"{len(tests)} tests", left, 32, 7.5, c.text, "start"),
+        text(f"{first}" if first == last else f"{first} to {last}", left, 44, 7.5, c.data, "start"),
+        text(f"{low}%" if low == high else f"{low}–{high}%", round(right - measure("Match", 7.5) - 6), 37.5, 20, c.data),
+        text("Match", right, 43.75, 7.5, c.text),
+    ]
+    for i, t in enumerate(tests):
+        y, c, r = 54 + i * (row + 2), t.colors, row / 2
+        middle, x = y + r, left + names
+        parts += [f'<path d="M{x} {y}V{y + row}H{left + r:g}A{r:g} {r:g} 0 0 1 {left + r:g} {y}Z" fill="{c.upper}"/>',
+                  text(t.name, x - 6, middle, cap, ink(c.upper))]
+        for step in range(10):
+            parts.append(rect(x + 3 + step * 5.5, y + 2, 4, row - 4, c.data if step < t.percent // 10 else UNLIT))
+        x += 60
+        parts += [rect(x, y, percents, row, c.data), text(f"{t.percent}%", x + percents - 5, middle, cap, ink(c.data)),
+                  cap_right(x + percents + 2, y, right, row, c.third), text(t.level, right - 9, middle, cap, ink(c.third))]
+    return width, height, 6, parts
 
-    passed, applied = score(checks(a.level), a.skip, a.fail + a.unchecked)
-    percent = passed * 100 // applied
-    if measure(a.theme, 7.5) > 85:
-        sys.exit("The theme's name is too long for the badge")
+
+def finish(a):
+    """Adds the result, the colors and the words to one test."""
+    a.skip, a.fail, a.unchecked = [[rule.upper() for rule in rules] for rules in (a.skip, a.fail, a.unchecked)]
+    a.passed, a.applied = score(checks(a.level), a.skip, a.fail + a.unchecked)
+    a.percent = a.passed * 100 // a.applied
+    if measure(a.theme, 7.5) > 85 or measure(a.name, 7.5) > 85:
+        sys.exit(f"{a.name}: the name is too long for the badge")
     a.colors = colors(a.theme)
     if not a.colors:
         print(f"{a.theme} is not in themes/, so the badge has the colors of {DEFAULT}", file=sys.stderr)
         a.colors = colors(DEFAULT)
-    a.passed, a.applied, a.percent = passed, applied, percent
+    a.day = f"{a.date.day} {a.date:%B %Y}"
     look = "*Picard*" if a.look == "picard" else "Classic"
-    day = f"{a.date.day} {a.date:%B %Y}"
-    label = (f"Tested against lcars-spec, a specification of the LCARS design language: {percent}% match, "
-             f"{passed} of {applied} checks passed, {a.level.capitalize()} level, {a.theme} theme, {day}")
-
-    os.makedirs(a.out_dir, exist_ok=True)
-    for name, style in (("plaque", plaque), ("meter", meter)):
-        if a.style not in (None, name):
-            continue
-        file = f"lcars-{name}.svg"
-        path = os.path.join(a.out_dir, file)
-        width, height, corner, parts = style(a)
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
-                    f'font-family="Antonio, \'Arial Narrow\', sans-serif" role="img" aria-label="{escape(label)}">\n'
-                    f'<rect width="{width}" height="{height}" rx="{corner}" fill="#000"/>\n' + "\n".join(parts) + "\n</svg>\n")
-        subprocess.run([sys.executable, os.path.join(HERE, "embed_font.py"), path], check=True, stdout=subprocess.DEVNULL)
-        print(f"[![{label}]({file})]({REPOSITORY})\n")
-
     failed = f" Except {', '.join(dict.fromkeys(a.fail))}." if a.fail else ""
     unchecked = f" Not checked: {', '.join(dict.fromkeys(a.unchecked))}." if a.unchecked else ""
-    print(f"{'Follows' if percent == 100 else 'Tested against'} [lcars-spec]({REPOSITORY}), {a.level.capitalize()} level, as of {day}. "
-          f"{look} look, {a.theme}. {percent}% match: {passed} of {applied} checks passed.{failed}{unchecked}")
+    a.statement = (f"{a.level.capitalize()} level, as of {a.day}. {look} look, {a.theme}. "
+                   f"{a.percent}% match: {a.passed} of {a.applied} checks passed.{failed}{unchecked}")
+    return a
+
+
+def read(path):
+    """The tests in a JSON file: a list of objects with the same names as the options, and a name."""
+    with open(path, encoding="utf-8") as f:
+        entries = json.load(f)
+    if not isinstance(entries, list) or not 2 <= len(entries) <= 12:
+        sys.exit("The file needs a list of 2 to 12 tests")
+    tests = []
+    for entry in entries:
+        extra = set(entry) - {"name", "level", "look", "theme", "date", "skip", "fail", "unchecked"}
+        if extra or not {"level", "look", "theme"} <= set(entry):
+            sys.exit(f"Each test needs level, look and theme, and may have name, date, skip, fail and unchecked: {entry}")
+        if entry["level"] not in LEVELS or entry["look"] not in LOOKS:
+            sys.exit(f"The level is one of {', '.join(LEVELS)}, and the look one of {', '.join(LOOKS)}: {entry}")
+        day = datetime.date.fromisoformat(entry["date"]) if "date" in entry else datetime.date.today()
+        tests.append(finish(argparse.Namespace(**{"name": entry["theme"], "skip": [], "fail": [], "unchecked": [],
+                                                  **entry, "date": day})))
+    return tests
+
+
+def save(folder, name, drawing, label):
+    """Writes a badge with the typeface in it, and prints its line for a readme."""
+    width, height, corner, parts = drawing
+    os.makedirs(folder, exist_ok=True)
+    path = os.path.join(folder, f"lcars-{name}.svg")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
+                f'font-family="Antonio, \'Arial Narrow\', sans-serif" role="img" aria-label="{escape(label)}">\n'
+                f'<rect width="{width}" height="{height}" rx="{corner}" fill="#000"/>\n' + "\n".join(parts) + "\n</svg>\n")
+    subprocess.run([sys.executable, os.path.join(HERE, "embed_font.py"), path], check=True, stdout=subprocess.DEVNULL)
+    print(f"[![{label}](lcars-{name}.svg)]({REPOSITORY})\n")
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--tests", metavar="FILE", help="a JSON file with several tests, for one summary badge")
+    p.add_argument("--style", choices=("plaque", "meter"), help="draw only this one")
+    p.add_argument("--level", choices=LEVELS)
+    p.add_argument("--look", choices=LOOKS)
+    p.add_argument("--theme", help="the theme's name, such as \"TNG 2369\". The badge takes its colors")
+    p.add_argument("--skip", nargs="*", default=[], metavar="ID", help="checks that do not apply")
+    p.add_argument("--fail", nargs="*", default=[], metavar="ID", help="checks that do not pass")
+    p.add_argument("--unchecked", nargs="*", default=[], metavar="ID",
+                   help="checks that could not be judged. They count as not passed")
+    p.add_argument("--date", type=datetime.date.fromisoformat, default=datetime.date.today(),
+                   help="the day it was checked, as 2027-01-31. Today if left out")
+    p.add_argument("--out-dir", default=".", help="the folder to write to. This one if left out")
+    a = p.parse_args()
+    about = "Tested against lcars-spec, a specification of the LCARS design language: "
+
+    if a.tests:
+        if a.level or a.look or a.theme or a.style or a.skip or a.fail or a.unchecked:
+            p.error("with --tests, the details of each test go in the file")
+        tests = read(a.tests)
+        save(a.out_dir, "summary", summary(tests), about + "; ".join(
+            f"{t.name}, {t.level.capitalize()} level, {t.percent}% match" for t in tests))
+        print(f"Tested against [lcars-spec]({REPOSITORY}):\n")
+        for t in tests:
+            print(f"- **{t.name}:** {t.statement}")
+        return
+
+    if not (a.level and a.look and a.theme):
+        p.error("--level, --look and --theme are needed, or --tests")
+    a.name = a.theme
+    finish(a)
+    label = (f"{about}{a.percent}% match, {a.passed} of {a.applied} checks passed, "
+             f"{a.level.capitalize()} level, {a.theme} theme, {a.day}")
+    for name, style in (("plaque", plaque), ("meter", meter)):
+        if a.style in (None, name):
+            save(a.out_dir, name, style(a), label)
+    print(f"{'Follows' if a.percent == 100 else 'Tested against'} [lcars-spec]({REPOSITORY}), {a.statement}")
 
 
 if __name__ == "__main__":

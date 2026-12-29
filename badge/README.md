@@ -1,7 +1,7 @@
 # Badge
 
 A badge for a project's readme. It says that the project was tested against this specification, and how
-well it matches. There are two styles, in the colors of the [theme](../themes/README.md) that was
+well it matches. There are three styles, in the colors of the [theme](../themes/README.md) that was
 tested. The whole badge is a link to this repository. These examples have made-up results.
 
 **Plaque,** with every detail:
@@ -12,10 +12,15 @@ tested. The whole badge is a link to this repository. These examples have made-u
 
 [![Example meter: 95% match with lcars-spec, Console level, TNG 2369 theme, 1 January 2027](lcars-meter.svg)](https://github.com/adejong5/lcars-spec)
 
+**Summary,** for a project with several looks, themes or examples. Each test has a row, in the colors of its
+own theme, and the large number is the range from the lowest result to the highest:
+
+[![Example summary of three tests against lcars-spec: Bridge, Console level, 95% match; Engineering, Console level, 86% match; Poster, Look level, 100% match](lcars-summary.svg)](https://github.com/adejong5/lcars-spec)
+
 ## Make one
 
 **With an AI agent:** ask it to review your screens with the [design skill](../skills/lcars-design/README.md).
-Every review of a whole screen ends with both badges and the text for your readme.
+Every review of a whole screen ends with the badges and the text for your readme.
 
 **By hand,** with Python 3 and a copy of this repository:
 
@@ -29,12 +34,17 @@ Every review of a whole screen ends with both badges and the text for your readm
        --skip U1 U5 U6 --fail N2 --unchecked M9 --out-dir results
    ```
 
-   It counts the checks, works out the [percentage](../spec/conformance.md#match-percentage) and draws both
-   badges. Add `--date 2027-01-31` if you did not check today.
+   It counts the checks, works out the [percentage](../spec/conformance.md#match-percentage) and draws a
+   plaque and a meter. Add `--date 2027-01-31` if you did not check today.
+3. For a summary, put the tests in a file like [`tests.json`](tests.json), which made the example above:
+
+   ```sh
+   python3 skills/lcars-design/scripts/badge.py --tests badge/tests.json --out-dir results
+   ```
 
 Then, either way:
 
-1. Put `lcars-plaque.svg` or `lcars-meter.svg` in your project, next to its readme.
+1. Put the badge you want, such as `lcars-plaque.svg`, in your project, next to its readme.
 2. Paste the line for that badge into the readme. It holds the link to this repository.
 3. Paste the [statement](../spec/conformance.md#saying-so) below it. It names the rules that failed and
    the checks that could not be judged.

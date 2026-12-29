@@ -1,0 +1,8 @@
+[
+  {"name": "Bridge", "level": "console", "look": "classic", "theme": "TNG 2369", "date": "2027-01-01",
+   "skip": ["U1", "U5", "U6"], "fail": ["N2", "X6"]},
+  {"name": "Engineering", "level": "console", "look": "classic", "theme": "Voyager", "date": "2027-01-01",
+   "skip": ["U1", "U5", "U6"], "fail": ["N2", "X6", "C6", "A6", "T8"], "unchecked": ["M9"]},
+  {"name": "Poster", "level": "look", "look": "picard", "theme": "Picard", "date": "2027-01-01",
+   "skip": ["M2", "M3", "M5", "M6", "M8", "M11"]}
+]

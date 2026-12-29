@@ -148,7 +148,7 @@ Give the verdict in one sentence, with the percentage. Then list what fails, the
 where, and the fix. Separate broken *must* rules from *should* rules and from your own suggestions. Say
 what works too, briefly. Change the design only if the user asks.
 
-End with the badges: show or attach both files, and give the text for the readme that the script printed.
+End with the badges: show or attach the files, and give the text for the readme that the script printed.
 Do not put them in the user's readme unless they ask.
 
 ### Badges
@@ -165,7 +165,16 @@ It works out the match percentage, and writes a plaque and a meter in the colors
   `--unchecked` for those that cannot be judged. The script counts all the others as passed.
 - **`--skip` is only for a check whose condition is not true,** such as those on sound in a silent design.
   Never skip a check because it is hard to judge.
-- **Several screens** get one result. A check passes only if every screen passes it.
+- **Several screens** of one design get one result. A check passes only if every screen passes it.
+- **A project with several looks, themes or example dashboards,** such as a card library, gets one test for
+  each. Test the ones the user names, or else the ones its own documentation shows, and say which you left
+  out. Write the results to a file, and make one summary badge with a row for each:
+
+  ```sh
+  python3 scripts/badge.py --tests tests.json --out-dir results
+  ```
+
+  `python3 scripts/badge.py --help` shows the file. Never average the results.
 - **Look and theme:** the nearest look, and the theme's name as in `references/themes/`. For a theme that is not
   there, give the user's own name for it. The badge then has the colors of TNG 2369.
 - Say that the percentage is your reading of the checks, that nobody approves it, and which checks the user

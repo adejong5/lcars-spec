@@ -43,6 +43,9 @@ A design may also say how much of its level it meets, as a percentage:
   on sound in a silent design, does not apply.
 - **A check that nobody looked at, or that could not be judged, has not passed.** The statement names it.
 - **A check passes for several screens** only if every one of them passes it.
+- **A project with several looks, themes or examples** may test each one on its own. Each result keeps its
+  own statement. The results are given together as a list or a range, such as 81 to 97%, and not as an
+  average, which would hide a low one.
 - **Only a design that passes every check is at 100%.** At less than that, the statement still names each
   *must* that is broken. The percentage does not say how much a failed check matters.
 
