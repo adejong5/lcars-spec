@@ -1,0 +1,467 @@
+{
+  "$description": "Classic. Credits and notes are in themes/classic.md.",
+  "color": {
+    "$type": "color",
+    "thelcars-com": {
+      "african-violet": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7294,
+            0.6431,
+            0.898
+          ],
+          "hex": "#BAA4E5"
+        }
+      },
+      "almond": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8235,
+            0.6078,
+            0.498
+          ],
+          "hex": "#D29B7F"
+        }
+      },
+      "almond-creme": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9882,
+            0.7569,
+            0.6235
+          ],
+          "hex": "#FCC19F"
+        }
+      },
+      "barley": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9294,
+            0.702,
+            0.4706
+          ],
+          "hex": "#EDB378"
+        }
+      },
+      "bluey": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5333,
+            0.6,
+            1.0
+          ],
+          "hex": "#8899FF"
+        }
+      },
+      "brown": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5373,
+            0.3176,
+            0.1608
+          ],
+          "hex": "#895129"
+        }
+      },
+      "butterscotch": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9176,
+            0.6118,
+            0.4471
+          ],
+          "hex": "#EA9C72"
+        }
+      },
+      "dirty-mauve": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4784,
+            0.3137,
+            0.4275
+          ],
+          "hex": "#7A506D"
+        }
+      },
+      "dusty-mauve": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6157,
+            0.4118,
+            0.5412
+          ],
+          "hex": "#9D698A"
+        }
+      },
+      "lilac": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5412,
+            0.4471,
+            0.6549
+          ],
+          "hex": "#8A72A7"
+        }
+      },
+      "mars": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.1333,
+            0.0
+          ],
+          "hex": "#FF2200"
+        }
+      },
+      "orange": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9216,
+            0.5804,
+            0.2275
+          ],
+          "hex": "#EB943A"
+        }
+      },
+      "red": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8118,
+            0.3098,
+            0.3098
+          ],
+          "hex": "#CF4F4F"
+        }
+      },
+      "subdued-sienna": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7686,
+            0.4902,
+            0.4118
+          ],
+          "hex": "#C47D69"
+        }
+      },
+      "true-mauve": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7529,
+            0.5098,
+            0.6627
+          ],
+          "hex": "#C082A9"
+        }
+      }
+    },
+    "duotronic": {
+      "african-violet": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8,
+            0.6,
+            1.0
+          ],
+          "hex": "#CC99FF"
+        }
+      },
+      "almond": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.6667,
+            0.5647
+          ],
+          "hex": "#FFAA90"
+        }
+      },
+      "almond-creme": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.7333,
+            0.6667
+          ],
+          "hex": "#FFBBAA"
+        }
+      },
+      "blue": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3333,
+            0.4,
+            1.0
+          ],
+          "hex": "#5566FF"
+        }
+      },
+      "bluey": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5333,
+            0.6,
+            1.0
+          ],
+          "hex": "#8899FF"
+        }
+      },
+      "butterscotch": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.6,
+            0.4
+          ],
+          "hex": "#FF9966"
+        }
+      },
+      "gold": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.6667,
+            0.0
+          ],
+          "hex": "#FFAA00"
+        }
+      },
+      "golden-orange": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.6,
+            0.0
+          ],
+          "hex": "#FF9900"
+        }
+      },
+      "gray": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4,
+            0.4,
+            0.5333
+          ],
+          "hex": "#666688"
+        }
+      },
+      "green": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.6,
+            0.2
+          ],
+          "hex": "#999933"
+        }
+      },
+      "ice": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.8,
+            1.0
+          ],
+          "hex": "#99CCFF"
+        }
+      },
+      "lilac": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8,
+            0.3333,
+            1.0
+          ],
+          "hex": "#CC55FF"
+        }
+      },
+      "lima-bean": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8,
+            0.8,
+            0.4
+          ],
+          "hex": "#CCCC66"
+        }
+      },
+      "magenta": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8,
+            0.3333,
+            0.6
+          ],
+          "hex": "#CC5599"
+        }
+      },
+      "mars": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.1333,
+            0.0
+          ],
+          "hex": "#FF2200"
+        }
+      },
+      "moonlit-violet": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.4,
+            1.0
+          ],
+          "hex": "#9966FF"
+        }
+      },
+      "orange": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.5333,
+            0.0
+          ],
+          "hex": "#FF8800"
+        }
+      },
+      "peach": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.5333,
+            0.4
+          ],
+          "hex": "#FF8866"
+        }
+      },
+      "red": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8,
+            0.2667,
+            0.2667
+          ],
+          "hex": "#CC4444"
+        }
+      },
+      "sky": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6667,
+            0.6667,
+            1.0
+          ],
+          "hex": "#AAAAFF"
+        }
+      },
+      "space-white": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9608,
+            0.9647,
+            0.9804
+          ],
+          "hex": "#F5F6FA"
+        }
+      },
+      "sunflower": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "hex": "#FFCC99"
+        }
+      },
+      "tomato": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.3333,
+            0.3333
+          ],
+          "hex": "#FF5555"
+        }
+      },
+      "violet-creme": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8667,
+            0.7333,
+            1.0
+          ],
+          "hex": "#DDBBFF"
+        }
+      }
+    }
+  },
+  "role": {
+    "$type": "color",
+    "$description": "The roles of C1. On is the accent. Off and unavailable are darker shades of the frame, and are left to the design.",
+    "frame-1": {
+      "$value": "{color.duotronic.bluey}"
+    },
+    "frame-2": {
+      "$value": "{color.duotronic.red}"
+    },
+    "second-frame-1": {
+      "$value": "{color.duotronic.butterscotch}"
+    },
+    "second-frame-2": {
+      "$value": "{color.duotronic.orange}"
+    },
+    "second-frame-3": {
+      "$value": "{color.duotronic.african-violet}"
+    },
+    "accent": {
+      "$value": "{color.duotronic.gold}"
+    },
+    "data": {
+      "$value": "{color.duotronic.ice}"
+    },
+    "text": {
+      "$value": "{color.duotronic.african-violet}"
+    }
+  }
+}

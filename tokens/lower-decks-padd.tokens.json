@@ -1,0 +1,130 @@
+{
+  "$description": "Lower Decks PADD. Credits and notes are in themes/lower-decks-padd.md.",
+  "color": {
+    "$type": "color",
+    "alpha-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3333,
+          0.5333,
+          0.9333
+        ],
+        "hex": "#5588EE"
+      }
+    },
+    "arctic-ice": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4,
+          0.8,
+          1.0
+        ],
+        "hex": "#66CCFF"
+      }
+    },
+    "arctic-snow": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6,
+          0.8,
+          1.0
+        ],
+        "hex": "#99CCFF"
+      }
+    },
+    "beta-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4667,
+          0.6,
+          0.8667
+        ],
+        "hex": "#7799DD"
+      }
+    },
+    "night-cloud": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2039,
+          0.2667,
+          0.4392
+        ],
+        "hex": "#344470"
+      }
+    },
+    "night-rain": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2706,
+          0.3333,
+          0.502
+        ],
+        "hex": "#455580"
+      }
+    },
+    "radioactive": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5333,
+          0.9333,
+          1.0
+        ],
+        "hex": "#88EEFF"
+      }
+    },
+    "starship-white": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9529,
+          0.9529,
+          0.9882
+        ],
+        "hex": "#F3F3FC"
+      }
+    },
+    "sunset-red": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.2078,
+          0.0
+        ],
+        "hex": "#FF3500"
+      }
+    }
+  },
+  "role": {
+    "$type": "color",
+    "$description": "The roles of C1. On is the accent. Off and unavailable are darker shades of the frame, and are left to the design.",
+    "frame": {
+      "$value": "{color.alpha-blue}"
+    },
+    "second-frame-1": {
+      "$value": "{color.beta-blue}"
+    },
+    "second-frame-2": {
+      "$value": "{color.night-rain}"
+    },
+    "second-frame-3": {
+      "$value": "{color.arctic-ice}"
+    },
+    "accent": {
+      "$value": "{color.radioactive}"
+    },
+    "data": {
+      "$value": "{color.arctic-ice}"
+    },
+    "text": {
+      "$value": "{color.beta-blue}"
+    }
+  }
+}

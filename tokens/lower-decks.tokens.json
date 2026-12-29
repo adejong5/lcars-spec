@@ -1,0 +1,108 @@
+{
+  "$description": "Lower Decks. Credits and notes are in themes/lower-decks.md.",
+  "color": {
+    "$type": "color",
+    "butter": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.9333,
+          0.8
+        ],
+        "hex": "#FFEECC"
+      }
+    },
+    "daybreak": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.6,
+          0.0667
+        ],
+        "hex": "#FF9911"
+      }
+    },
+    "harvestgold": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.6667,
+          0.2667
+        ],
+        "hex": "#FFAA44"
+      }
+    },
+    "honey": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.8,
+          0.6
+        ],
+        "hex": "#FFCC99"
+      }
+    },
+    "october-sunset": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.2667,
+          0.0
+        ],
+        "hex": "#FF4400"
+      }
+    },
+    "orange": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.4667,
+          0.0
+        ],
+        "hex": "#FF7700"
+      }
+    },
+    "pumpkin-pie": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.3333,
+          0.0
+        ],
+        "hex": "#CC5500"
+      }
+    }
+  },
+  "role": {
+    "$type": "color",
+    "$description": "The roles of C1. On is the accent. Off and unavailable are darker shades of the frame, and are left to the design.",
+    "frame": {
+      "$value": "{color.october-sunset}"
+    },
+    "second-frame-1": {
+      "$value": "{color.orange}"
+    },
+    "second-frame-2": {
+      "$value": "{color.harvestgold}"
+    },
+    "second-frame-3": {
+      "$value": "{color.honey}"
+    },
+    "accent": {
+      "$value": "{color.harvestgold}"
+    },
+    "data": {
+      "$value": "{color.butter}"
+    },
+    "text": {
+      "$value": "{color.daybreak}"
+    }
+  }
+}

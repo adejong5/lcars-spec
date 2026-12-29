@@ -30,7 +30,7 @@ color does not need one.
 | Column | What it holds |
 |---|---|
 | **Name** | The name the source gives the color. The same name can have another value in another theme |
-| **Hex, RGB** | The value in sRGB. The hex value is the one copied; every other column is worked out from it |
+| **Hex, RGB** | The value in sRGB. The hex value is the one copied, and is kept in the theme's [token file](../tokens/README.md). Every other column is worked out from it |
 | **HSL** | Hue in degrees, saturation, lightness |
 | **OKLCH** | Lightness, chroma, hue in degrees. Close numbers here mean colors that look alike |
 | **RGB565** | The 16-bit value for embedded displays |

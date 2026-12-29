@@ -19,8 +19,9 @@ what none of them does.
 
 ## Status
 
-Early. The repository holds the survey of existing work, the ground rules and the vocabulary.
-What is still needed is tracked in the [milestones](https://github.com/adejong5/lcars-spec/milestones).
+Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a screen must do, and
+[the worked example](spec/example.md) shows the rules in use. To help, see
+[Contributing](CONTRIBUTING.md). What is still needed is tracked in the [milestones](https://github.com/adejong5/lcars-spec/milestones).
 
 | Part | State |
 |---|---|
@@ -41,6 +42,9 @@ What is still needed is tracked in the [milestones](https://github.com/adejong5/
 | [Interaction](spec/interaction.md) | Draft. Presses, dangerous actions and moving between screens |
 | [Accessibility](spec/accessibility.md) | Draft. Every limit in one table, with keyboards and screen readers |
 | [Sound](spec/sound.md) | Draft. What sounds mean and when they play |
+| [Conformance](spec/conformance.md) | Draft. Two levels, each with a checklist |
+| [A worked example](spec/example.md) | Draft. One screen, from a question to a drawing |
+| [Tokens](tokens/README.md) | Draft. The colors, proportions and times as files a program can read |
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values. No example images yet |
 | Everything else | Not started |
@@ -52,6 +56,8 @@ README.md            this file
 AGENTS.md            rules for AI agents working here
 spec/                the specification, one chapter per file
 library/             stills and clips that demonstrate the rules
+tokens/              colors, proportions and times, in the Design Tokens format
+tools/               the script that writes the tables and checks the links
 themes/              one file per theme: color names, values and source images
 existing-specs/      one file per existing guide or spec, and the master table
 ```

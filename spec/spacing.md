@@ -28,7 +28,7 @@ where the curve ends.
 
 ### S3. One part takes what is left
 
-In a row or column of fixed parts that must reach an edge, one part should take the leftover
+In a row or column of fixed parts that has to reach an edge, one part should take the leftover
 space, such as the last block of a sidebar or one long segment.
 
 - **Why:** the other parts keep their size, and the column still ends where it should.

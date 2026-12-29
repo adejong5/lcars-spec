@@ -1,0 +1,174 @@
+{
+  "$description": "Picard. Credits and notes are in themes/picard.md.",
+  "color": {
+    "$type": "color",
+    "blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2157,
+          0.651,
+          0.8196
+        ],
+        "hex": "#37A6D1"
+      }
+    },
+    "bright-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2549,
+          0.7686,
+          0.9686
+        ],
+        "hex": "#41C4F7"
+      }
+    },
+    "dark-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1098,
+          0.2353,
+          0.3333
+        ],
+        "hex": "#1C3C55"
+      }
+    },
+    "dark-gray": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1843,
+          0.2157,
+          0.2863
+        ],
+        "hex": "#2F3749"
+      }
+    },
+    "ghost-gray": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8235,
+          0.8353,
+          0.8745
+        ],
+        "hex": "#D2D5DF"
+      }
+    },
+    "light-gray": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6196,
+          0.6471,
+          0.7294
+        ],
+        "hex": "#9EA5BA"
+      }
+    },
+    "light-orange-red": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.4039,
+          0.3255
+        ],
+        "hex": "#FF6753"
+      }
+    },
+    "medium-dark-blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1647,
+          0.4431,
+          0.5765
+        ],
+        "hex": "#2A7193"
+      }
+    },
+    "medium-dark-gray": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3216,
+          0.349,
+          0.4314
+        ],
+        "hex": "#52596E"
+      }
+    },
+    "orange-red": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9059,
+          0.2667,
+          0.1647
+        ],
+        "hex": "#E7442A"
+      }
+    },
+    "pale-orange-red": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.5922,
+          0.4824
+        ],
+        "hex": "#FF977B"
+      }
+    },
+    "primary-gray": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4275,
+          0.4549,
+          0.549
+        ],
+        "hex": "#6D748C"
+      }
+    },
+    "starlight": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9529,
+          0.9569,
+          0.9686
+        ],
+        "hex": "#F3F4F7"
+      }
+    }
+  },
+  "role": {
+    "$type": "color",
+    "$description": "The roles of C1. On is the accent. Off and unavailable are darker shades of the frame, and are left to the design.",
+    "frame": {
+      "$value": "{color.light-gray}"
+    },
+    "second-frame-1": {
+      "$value": "{color.primary-gray}"
+    },
+    "second-frame-2": {
+      "$value": "{color.medium-dark-gray}"
+    },
+    "second-frame-3": {
+      "$value": "{color.dark-gray}"
+    },
+    "accent": {
+      "$value": "{color.orange-red}"
+    },
+    "data": {
+      "$value": "{color.blue}"
+    },
+    "text": {
+      "$value": "{color.light-gray}"
+    }
+  }
+}
