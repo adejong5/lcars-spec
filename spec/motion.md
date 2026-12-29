@@ -132,13 +132,14 @@ A control must change the moment it is pressed, with no fade in. It should retur
 ### M10. An alert changes the whole screen in one step
 
 When an alert starts, the colors of the whole screen should change together, in place. The parts
-should not each flash.
+should not each flash. The frame may pulse, if all of it pulses together and as
+[M4](#m4-a-pulse-gets-brighter) says.
 
 - **Why:** the change itself is the signal. Many parts flashing apart make the screen unreadable
   when it matters most.
-- **From:** LCARdS.
-- **Standing:** Adopted. Whether the frame may pulse as one during an alert is
-  [open](#where-the-sources-disagree).
+- **From:** LCARdS for the change of color. Web for the pulse.
+- **Standing:** Adopted. Whether the frame may pulse was a
+  [settled conflict](#settled-conflicts).
 
 ### M11. Motion can be turned down
 
@@ -171,7 +172,6 @@ Each of these is open until the maintainer chooses.
 | Topic | Positions |
 |---|---|
 | A pressed control | Web turns it bright. Duotronic darkens it to 80 to 85% |
-| The frame in an alert | Web pulses the whole frame at 1 Hz. LCARdS changes the colors and lets the alert symbol move. Duotronic also moves only the symbol |
 | Blinking with reduced motion | Web keeps its blinks, because they carry a state. LCARdS and Duotronic stop them, unless the designer has marked one as essential |
 
 ## Settled conflicts
@@ -183,3 +183,4 @@ The maintainer's choices, with the positions that were considered.
 | How a blink changes | LCARdS and CSS fade between bright and dim, and Duotronic's items follow LCARdS. Web and ESP32 switch hard, as does Duotronic's own class. Web forbids fades | Either, but only one on a screen (M2) |
 | How fast a blink or pulse is | The vocabulary first said around 0.5 to 1 Hz. LCARdS's default is a little slower, at 0.42 Hz. Duotronic's slow class is 0.29 Hz. Web's fast one is 2 Hz | 0.4 to 1 Hz (M2, M4) |
 | Easing | Web moves everything at a constant speed and forbids easing. ESP32 slows its bars as they arrive. LCARdS and Duotronic ease their pulse | Either. The order and the times are what matter (M8) |
+| The frame in an alert | Web pulses the whole frame at 1 Hz. LCARdS changes the colors and lets the alert symbol move. Duotronic also moves only the symbol | The frame may pulse as one (M10) |
