@@ -29,8 +29,9 @@ switch hard, but one screen must use only one of the two.
 
 - **Why:** a part that vanishes cannot be read for half the time, and looks missing.
 - **From:** Web for 15% and for two colors. LCARdS for 30%. CSS for 40%. ESP32 for the outline.
-- **Standing:** Proposed. Duotronic's own class goes to nothing. The rate, and the choice between a
-  fade and a hard switch, are adopted. Both were [settled conflicts](#settled-conflicts).
+- **Standing:** Adopted. The rate, and the choice between a fade and a hard switch, were [settled
+  conflicts](#settled-conflicts). Duotronic's own class goes to nothing, and differs from this
+  specification there.
 
 ### M3. A strobe is fast, and small
 
@@ -72,7 +73,7 @@ It must not be used on a large saturated red area. In lengths:
   2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html). No
   application gives a size. The table was calculated from its angle: the area is 0.006 times the
   distance squared.
-- **Standing:** Proposed. That a strobe is for small parts only is adopted.
+- **Standing:** Adopted.
 
 A designer who does not know the viewing distance should use the 0.5 m row.
 
@@ -98,7 +99,7 @@ flashing, so [M5](#m5-fast-flashing-has-a-size-limit) limits its size.
 
 - **Why:** it should look like a computer at work without pulling the eye from real readings.
 - **From:** Web for the scroll. ESP32 for the cascade.
-- **Standing:** Proposed. Counting a cascade as flashing is this specification's own.
+- **Standing:** Adopted. Counting a cascade as flashing is this specification's own.
 
 ## Opening a screen and pressing a control
 
@@ -113,8 +114,8 @@ parts may move at a constant speed, or slow down as they arrive.
   sequence makes the reader wait.
 - **From:** ESP32 for the order of the frame. Web for the order of the rest and the times. LCARdS
   for playing it once. ESP32's guide for the limit of a second, which its own code goes past.
-- **Standing:** Proposed, as a combination of these. The choice of speed curve is adopted, and was
-  a [settled conflict](#settled-conflicts).
+- **Standing:** Adopted, as a combination of these. The choice of speed curve was a
+  [settled conflict](#settled-conflicts).
 
 ### M9. A press shows at once
 
@@ -148,7 +149,7 @@ reading or state may be shown by motion alone.
 
 - **Why:** motion makes some people ill, and they ask for less of it for that reason.
 - **From:** LCARdS, Duotronic and Web.
-- **Standing:** Adopted, except the last sentence, which is proposed. What a blink does was a
+- **Standing:** Adopted. The last sentence is this specification's own. What a blink does was a
   [settled conflict](#settled-conflicts).
 
 ## What the sources use
