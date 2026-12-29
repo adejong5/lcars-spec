@@ -19,7 +19,6 @@ does not hold them. The files are kept privately, in the project's own files, un
 | [`tng-descent-p2`](#tng-descent-p2) | B | *The Next Generation* | "Descent" and "Interface" | – | A grid of pills on both sides of a tall block, with large numbers | Pill, pill grid | The same listing | 1466 × 592 |
 | [`tng-the-big-goodbye-1`](#tng-the-big-goodbye-1) | A | *The Next Generation* | "The Big Goodbye" | Not known | The holodeck control panel | Bezel, text bar, bar, sidebar, title in a bar | Screen grab, marked yourprops.com | 694 × 530 |
 | [`tng-encounter-at-farpoint-1`](#tng-encounter-at-farpoint-1) | A | *The Next Generation* | "Encounter at Farpoint" | Not known | An analysis display among others on a wall | Data screen, split header, segmented bar, sidebar, levels, map | Screen grab | 1436 × 1080 |
-| [`tng-engineering-a1`](#tng-engineering-a1) | Not set | *The Next Generation* | None | – | Artwork of three engineering displays: a warp drive display and two master systems displays | Schematic, master systems display, sweep, title in a bar | Reported as a CBS release. The release has not been found | 1400 × 1637 |
 
 The sale listing could not be opened for this specification, so the episodes, and that the colors have
 faded slightly, are as the maintainer reported them.
@@ -87,33 +86,6 @@ Two colors of [TNG 2357](../themes/tng-2357.md) are likely matches by hue, thoug
 | Salmon of the last sidebar block | `#9F625C` |
 | Yellow of the levels and the map | `#D8C31A`. The nearest is `golden-tanoi`, which is more orange |
 
-### `tng-engineering-a1`
-
-Clean artwork, seen flat, with three displays one above the other. The maintainer reports it as a CBS
-release. No page for the release was found, so it has no grade yet: it may be original artwork (B) or a
-later redrawing (D). One block seems to read CTRL-ALT-DEL, and some parts are shaded, which the film
-panels were not. No rule rests on this image alone.
-
-- **Warp drive display:** two blue engines at the upper left feed an orange pipe that runs to a blue
-  column. Straight lines lead from the parts to large numbers, each with a short bar at its side and a
-  small table beside it. A pair of sweeps stands back to back in the middle. One bar breaks for the
-  heading WARPCORE STATUS. At the right, a frame with a nested bezel holds rows of named blocks with
-  large numbers between them, and the title D 40272 is as tall as its bar.
-- **Master systems displays:** each has a side view of the *Enterprise*-D in yellow lines, over wide taupe
-  sweeps that pass behind it. Where a sweep crosses the ship, the ship is filled in yellow. Number tables
-  sit at the edges, under and over the bars.
-
-| Measured | Here | The rule |
-|---|---|---|
-| Bar width to bar height | 3.3 to 3.8 | 2 to 9 ([G9](../spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high)) |
-| Outer curve to bar width | About 0.5, circular. The frame around the title has a square corner | 0.33 to 0.67, usually 0.5, circular ([G2](../spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width)) |
-| Inner curve to outer curve | About 0.3 | About 0.5 ([G3](../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
-| Gaps | 2 to 3 pixels between blocks, 5 to 9 between sweeps | Two sizes, the wide one 2 to 4 times the narrow ([S1](../spec/spacing.md#s1-two-gap-sizes-narrow-and-wide)) |
-| Shading | On the engines, the column and some bars | None ([L4](../spec/principles.md#l4-color-is-flat)) |
-
-The main colors, read straight from the file, are taupe `#8E8662`, gold `#BB970A`, yellow `#E6CB52`, sky
-blue `#94DFFE`, mid blue `#7399BD` and orange `#D4912A`. They have not been matched to a theme.
-
 ### Colors in the prop photographs
 
 Both photographs of the prop look yellower than [TNG 2369](../themes/tng-2369.md) by about the same amount, 10 to 15
@@ -175,8 +147,7 @@ None yet.
 
 - **Id:** series, episode title and a number, such as `voy-the-swarm-1`. A clip's number starts
   with c: `voy-the-swarm-c1`. A photograph of a surviving panel
-  starts with p: `tng-descent-p1`. Artwork that is not a photograph starts with a:
-  `tng-engineering-a1`. The file has the id as its name.
+  starts with p: `tng-descent-p1`. The file has the id as its name.
 - **Grade:** A, B, C or D, from [Grades](#grades).
 - **Time:** the position in the episode, as hours, minutes and seconds.
 - **What it shows:** in the words of the [vocabulary](../spec/vocabulary.md), so that a reader

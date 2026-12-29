@@ -36,6 +36,4 @@
 | **Tall screen** | Turn the drawing on end, or show the floors one above the other |
 | **Everyday example** | A house with its doors, windows, heating and leaks |
 
-**Shown in:** [`tng-engineering-a1`](../../library/README.md#tng-engineering-a1), with number tables in place of callouts.
-
 **From:** LCARdS. What a callout opens is this specification's own.

@@ -21,8 +21,4 @@ Shows a thing as a line drawing, and says what its parts are doing.
 - Lines that cross.
 - A filled or shaded picture in place of a line drawing.
 
-**Shown in:** [`tng-engineering-a1`](../../library/README.md#tng-engineering-a1), with straight leader lines.
-
-**Differs in:** the same image, whose engines are shaded.
-
 **From:** LCARdS. The point about crossing lines is this specification's own.

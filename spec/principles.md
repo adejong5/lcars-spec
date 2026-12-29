@@ -119,7 +119,6 @@ shows levels uses separate flat blocks.
 - **Standing:** Adopted. Whether a gauge may blend its colors was a
   [settled conflict](color.md#settled-conflicts). ESP32's guide asks for flat color, but its own
   engine shades each elbow slightly from corner to corner.
-- **Differs in:** [`tng-engineering-a1`](../library/README.md#tng-engineering-a1), artwork whose source is not confirmed. It shades some parts.
 
 ### L5. Free ends are round, joined ends are square
 
