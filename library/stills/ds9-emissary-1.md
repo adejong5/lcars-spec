@@ -11,7 +11,7 @@ From *Star Trek: Deep Space Nine*, "Emissary". © CBS Studios Inc.
 | **Series or film** | *Deep Space Nine* |
 | **Episode** | "Emissary", season 1, episode 1 |
 | **Time** | Not known |
-| **Example of** | Data screen, split header, segmented bar, sidebar, number table, map, readout row |
+| **Example of** | Data screen, split header, segmented bar, sidebar, number table, map, bracket, readout row |
 | **Captured from** | Screen capture, with the player's black bars at the sides cut off |
 | **Size** | 1404 × 1080 pixels |
 
@@ -25,7 +25,7 @@ The second monitor is cut off by the edge of the picture, and the console below 
   segment of the lower bar is thinner than the rest.
 - **Sidebar:** blocks of different heights, each with a small code at its right.
 - **Main display:** a grid with small marks scattered over it, and three pairs of brackets, one inside the
-  other. They stand on their sides, open at the top and the bottom. The area inside each pair is a
+  other. They stand at the left and right, open at the top and the bottom. The area inside each pair is a
   semi-transparent part of the scan, so it shows as dark gray, a little lighter toward the middle.
 - **Readouts:** ten [readout rows](../../spec/components/readout-row.md), in a group of three and a group of seven.
   Each has a round cap, a large number as tall as the row, on black, and a block with a round end. The
