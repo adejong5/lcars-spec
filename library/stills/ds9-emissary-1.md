@@ -44,7 +44,7 @@ The monitor is small in the frame and blurred, so its measures are rough.
 | Inner curve to outer curve | About 0.4 | About 0.5 ([G3](../../spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve)) |
 | Height of the title's capitals | About 7% of the display | 6 to 7% ([T4](../../spec/typography.md#t4-a-screen-has-one-large-title)) |
 | Sidebar width | About 13% of the display | 8 to 12% ([Looks](../../spec/looks.md#the-two-profiles)) |
-| Order of a readout's parts | Cap, number, block with a code | Cap, block with the name, number, level block, cap with the unit ([readout row](../../spec/components/readout-row.md)) |
+| Order of a readout's parts | Cap, number, block with a code | Name, value, unit, or value, name ([readout row](../../spec/components/readout-row.md)) |
 
 ## Colors
 

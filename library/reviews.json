@@ -4,7 +4,7 @@
     "spec/components/bracket.md": "885d02d68043",
     "spec/components/map.md": "c18b9b05ef5b",
     "spec/components/number-table.md": "570c9d94b17f",
-    "spec/components/readout-row.md": "a61fce644d31",
+    "spec/components/readout-row.md": "77a03aeb999c",
     "spec/components/segmented-bar.md": "c8ea436f5d32",
     "spec/components/sidebar.md": "24afba4dbe90",
     "spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width": "199f26030319",
@@ -22,13 +22,13 @@
     "spec/principles.md#l5-free-ends-are-round-joined-ends-are-square": "4fe9f33b379f",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
     "spec/typography.md#t6-numbers-line-up-on-the-right": "56cf60f511d1",
-    "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
   "ds9-emissary-2": {
     "spec/components/banner.md": "04f7326aac80",
     "spec/components/bar-chart.md": "16b3280b1049",
     "spec/components/number-table.md": "570c9d94b17f",
-    "spec/components/readout-row.md": "a61fce644d31",
+    "spec/components/readout-row.md": "77a03aeb999c",
     "spec/components/segmented-bar.md": "c8ea436f5d32",
     "spec/components/sidebar.md": "24afba4dbe90",
     "spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width": "199f26030319",
@@ -41,7 +41,7 @@
     "spec/patterns/split-header.md": "954d5bc48df4",
     "spec/principles.md#l4-color-is-flat": "8587b6040bc3",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
-    "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
   "tng-descent-p1": {
     "spec/components/elbow.md": "9a8ebd7594b0",
@@ -60,16 +60,16 @@
     "spec/spacing.md#s1-two-gap-sizes-narrow-and-wide": "ed7cd6aaddb5",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
     "spec/typography.md#t6-numbers-line-up-on-the-right": "56cf60f511d1",
-    "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
   "tng-descent-p2": {
     "spec/components/README.md": "2fd11b2350ae",
     "spec/components/README.md#showing-the-state": "4d5f66d5a747",
     "spec/components/pill.md": "4685fdc9c00b",
-    "spec/components/readout-row.md": "a61fce644d31",
+    "spec/components/readout-row.md": "77a03aeb999c",
     "spec/patterns/pill-grid.md": "b47052d88419",
     "spec/spacing.md#s1-two-gap-sizes-narrow-and-wide": "ed7cd6aaddb5",
-    "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
   "tng-encounter-at-farpoint-1": {
     "spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance": "9628b70e7c50",
@@ -77,6 +77,7 @@
     "spec/components/elbow.md": "9a8ebd7594b0",
     "spec/components/level-meter.md": "2ee329fc85ed",
     "spec/components/map.md": "c18b9b05ef5b",
+    "spec/components/readout-row.md": "77a03aeb999c",
     "spec/components/segmented-bar.md": "c8ea436f5d32",
     "spec/components/sidebar.md": "24afba4dbe90",
     "spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width": "199f26030319",
@@ -92,7 +93,7 @@
     "spec/spacing.md#s1-two-gap-sizes-narrow-and-wide": "ed7cd6aaddb5",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
     "spec/typography.md#t6-numbers-line-up-on-the-right": "56cf60f511d1",
-    "spec/typography.md#t7-text-sits-on-the-right": "7f83a55edd9d"
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
   "tng-the-big-goodbye-1": {
     "spec/components/bar.md": "897ca46f317b",

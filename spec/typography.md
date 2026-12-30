@@ -111,17 +111,16 @@ should all have the same width.
 ### T7. Text sits on the right
 
 The screen's title should be at its top right. Text in a block or button should be
-right-aligned.
+right-aligned. In a [readout row](components/readout-row.md), the name goes next to the value, so it is
+left-aligned when the value comes first.
 
 - **Why:** a sidebar's text then ends in one straight edge beside the content it belongs to.
 - **From:** LCARdS and Duotronic for both. R for the title.
 - **Standing:** Adopted. The side was a [settled conflict](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md),
   [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
-  [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md), for the titles and the sidebars.
+  [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md), for the titles, the sidebars and the readout rows.
 - **Differs in:** [`tng-descent-p2`](../library/stills/tng-descent-p2.md), whose pills have their names low on the left.
-  [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md), whose readout rows
-  have their codes on the left, next to the number.
 
 ### T8. Long labels are shortened, never shrunk
 
