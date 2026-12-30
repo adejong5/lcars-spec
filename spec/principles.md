@@ -114,11 +114,15 @@ Long bars and sidebars should be split into pieces of different lengths.
 Every part must be filled with flat color, with no gradient, shadow, bevel or glow. A gauge that
 shows levels uses separate flat blocks.
 
+The one exception is a picture of a real thing, such as a person's face in a personnel file or an image
+of a planet. Only the picture is exempt: its frame, and anything drawn over it, is still flat. So is a
+drawn map, chart or schematic.
+
 - **Why:** the original panels were evenly lit film.
 - **From:** Duotronic, ESP32, Web.
-- **Standing:** Adopted. Whether a gauge may blend its colors was a
-  [settled conflict](color.md#settled-conflicts). ESP32's guide asks for flat color, but its own
-  engine shades each elbow slightly from corner to corner.
+- **Standing:** Adopted. The exception for pictures is the maintainer's. Whether a gauge may blend its
+  colors was a [settled conflict](color.md#settled-conflicts). ESP32's guide asks for flat color, but
+  its own engine shades each elbow slightly from corner to corner.
 
 ### L5. Free ends are round, joined ends are square
 
@@ -145,7 +149,8 @@ use mixed case.
 ### L7. Colors come from one named palette
 
 Every color on a screen should come from its theme's palette. A theme changes which color
-plays a role, never what the role means.
+plays a role, never what the role means. A [picture of a real thing](#l4-color-is-flat) keeps its own
+colors.
 
 - **Why:** a few related colors, repeated, hold a dense screen together.
 - **From:** LCARdS, Duotronic, HA-LCARS, Web.

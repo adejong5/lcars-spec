@@ -529,7 +529,7 @@ def measure(d, args):
     else:
         say("PASS", "L1", "The background is black")
     if d.effects:
-        say("FAIL", "L4", "Not flat color: " + ", ".join(sorted(d.effects)))
+        say("CHECK", "L4", "Not flat color: " + ", ".join(sorted(d.effects)) + ". This fails, unless it is all inside a picture of a real thing")
     else:
         say("PASS", "L4", "Every fill is flat")
 
