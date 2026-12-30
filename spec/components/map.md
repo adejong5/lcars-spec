@@ -22,6 +22,8 @@ Shows where things are, and picks one of them out.
 
 **Shown in:** [`tng-descent-p1`](../../library/stills/tng-descent-p1.md),
 [`tng-encounter-at-farpoint-1`](../../library/stills/tng-encounter-at-farpoint-1.md),
-[`ds9-emissary-1`](../../library/stills/ds9-emissary-1.md).
+[`ds9-emissary-1`](../../library/stills/ds9-emissary-1.md),
+[`ds9-starship-down-1`](../../library/stills/ds9-starship-down-1.md), whose rings spread from the
+center.
 
 **From:** Duotronic for the planet and its reticle. LCARdS for the rings, the sweeping line and the names. The point about pins is this specification's own.

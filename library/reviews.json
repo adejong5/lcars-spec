@@ -43,6 +43,15 @@
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
     "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
+  "ds9-starship-down-1": {
+    "spec/components/map.md": "c18b9b05ef5b",
+    "spec/components/text-bar.md": "4976101eaf6c",
+    "spec/motion.md#m1-at-rest-only-small-parts-move": "198a57d65493",
+    "spec/motion.md#m6-numbers-change-at-once": "f2a95b1d77ee",
+    "spec/principles.md#l4-color-is-flat": "8587b6040bc3",
+    "spec/typography.md#t10-text-in-a-bar-is-sized-by-its-job": "8dcfb209b2cd",
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
+  },
   "tng-descent-p1": {
     "spec/components/elbow.md": "9a8ebd7594b0",
     "spec/components/map.md": "c18b9b05ef5b",

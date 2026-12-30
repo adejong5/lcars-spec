@@ -120,6 +120,7 @@ left-aligned when the value comes first.
 - **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md),
   [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md),
   [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), for the titles, the sidebars and the readout rows.
+  [`ds9-starship-down-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-starship-down-1.md), for the names on its console and its sidebar.
 - **Differs in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md), whose pills have their names low on the left.
 
 ### T8. Long labels are shortened, never shrunk
@@ -165,6 +166,7 @@ in capitals.
   half the bar's height.
 - **Standing:** Adopted. The size of large text was a [settled conflict](#settled-conflicts).
 - **Shown in:** [`tng-the-big-goodbye-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-the-big-goodbye-1.md), for the heading.
+  [`ds9-starship-down-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-starship-down-1.md), also for the heading.
 
 ### T11. A screen uses four text sizes at most
 

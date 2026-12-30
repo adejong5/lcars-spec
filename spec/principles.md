@@ -126,6 +126,8 @@ drawn map, chart or schematic.
 - **Standing:** Adopted. The exception for pictures is the maintainer's. Whether a gauge may blend its
   colors was a [settled conflict](color.md#settled-conflicts). ESP32's guide asks for flat color, but
   its own engine shades each elbow slightly from corner to corner.
+- **Differs in:** [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), whose scan has soft rings that fade
+  from their outer edge to black.
 
 ### L5. Free ends are round, joined ends are square
 
