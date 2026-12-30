@@ -22,5 +22,6 @@ Turns a horizontal bar into a vertical one. It makes the corner of a frame.
 
 **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md),
 [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md).
+Also [`voy-think-tank-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/voy-think-tank-1.md).
 
 **From:** LCARdS, Duotronic, ESP32, Web, CSS and R. The inner line and the first and last points to avoid are from LCARdS.

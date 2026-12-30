@@ -19,5 +19,6 @@ Names a section, and parts it from the one above.
 - A title larger than the [banner](banner.md).
 
 **Shown in:** [`tng-the-big-goodbye-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-the-big-goodbye-1.md), in its classic form.
+[`ds9-starship-down-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-starship-down-1.md), with the title in a break.
 
 **From:** Duotronic, LCARdS, HA-LCARS and Web.

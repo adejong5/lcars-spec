@@ -77,6 +77,7 @@ animation, and not with text. Its text is only its name. A readout shows a state
 - **From:** the maintainer. LCARdS and Duotronic for the color.
 - **Standing:** Adopted. The number beside a slider is a readout, and may stay.
 - **Shown in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md), whose pills carry only names.
+  In [`voy-think-tank-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/voy-think-tank-1.md), a pill changes color and keeps its name.
 
 ### Groups of controls
 

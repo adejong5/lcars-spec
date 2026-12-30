@@ -16,7 +16,7 @@ an image demonstrates a color, and a color does not need one.
 | Theme | Colors | Values from | Matched to an image |
 |---|---|---|---|
 | [TNG 2357](tng-2357.md) | 9 | trekcolors | 3 |
-| [TNG 2369](tng-2369.md) | 8 | trekcolors | 3 |
+| [TNG 2369](tng-2369.md) | 8 | trekcolors | 7 |
 | [TNG 2375](tng-2375.md) | 8 | trekcolors | 0 |
 | [TNG 2379](tng-2379.md) | 8 | trekcolors | 0 |
 | [Classic](classic.md) | 15 + 24 | TheLCARS.com, Duotronic LCARS | 0 |

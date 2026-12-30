@@ -18,6 +18,10 @@ line.
   still screen leaves blinking free to mean something.
 - **From:** LCARdS.
 - **Standing:** Adopted.
+- **Shown in:** [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md), whose growing spheres cover about 3.5% of
+  the screen at their largest.
+- **Differs in:** [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), whose spreading rings cover about 8% of
+  the screen.
 
 ## Drawing attention
 
@@ -90,6 +94,9 @@ place, in half a second to a second.
 - **From:** Web for the numbers and the rate. LCARdS for both parts: its sliders glide while their
   text changes at once. Duotronic for gauges that glide.
 - **Standing:** Adopted.
+- **Shown in:** [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), whose numbers all change in one step.
+- **Differs in:** the same clip. The numbers beside its target change about five times a second, for less
+  than a second.
 
 ### M7. Decorative data moves slowly or in small pieces
 

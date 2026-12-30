@@ -22,5 +22,6 @@ Shows many readings in a small space.
 **Shown in:** [`tng-descent-p1`](../../library/stills/tng-descent-p1.md),
 [`ds9-emissary-1`](../../library/stills/ds9-emissary-1.md),
 [`ds9-emissary-2`](../../library/stills/ds9-emissary-2.md).
+Also [`voy-think-tank-1`](../../library/stills/voy-think-tank-1.md).
 
 **From:** LCARdS.

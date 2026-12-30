@@ -66,6 +66,8 @@ that is opened during an alert must show it.
 - **From:** LCARdS and Duotronic for all the screens at once. In both, a screen opened during an
   alert shows its colors only if a setting is on. That it must is this specification's own.
 - **Standing:** Adopted.
+- **Differs in:** [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), which shows no sign of the red alert
+  that other screens on the same ship show.
 
 ## Not knowing
 

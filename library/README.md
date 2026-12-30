@@ -24,13 +24,17 @@ Each image has a page, with the picture at the top and what it shows and measure
 | [`tng-encounter-at-farpoint-1`](stills/tng-encounter-at-farpoint-1.md) | A | *The Next Generation* | "Encounter at Farpoint" | Not known | An analysis display among others on a wall | Data screen, split header, segmented bar, sidebar, levels, map | Screen grab | 1436 × 1080 |
 | [`ds9-emissary-1`](stills/ds9-emissary-1.md) | A | *Deep Space Nine* | "Emissary" | Not known | A runabout's navigation scan, beside a column of readouts | Data screen, split header, segmented bar, sidebar, number table, map, bracket, readout row | Screen capture | 1404 × 1080 |
 | [`ds9-emissary-2`](stills/ds9-emissary-2.md) | A | *Deep Space Nine* | "Emissary" | Not known | A runabout's systems allocation, beside the same readouts | Bar chart, data screen, split header, segmented bar, sidebar, number table, readout row | Screen capture | 1404 × 1080 |
+| [`ds9-starship-down-1`](stills/ds9-starship-down-1.md) | A | *Deep Space Nine* | "Starship Down" | Not known | The *Defiant*'s scanner station, with rings around a target | Map, text bar, sidebar, title in a bar, names on blocks | A frame of a clip below | 1440 × 1080 |
+| [`voy-think-tank-1`](stills/voy-think-tank-1.md) | A | *Voyager* | "Think Tank" | Not known | A desktop display with a long range scan | Data screen, split header, segmented bar, sidebar, readings table, pill, map | A frame of a clip below | 1444 × 1080 |
 
 ## Clips
 
-None yet.
+A clip is described on the page of a still taken from it.
 
 | Id | Grade | Series or film | Episode | Start | Length | Frame rate | What moves | Kind of motion | Captured from |
 |---|---|---|---|---|---|---|---|---|---|
+| [`ds9-starship-down-c1`](stills/ds9-starship-down-1.md#what-moves) | A | *Deep Space Nine* | "Starship Down" | Not known | 2 seconds, recorded at half speed as 4 | About 24, recorded as 12 | Rings that spread from a target, and numbers | Scan, numbers changing | Screen recording |
+| [`voy-think-tank-c1`](stills/voy-think-tank-1.md#what-moves) | A | *Voyager* | "Think Tank" | Not known | 3 seconds | Recorded as 12 | Spheres that grow and shrink, a table that fills by rows, and a pill that changes color | Change of size, readings changing, change of state | Screen recording |
 
 ## Filling in an entry
 
