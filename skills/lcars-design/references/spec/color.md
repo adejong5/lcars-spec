@@ -153,6 +153,8 @@ shades, so that the parts can still be told apart. Level colors shift too, so a 
   view.
 - **From:** LCARdS, whose method Duotronic uses. ESP32's red alert theme. HA-LCARS's alert themes.
 - **Standing:** Adopted. How much changes was a [settled conflict](#settled-conflicts).
+- **Differs in:** [`ds9-starship-down-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-starship-down-1.md), a screen that keeps its colors during
+  a red alert. Other screens on the same ship turn all red.
 
 ### C10. There are five alerts
 

@@ -43,14 +43,20 @@ The clip was recorded at half speed. It has 48 frames, about 12 a second, which 
 | Sidebar at the right | Two blocks change color once, in one step |
 | Lines in the two grids | Are drawn from left to right |
 | Orange part of a small panel | Goes dark once, in about 0.1 seconds. The clip is too short to say whether it blinks |
-| Light above the station | Turns from gray to red in about 0.2 seconds. It is part of the room. The colors of the screens do not change with it |
+| Light above the station | Turns from gray to red in about 0.2 seconds. It is part of the room. The colors of the screens do not change with it. See [Red alert](#red-alert) |
+
+### Red alert
+
+The scene is during a red alert, as the maintainer reports. This screen and the console below it keep their
+colors, while other screens on the *Defiant* turn all red. The rule asks for the change on every screen
+([C9](../../spec/color.md#c9-an-alert-recolors-the-whole-theme), [A5](../../spec/alerts.md#a5-an-alert-shows-on-every-screen)).
 
 ## Measures
 
 | Measured | Here | The rule |
 |---|---|---|
 | Height of the title in the text bar | About the full bar | The full bar ([T10](../../spec/typography.md#t10-text-in-a-bar-is-sized-by-its-job)) |
-| Fill of the rings | Brightest at the outer edge, fading to black at the inner one | Flat ([L4](../../spec/principles.md#l4-color-is-flat)) |
+| Fill of the rings | Brightest at the outer edge, fading to black at the inner one | Flat, except in a picture or an animation that shows information ([L4](../../spec/principles.md#l4-color-is-flat)) |
 | Area covered by the rings | About 8% of the upper screen, and a quarter of the scan | About 5% of a screen may move ([M1](../../spec/motion.md#m1-at-rest-only-small-parts-move)) |
 | Changes of the numbers beside the target | About 5 a second, for less than a second | No more than 2 a second ([M6](../../spec/motion.md#m6-numbers-change-at-once)) |
 

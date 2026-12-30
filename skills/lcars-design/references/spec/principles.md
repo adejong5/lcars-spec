@@ -117,17 +117,21 @@ Long bars and sidebars should be split into pieces of different lengths.
 Every part must be filled with flat color, with no gradient, shadow, bevel or glow. A gauge that
 shows levels uses separate flat blocks.
 
-The one exception is a picture of a real thing, such as a person's face in a personnel file or an image
-of a planet. Only the picture is exempt: its frame, and anything drawn over it, is still flat. So is a
-drawn map, chart or schematic.
+Two things are exempt:
+
+- **A picture of a real thing,** such as a person's face in a personnel file or an image of a planet.
+- **An animation that shows information,** such as the rings that spread from the target of a scan.
+
+Only the picture or the animation is exempt. Its frame, and anything else drawn over or around it, is
+still flat. So is a map, chart or schematic that does not move.
 
 - **Why:** the original panels were evenly lit film.
 - **From:** Duotronic, ESP32, Web.
-- **Standing:** Adopted. The exception for pictures is the maintainer's. Whether a gauge may blend its
+- **Standing:** Adopted. The exemptions are the maintainer's. Whether a gauge may blend its
   colors was a [settled conflict](color.md#settled-conflicts). ESP32's guide asks for flat color, but
   its own engine shades each elbow slightly from corner to corner.
-- **Differs in:** [`ds9-starship-down-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-starship-down-1.md), whose scan has soft rings that fade
-  from their outer edge to black.
+- **Shown in:** [`ds9-starship-down-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-starship-down-1.md), for an animation. The rings of its scan
+  fade from their outer edge to black, and the rest of the screen is flat.
 
 ### L5. Free ends are round, joined ends are square
 

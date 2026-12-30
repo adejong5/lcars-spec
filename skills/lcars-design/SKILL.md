@@ -194,7 +194,8 @@ It works out the match percentage, and writes a plaque and a meter in the colors
 
 - Set the `viewBox` to the display's size in pixels. Draw a black `rect` over the whole of it first.
 - Use only flat fills, with colors written in the drawing: no classes, gradients or outside files. Only a
-  picture of a real thing, such as a face or a planet, may have shading (L4).
+  picture of a real thing, such as a face or a planet, and an animation that shows information, such as the
+  rings of a scan, may have shading (L4).
 - Never hand over a drawing without the typeface in it. Most devices do not have Antonio, and their own
   typeface is wider, which breaks T2. `scripts/embed_font.py` adds it, and the text stays text.
 - Set text in `font-family="Antonio, 'Arial Narrow', sans-serif"`. The font size is the cap height divided
