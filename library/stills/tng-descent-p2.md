@@ -13,7 +13,7 @@ Panel from *Star Trek: The Next Generation*, © CBS Studios Inc. Photograph from
 | **Series or film** | *The Next Generation* |
 | **Episode** | "Descent" and "Interface" |
 | **Time** | – |
-| **Example of** | Pill, pill grid |
+| **Example of** | Pill, pill grid, readout row |
 | **Captured from** | Photograph in the same [sale listing](https://www.worthpoint.com/worthopedia/screen-used-lcars-okudagram-star-trek-1938265332) as [`tng-descent-p1`](tng-descent-p1.md) |
 | **Size** | 1466 × 592 pixels |
 
@@ -22,11 +22,13 @@ Panel from *Star Trek: The Next Generation*, © CBS Studios Inc. Photograph from
 Part of a production panel, lit from behind and close up. It may be cropped.
 
 - **Middle:** a tall yellow block with four black windows, and an orange block below it.
-- **Either side:** six rows of pills in yellow, orange, tan, violet and pale gray, with no color kept
-  to a row or a column. Each has a short name in small black letters, low on the left, and
+- **At both sides:** six rows of pills in yellow, orange, tan, violet and pale gray, two columns at each
+  side, with no color kept to a row or a column. They are round at both ends. Each has a short name in small black letters, low on the left, and
   no word for a state ([B2](../../spec/components/README.md#showing-the-state)).
-- **Beside the tall block:** at the left, square blocks with their names at the right, each followed
-  by a large number as tall as the row. The pills next to a vertical gap are flat on that side.
+- **Left of the tall block:** six [readout rows](../../spec/components/readout-row.md). Each has a cap, a block with
+  its name at the right, a large number as tall as the row, and a small block. The name is next to the
+  number.
+- **Right of the tall block:** small blocks, each followed by a pill that is flat on the left.
 
 ## Measures
 

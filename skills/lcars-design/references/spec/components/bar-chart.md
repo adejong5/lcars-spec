@@ -19,4 +19,8 @@ Compares a few values of the same kind.
 
 - More than about eight bars. Use a [number table](number-table.md).
 
+**Shown in:** [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), for equal bars on one scale.
+
+**Differs in:** the same image. Its bars are square rows of cells, and it gives no numbers for them.
+
 **From:** Duotronic and ESP32. The limit of eight is this specification's own.

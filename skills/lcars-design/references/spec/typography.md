@@ -65,6 +65,7 @@ about 3 to 4% of the screen's height in the *Picard* look, and 6 to 7% in the cl
 - **Shown in:** [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md).
   [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md). Its title is a little smaller, at about 5%.
   [`tng-the-big-goodbye-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-the-big-goodbye-1.md) has a larger one, at about 9%.
+  [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), at about 7%.
 
 ### T5. Text is never smaller than its reader can see
 
@@ -104,18 +105,21 @@ should all have the same width.
 - **Standing:** Adopted. The equal decimal places are this specification's own.
 - **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md), in the tables at its left and right.
   [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md), in the numbers at the left.
-- **Differs in:** the same image, whose upper table lines up on the left.
+  [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), in the numbers of its readout rows.
+- **Differs in:** `tng-descent-p1`, whose upper table lines up on the left.
 
 ### T7. Text sits on the right
 
 The screen's title should be at its top right. Text in a block or button should be
-right-aligned.
+right-aligned. In a [readout row](components/readout-row.md), the name goes next to the value, so it is
+left-aligned when the value comes first.
 
 - **Why:** a sidebar's text then ends in one straight edge beside the content it belongs to.
 - **From:** LCARdS and Duotronic for both. R for the title.
 - **Standing:** Adopted. The side was a [settled conflict](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md),
-  [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md).
+  [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md),
+  [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), for the titles, the sidebars and the readout rows.
 - **Differs in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md), whose pills have their names low on the left.
 
 ### T8. Long labels are shortened, never shrunk
