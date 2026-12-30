@@ -138,6 +138,8 @@ nothing disappears without being noticed.
    colors, so call those approximate. **A working screen:** also try its controls, if you can do so safely.
 3. Go through `spec/conformance.md`. Every check gets one of: passes, fails, or cannot be judged from what
    you have. Never count the third as a pass.
+   Judge contrast in the normal state and in each of the five alerts, one result for each. Do the same for
+   a motion check if the motion it covers changes in an alert. So look at a working screen in all six modes.
 4. Then look at "After the checks" on the same page. These are often why a screen looks wrong.
 
 5. Make the badges, as [Badges](#badges) says. Do this in every review of a whole screen or app, even if
@@ -155,7 +157,7 @@ Do not put them in the user's readme unless they ask.
 
 ```sh
 python3 scripts/badge.py --level console --look classic --theme "TNG 2369" \
-    --skip U1 U5 U6 --fail N2 --unchecked M9 --out-dir results
+    --skip U1 U5 U6 --fail N2 C9:black --unchecked M9 --out-dir results
 ```
 
 It works out the match percentage, and writes a plaque and a meter in the colors of the theme.
@@ -163,6 +165,11 @@ It works out the match percentage, and writes a plaque and a meter in the colors
 - **Level:** `look` for a drawing, a screenshot or a photo. `console` only for a working screen.
 - **Name every check that did not pass,** by a rule id in its row. `--fail` is for those that fail, and
   `--unchecked` for those that cannot be judged. The script counts all the others as passed.
+- **Contrast in an alert counts once for each alert.** `C8` is the normal state, and `C9:black` is black
+  alert alone. `C9` alone means all five.
+- **`--alert-motion` names the motion checks whose motion changes in an alert,** such as `M5 M11` for an
+  alert symbol with a sweep of light. Each then counts six times, and `M5:red` or `M5:normal` names one of
+  them. Leave it out if only the colors change.
 - **`--skip` is only for a check whose condition is not true,** such as those on sound in a silent design.
   Never skip a check because it is hard to judge.
 - **Several screens** of one design get one result. A check passes only if every screen passes it.
@@ -175,8 +182,11 @@ It works out the match percentage, and writes a plaque and a meter in the colors
   ```
 
   `python3 scripts/badge.py --help` shows the file. Never average the results.
-- **Look and theme:** the nearest look, and the theme's name as in `references/themes/`. For a theme that is not
-  there, give the user's own name for it. The badge then has the colors of TNG 2369.
+- **Look and theme:** the nearest look, and the theme's name as in `references/themes/`. For any other theme,
+  give the user's own name for it and its real colors with `--colors`, or `colors` in the file. Read them
+  from the app that was tested. Never use another theme's colors in their place.
+- **Test each theme in its own colors.** Before you measure, check that the screen is drawn in the colors of
+  the theme you name, and not in a default.
 - Say that the percentage is your reading of the checks, that nobody approves it, and which checks the user
   could still make to raise it. Never call a design certified or approved.
 

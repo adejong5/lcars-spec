@@ -6,7 +6,7 @@ tested. The whole badge is a link to this repository. These examples have made-u
 
 **Plaque,** with every detail:
 
-[![Example plaque: 95% match with lcars-spec, 43 of 45 checks passed, Console level, 1 January 2027](lcars-plaque.svg)](https://github.com/adejong5/lcars-spec)
+[![Example plaque: 95% match with lcars-spec, 47 of 49 checks passed, Console level, 1 January 2027](lcars-plaque.svg)](https://github.com/adejong5/lcars-spec)
 
 **Meter,** on one line, with one step lit for each full 10%, then the percentage, level, theme and date:
 
@@ -15,7 +15,7 @@ tested. The whole badge is a link to this repository. These examples have made-u
 **Summary,** for a project with several looks, themes or examples. Each test has a row, in the colors of its
 own theme, and the large number is the range from the lowest result to the highest:
 
-[![Example summary of three tests against lcars-spec: Bridge, Console level, 95% match; Engineering, Console level, 86% match; Poster, Look level, 100% match](lcars-summary.svg)](https://github.com/adejong5/lcars-spec)
+[![Example summary of three tests against lcars-spec: Bridge, Console level, 95% match; Engineering, Console level, 87% match; Poster, Look level, 100% match](lcars-summary.svg)](https://github.com/adejong5/lcars-spec)
 
 ## Make one
 
@@ -26,16 +26,18 @@ Every review of a whole screen ends with the badges and the text for your readme
 
 1. Choose a level, and go through its checks in [Conformance](../spec/conformance.md). Note the rule id of
    each check that fails, of each that could not be judged, and of each that
-   [does not apply](../spec/conformance.md#match-percentage).
+   [does not apply](../spec/conformance.md#match-percentage). Contrast, and some motion, has
+   [a result for each alert](../spec/conformance.md#alerts-in-the-count).
 2. Run the script from the top folder of this repository, with your own results:
 
    ```sh
    python3 skills/lcars-design/scripts/badge.py --level console --look classic --theme "TNG 2369" \
-       --skip U1 U5 U6 --fail N2 --unchecked M9 --out-dir results
+       --skip U1 U5 U6 --fail N2 C9:black --unchecked M9 --out-dir results
    ```
 
    It counts the checks, works out the [percentage](../spec/conformance.md#match-percentage) and draws a
-   plaque and a meter. Add `--date 2027-01-31` if you did not check today.
+   plaque and a meter. `C9:black` is the contrast in black alert alone, and `C9` is all five alerts. If a
+   motion check has a result for each alert, name it after `--alert-motion`. Add `--date 2027-01-31` if you did not check today.
 3. For a summary, put the tests in a file like [`tests.json`](tests.json), which made the example above:
 
    ```sh
@@ -50,7 +52,7 @@ Then, either way:
    the checks that could not be judged.
 
 The badge takes its colors from the theme's file in [`tokens/`](../tokens/README.md). If your theme is not
-one of those, it has the colors of TNG 2369.
+one of those, give its own colors with `--colors`, or as `colors` in the file. `--help` shows how.
 
 Make a new badge when your screens change, or when you check against a newer version of the
 specification.

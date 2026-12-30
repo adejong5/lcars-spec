@@ -2,11 +2,22 @@
 """Works out how well a design matches the specification, and draws the badges that say so.
 
     python3 badge.py --level console --look classic --theme "TNG 2369" \
-        --skip U1 U5 U6 --fail N2 --unchecked M9 --out-dir results
+        --skip U1 U5 U6 --fail N2 C9:black --unchecked M9 --out-dir results
 
 --skip names the checks that do not apply, --fail the ones that do not pass, and --unchecked the ones
 that could not be judged. Name a check by any rule id in its row of references/spec/conformance.md. Every
 check that is not named counts as passed, so go through the whole list first.
+
+Contrast in an alert is one check for each of the five alerts: C9:black is one of them, and C9 is all
+five. C8 is the normal state. --alert-motion names the motion checks whose motion changes in an alert, such
+as M5. Each of those counts for normal, red, yellow, blue, gray and black, and M5:red is one of them.
+
+The badge takes the colors of the theme from its file in references/tokens/. For any other theme, or an app
+whose colors differ, give the theme's real colors, as read from the app that was tested:
+
+    --colors frame=#F5DEB3 second=#FFCC66 third=#444A77 data=#CC99CC text=#CC99CC
+
+frame, second and third are the most used colors of the frame. data is for readings, and text for titles.
 
 It writes lcars-plaque.svg and lcars-meter.svg, and prints the lines to paste into a readme.
 
@@ -16,7 +27,7 @@ This puts several tests in one badge, lcars-summary.svg, with a row for each. Th
 
     [{"name": "Bridge", "level": "console", "look": "classic", "theme": "TNG 2369", "fail": ["N2"]}, ...]
 
-A test can also have skip, unchecked and date. Its name is its theme if left out.
+A test can also have skip, unchecked, alert_motion, date and colors, as {"frame": "#F5DEB3", ...}. Its name is its theme if left out.
 
 It needs Python 3 and nothing else. https://github.com/adejong5/lcars-spec/tree/main/badge explains the badges.
 """
@@ -26,9 +37,10 @@ from html import escape
 HERE = os.path.dirname(os.path.abspath(__file__))
 REFERENCES = os.path.join(HERE, "..", "references")
 REPOSITORY = "https://github.com/adejong5/lcars-spec"
-DEFAULT = "TNG 2369"  # whose colors a theme that is not in themes/ gets
+PARTS = ("frame", "second", "third", "data", "text")  # that a test's own colors are for
 UNLIT = "#333344"
 LEVELS, LOOKS = ("look", "console"), ("classic", "picard")
+ALERTS = ("red", "yellow", "blue", "gray", "black")
 CAP = 0.859  # Antonio's cap height, as a share of the font size
 WIDTHS = {letter: width / 1000 for width, letters in {
     226: ",", 241: " ", 242: "I", 307: "T", 337: "Z", 339: "L", 340: "-", 365: "F", 369: "E", 389: "X",
@@ -37,26 +49,46 @@ WIDTHS = {letter: width / 1000 for width, letters in {
 }.items() for letter in letters}  # of Antonio's letters, as a share of the font size
 
 
-def checks(level):
-    """The checks of a level, each as the set of rule ids in its row."""
+def checks(level, moving):
+    """The checks of a level, each as the rule ids in its row, and the mode it is for or None.
+
+    A row that is judged in each alert is there once for each mode. moving has the motion checks that are."""
     with open(os.path.join(REFERENCES, "spec", "conformance.md"), encoding="utf-8") as f:
         sections = dict(re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", f.read(), re.M | re.S))
     names = ["Look", "Console"] if level == "console" else ["Look"]
-    return [set(re.findall(r"\[([A-Z]\d+)\]", row))
-            for name in names for row in re.findall(r"^\| ☐ .*$", sections[name], re.M)]
+    rows, motion = [], set()
+    for name in names:
+        heading = ""
+        for line in sections[name].splitlines():
+            if line.startswith("### "):
+                heading = line
+            if not line.startswith("| ☐ "):
+                continue
+            ids = set(re.findall(r"\[([A-Z]\d+)\]", line))
+            if heading.startswith("### Motion"):
+                motion |= ids
+            modes = ALERTS if "C9" in ids else ("normal", *ALERTS) if ids & set(moving) else (None,)
+            rows += [(ids, mode) for mode in modes]
+    for rule in moving:
+        if rule not in motion:
+            sys.exit(f"{rule} is not a motion check, so it cannot change in an alert")
+    return rows
 
 
 def score(rows, skipped, failed):
     """How many checks passed, and how many applied. The failed ones include those not judged."""
-    known = set().union(*rows)
-    for rule in skipped + failed:
-        if rule not in known:
-            sys.exit(f"{rule} is not in the checks for this level")
-    skip = [bool(row & set(skipped)) for row in rows]
-    fail = [bool(row & set(failed)) for row in rows]
-    for row, s, f in zip(rows, skip, fail):
+    def named(check):
+        rule, _, mode = check.partition(":")
+        found = [rule in ids and mode in ("", own) for ids, own in rows]
+        if not any(found):
+            sys.exit(f"{check} is not in the checks for this level" + (
+                ". Only C9, and the checks in --alert-motion, have a result for each alert" if mode else ""))
+        return found
+    skip = [any(hits) for hits in zip([False] * len(rows), *map(named, skipped))]
+    fail = [any(hits) for hits in zip([False] * len(rows), *map(named, failed))]
+    for (ids, mode), s, f in zip(rows, skip, fail):
         if s and f:
-            sys.exit(f"{', '.join(sorted(row))}: a check that is skipped cannot also be failed or unchecked")
+            sys.exit(f"{', '.join(sorted(ids))}{f' in {mode}' if mode else ''}: a check that is skipped cannot also be failed or unchecked")
     applied = len(rows) - sum(skip)
     if not applied:
         sys.exit("No check applies, so there is no percentage")
@@ -81,6 +113,14 @@ def colors(theme):
     return argparse.Namespace(upper=role("frame", "frame-1"), lower=role("frame", "frame-2"),
                               second=role("second-frame-1"), third=role("second-frame-2", "second-frame-1"),
                               data=role("data"), text=role("text"))
+
+
+def own_colors(name, given):
+    """The colors that a test gives for its theme, instead of those in tokens/."""
+    if set(given) != set(PARTS) or not all(re.fullmatch(r"#[0-9A-Fa-f]{6}", str(c)) for c in given.values()):
+        sys.exit(f"{name}: colors needs a value such as #FF9900 for each of {', '.join(PARTS)}")
+    return argparse.Namespace(upper=given["frame"], lower=given["frame"], second=given["second"],
+                              third=given["third"], data=given["data"], text=given["text"])
 
 
 def ink(color):
@@ -203,21 +243,36 @@ def summary(tests):
     return width, height, 6, parts
 
 
+def tidy(check):
+    """C9:Black as C9:black."""
+    rule, colon, mode = check.partition(":")
+    return rule.upper() + colon + mode.lower()
+
+
+def listed(names):
+    """The checks for a statement, with the modes of one rule together: C9 (red, black)."""
+    modes = {}
+    for check in names:
+        rule, _, mode = check.partition(":")
+        modes.setdefault(rule, []).append(mode)
+    return ", ".join(rule if "" in m else f"{rule} ({', '.join(dict.fromkeys(m))})" for rule, m in modes.items())
+
+
 def finish(a):
     """Adds the result, the colors and the words to one test."""
-    a.skip, a.fail, a.unchecked = [[rule.upper() for rule in rules] for rules in (a.skip, a.fail, a.unchecked)]
-    a.passed, a.applied = score(checks(a.level), a.skip, a.fail + a.unchecked)
+    a.skip, a.fail, a.unchecked, a.alert_motion = [
+        [tidy(check) for check in names] for names in (a.skip, a.fail, a.unchecked, a.alert_motion)]
+    a.passed, a.applied = score(checks(a.level, a.alert_motion), a.skip, a.fail + a.unchecked)
     a.percent = a.passed * 100 // a.applied
     if measure(a.theme, 7.5) > 85 or measure(a.name, 7.5) > 85:
         sys.exit(f"{a.name}: the name is too long for the badge")
-    a.colors = colors(a.theme)
+    a.colors = own_colors(a.name, a.colors) if a.colors else colors(a.theme)
     if not a.colors:
-        print(f"{a.theme} is not in themes/, so the badge has the colors of {DEFAULT}", file=sys.stderr)
-        a.colors = colors(DEFAULT)
+        sys.exit(f"{a.theme} is not in themes/, so give its own colors, as --help shows")
     a.day = f"{a.date.day} {a.date:%B %Y}"
     look = "*Picard*" if a.look == "picard" else "Classic"
-    failed = f" Except {', '.join(dict.fromkeys(a.fail))}." if a.fail else ""
-    unchecked = f" Not checked: {', '.join(dict.fromkeys(a.unchecked))}." if a.unchecked else ""
+    failed = f" Except {listed(a.fail)}." if a.fail else ""
+    unchecked = f" Not checked: {listed(a.unchecked)}." if a.unchecked else ""
     a.statement = (f"{a.level.capitalize()} level, as of {a.day}. {look} look, {a.theme}. "
                    f"{a.percent}% match: {a.passed} of {a.applied} checks passed.{failed}{unchecked}")
     return a
@@ -231,13 +286,14 @@ def read(path):
         sys.exit("The file needs a list of 2 to 12 tests")
     tests = []
     for entry in entries:
-        extra = set(entry) - {"name", "level", "look", "theme", "date", "skip", "fail", "unchecked"}
+        extra = set(entry) - {"name", "level", "look", "theme", "date", "skip", "fail", "unchecked", "alert_motion", "colors"}
         if extra or not {"level", "look", "theme"} <= set(entry):
-            sys.exit(f"Each test needs level, look and theme, and may have name, date, skip, fail and unchecked: {entry}")
+            sys.exit(f"Each test needs level, look and theme, and may have name, date, skip, fail, unchecked, alert_motion and colors: {entry}")
         if entry["level"] not in LEVELS or entry["look"] not in LOOKS:
             sys.exit(f"The level is one of {', '.join(LEVELS)}, and the look one of {', '.join(LOOKS)}: {entry}")
         day = datetime.date.fromisoformat(entry["date"]) if "date" in entry else datetime.date.today()
         tests.append(finish(argparse.Namespace(**{"name": entry["theme"], "skip": [], "fail": [], "unchecked": [],
+                                                  "alert_motion": [], "colors": None,
                                                   **entry, "date": day})))
     return tests
 
@@ -266,6 +322,10 @@ def main():
     p.add_argument("--fail", nargs="*", default=[], metavar="ID", help="checks that do not pass")
     p.add_argument("--unchecked", nargs="*", default=[], metavar="ID",
                    help="checks that could not be judged. They count as not passed")
+    p.add_argument("--alert-motion", nargs="*", default=[], metavar="ID",
+                   help="motion checks whose motion changes in an alert, so that each counts for every mode")
+    p.add_argument("--colors", nargs="*", default=[], metavar="PART=#RRGGBB",
+                   help=f"the theme's real colors, for {', '.join(PARTS)}")
     p.add_argument("--date", type=datetime.date.fromisoformat, default=datetime.date.today(),
                    help="the day it was checked, as 2027-01-31. Today if left out")
     p.add_argument("--out-dir", default=".", help="the folder to write to. This one if left out")
@@ -273,7 +333,7 @@ def main():
     about = "Tested against lcars-spec, a specification of the LCARS design language: "
 
     if a.tests:
-        if a.level or a.look or a.theme or a.style or a.skip or a.fail or a.unchecked:
+        if a.level or a.look or a.theme or a.style or a.skip or a.fail or a.unchecked or a.alert_motion or a.colors:
             p.error("with --tests, the details of each test go in the file")
         tests = read(a.tests)
         save(a.out_dir, "summary", summary(tests), about + "; ".join(
@@ -286,6 +346,7 @@ def main():
     if not (a.level and a.look and a.theme):
         p.error("--level, --look and --theme are needed, or --tests")
     a.name = a.theme
+    a.colors = dict(color.partition("=")[::2] for color in a.colors)
     finish(a)
     label = (f"{about}{a.percent}% match, {a.passed} of {a.applied} checks passed, "
              f"{a.level.capitalize()} level, {a.theme} theme, {a.day}")
