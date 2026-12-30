@@ -182,8 +182,11 @@ It works out the match percentage, and writes a plaque and a meter in the colors
   ```
 
   `python3 scripts/badge.py --help` shows the file. Never average the results.
-- **Look and theme:** the nearest look, and the theme's name as in `references/themes/`. For a theme that is not
-  there, give the user's own name for it. The badge then has the colors of TNG 2369.
+- **Look and theme:** the nearest look, and the theme's name as in `references/themes/`. For any other theme,
+  give the user's own name for it and its real colors with `--colors`, or `colors` in the file. Read them
+  from the app that was tested. Never use another theme's colors in their place.
+- **Test each theme in its own colors.** Before you measure, check that the screen is drawn in the colors of
+  the theme you name, and not in a default.
 - Say that the percentage is your reading of the checks, that nobody approves it, and which checks the user
   could still make to raise it. Never call a design certified or approved.
 

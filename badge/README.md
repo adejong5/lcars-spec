@@ -52,7 +52,7 @@ Then, either way:
    the checks that could not be judged.
 
 The badge takes its colors from the theme's file in [`tokens/`](../tokens/README.md). If your theme is not
-one of those, it has the colors of TNG 2369.
+one of those, give its own colors with `--colors`, or as `colors` in the file. `--help` shows how.
 
 Make a new badge when your screens change, or when you check against a newer version of the
 specification.

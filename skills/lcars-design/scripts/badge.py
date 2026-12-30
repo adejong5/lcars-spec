@@ -12,6 +12,13 @@ Contrast in an alert is one check for each of the five alerts: C9:black is one o
 five. C8 is the normal state. --alert-motion names the motion checks whose motion changes in an alert, such
 as M5. Each of those counts for normal, red, yellow, blue, gray and black, and M5:red is one of them.
 
+The badge takes the colors of the theme from its file in references/tokens/. For any other theme, or an app
+whose colors differ, give the theme's real colors, as read from the app that was tested:
+
+    --colors frame=#F5DEB3 second=#FFCC66 third=#444A77 data=#CC99CC text=#CC99CC
+
+frame, second and third are the most used colors of the frame. data is for readings, and text for titles.
+
 It writes lcars-plaque.svg and lcars-meter.svg, and prints the lines to paste into a readme.
 
     python3 badge.py --tests tests.json --out-dir results
@@ -20,7 +27,7 @@ This puts several tests in one badge, lcars-summary.svg, with a row for each. Th
 
     [{"name": "Bridge", "level": "console", "look": "classic", "theme": "TNG 2369", "fail": ["N2"]}, ...]
 
-A test can also have skip, unchecked, alert_motion and date. Its name is its theme if left out.
+A test can also have skip, unchecked, alert_motion, date and colors, as {"frame": "#F5DEB3", ...}. Its name is its theme if left out.
 
 It needs Python 3 and nothing else. https://github.com/adejong5/lcars-spec/tree/main/badge explains the badges.
 """
@@ -30,7 +37,7 @@ from html import escape
 HERE = os.path.dirname(os.path.abspath(__file__))
 REFERENCES = os.path.join(HERE, "..", "references")
 REPOSITORY = "https://github.com/adejong5/lcars-spec"
-DEFAULT = "TNG 2369"  # whose colors a theme that is not in themes/ gets
+PARTS = ("frame", "second", "third", "data", "text")  # that a test's own colors are for
 UNLIT = "#333344"
 LEVELS, LOOKS = ("look", "console"), ("classic", "picard")
 ALERTS = ("red", "yellow", "blue", "gray", "black")
@@ -106,6 +113,14 @@ def colors(theme):
     return argparse.Namespace(upper=role("frame", "frame-1"), lower=role("frame", "frame-2"),
                               second=role("second-frame-1"), third=role("second-frame-2", "second-frame-1"),
                               data=role("data"), text=role("text"))
+
+
+def own_colors(name, given):
+    """The colors that a test gives for its theme, instead of those in tokens/."""
+    if set(given) != set(PARTS) or not all(re.fullmatch(r"#[0-9A-Fa-f]{6}", str(c)) for c in given.values()):
+        sys.exit(f"{name}: colors needs a value such as #FF9900 for each of {', '.join(PARTS)}")
+    return argparse.Namespace(upper=given["frame"], lower=given["frame"], second=given["second"],
+                              third=given["third"], data=given["data"], text=given["text"])
 
 
 def ink(color):
@@ -251,10 +266,9 @@ def finish(a):
     a.percent = a.passed * 100 // a.applied
     if measure(a.theme, 7.5) > 85 or measure(a.name, 7.5) > 85:
         sys.exit(f"{a.name}: the name is too long for the badge")
-    a.colors = colors(a.theme)
+    a.colors = own_colors(a.name, a.colors) if a.colors else colors(a.theme)
     if not a.colors:
-        print(f"{a.theme} is not in themes/, so the badge has the colors of {DEFAULT}", file=sys.stderr)
-        a.colors = colors(DEFAULT)
+        sys.exit(f"{a.theme} is not in themes/, so give its own colors, as --help shows")
     a.day = f"{a.date.day} {a.date:%B %Y}"
     look = "*Picard*" if a.look == "picard" else "Classic"
     failed = f" Except {listed(a.fail)}." if a.fail else ""
@@ -272,14 +286,14 @@ def read(path):
         sys.exit("The file needs a list of 2 to 12 tests")
     tests = []
     for entry in entries:
-        extra = set(entry) - {"name", "level", "look", "theme", "date", "skip", "fail", "unchecked", "alert_motion"}
+        extra = set(entry) - {"name", "level", "look", "theme", "date", "skip", "fail", "unchecked", "alert_motion", "colors"}
         if extra or not {"level", "look", "theme"} <= set(entry):
-            sys.exit(f"Each test needs level, look and theme, and may have name, date, skip, fail, unchecked and alert_motion: {entry}")
+            sys.exit(f"Each test needs level, look and theme, and may have name, date, skip, fail, unchecked, alert_motion and colors: {entry}")
         if entry["level"] not in LEVELS or entry["look"] not in LOOKS:
             sys.exit(f"The level is one of {', '.join(LEVELS)}, and the look one of {', '.join(LOOKS)}: {entry}")
         day = datetime.date.fromisoformat(entry["date"]) if "date" in entry else datetime.date.today()
         tests.append(finish(argparse.Namespace(**{"name": entry["theme"], "skip": [], "fail": [], "unchecked": [],
-                                                  "alert_motion": [],
+                                                  "alert_motion": [], "colors": None,
                                                   **entry, "date": day})))
     return tests
 
@@ -310,6 +324,8 @@ def main():
                    help="checks that could not be judged. They count as not passed")
     p.add_argument("--alert-motion", nargs="*", default=[], metavar="ID",
                    help="motion checks whose motion changes in an alert, so that each counts for every mode")
+    p.add_argument("--colors", nargs="*", default=[], metavar="PART=#RRGGBB",
+                   help=f"the theme's real colors, for {', '.join(PARTS)}")
     p.add_argument("--date", type=datetime.date.fromisoformat, default=datetime.date.today(),
                    help="the day it was checked, as 2027-01-31. Today if left out")
     p.add_argument("--out-dir", default=".", help="the folder to write to. This one if left out")
@@ -317,7 +333,7 @@ def main():
     about = "Tested against lcars-spec, a specification of the LCARS design language: "
 
     if a.tests:
-        if a.level or a.look or a.theme or a.style or a.skip or a.fail or a.unchecked or a.alert_motion:
+        if a.level or a.look or a.theme or a.style or a.skip or a.fail or a.unchecked or a.alert_motion or a.colors:
             p.error("with --tests, the details of each test go in the file")
         tests = read(a.tests)
         save(a.out_dir, "summary", summary(tests), about + "; ".join(
@@ -330,6 +346,7 @@ def main():
     if not (a.level and a.look and a.theme):
         p.error("--level, --look and --theme are needed, or --tests")
     a.name = a.theme
+    a.colors = dict(color.partition("=")[::2] for color in a.colors)
     finish(a)
     label = (f"{about}{a.percent}% match, {a.passed} of {a.applied} checks passed, "
              f"{a.level.capitalize()} level, {a.theme} theme, {a.day}")
