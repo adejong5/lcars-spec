@@ -30,3 +30,8 @@
 
 [htmlcars](https://xiphoseer.de/htmlcars/colors.html) has a different Voyager palette of ten colors, credited
 to gtjlcars.de. It shares no value with this one.
+
+## Where an image differs
+
+[`voy-think-tank-1`](../library/stills/voy-think-tank-1.md) is a *Voyager* display with violet and mauve
+blocks. This theme has neither color. The image fits [TNG 2369](tng-2369.md) better.

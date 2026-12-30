@@ -123,5 +123,27 @@
     "spec/spacing.md#s1-two-gap-sizes-narrow-and-wide": "ed7cd6aaddb5",
     "spec/typography.md#t10-text-in-a-bar-is-sized-by-its-job": "8dcfb209b2cd",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad"
+  },
+  "voy-think-tank-1": {
+    "spec/components/README.md": "2fd11b2350ae",
+    "spec/components/elbow.md": "9a8ebd7594b0",
+    "spec/components/map.md": "c18b9b05ef5b",
+    "spec/components/number-table.md": "570c9d94b17f",
+    "spec/components/pill.md": "4685fdc9c00b",
+    "spec/components/segmented-bar.md": "c8ea436f5d32",
+    "spec/components/sidebar.md": "24afba4dbe90",
+    "spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width": "199f26030319",
+    "spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve": "39f50ef27259",
+    "spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high": "409fcbd85424",
+    "spec/layouts/data-screen.md": "cc08e6a220af",
+    "spec/looks.md#k4-there-are-two-looks": "2ed56c605a13",
+    "spec/motion.md#m1-at-rest-only-small-parts-move": "198a57d65493",
+    "spec/patterns/pill-grid.md": "b47052d88419",
+    "spec/patterns/readings-table.md": "f988d535d1ac",
+    "spec/patterns/split-header.md": "954d5bc48df4",
+    "spec/principles.md#l4-color-is-flat": "8bddba3f3376",
+    "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
+    "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776",
+    "spec/vocabulary.md": "5b30d5a6f413"
   }
 }

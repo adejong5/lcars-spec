@@ -26,5 +26,6 @@ Runs down one edge as a stack of blocks. It holds navigation and may hold switch
 [`tng-the-big-goodbye-1`](../../library/stills/tng-the-big-goodbye-1.md),
 [`ds9-emissary-1`](../../library/stills/ds9-emissary-1.md),
 [`ds9-emissary-2`](../../library/stills/ds9-emissary-2.md).
+Also [`voy-think-tank-1`](../../library/stills/voy-think-tank-1.md).
 
 **From:** Duotronic for named and inert blocks. ESP32, Web and R for the column. LCARdS for the sizes and the *Picard* columns.

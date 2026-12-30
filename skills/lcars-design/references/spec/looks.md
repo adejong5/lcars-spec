@@ -46,6 +46,7 @@ Nine*, *Voyager*, the films and *Lower Decks* are themes of the classic look.
 - **Standing:** Adopted. The number of looks was a [settled conflict](#settled-conflicts).
 - **Shown in:** [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), which share the
   header of [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md), down to the thin segment in the lower bar.
+  [`voy-think-tank-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/voy-think-tank-1.md) has the same split header and segmented bars, in *Voyager*.
 
 ### K5. The look sets how many colors a frame has
 

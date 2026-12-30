@@ -18,6 +18,8 @@ line.
   still screen leaves blinking free to mean something.
 - **From:** LCARdS.
 - **Standing:** Adopted.
+- **Shown in:** [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md), whose growing spheres cover about 3.5% of
+  the screen at their largest.
 - **Differs in:** [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), whose spreading rings cover about 8% of
   the screen.
 

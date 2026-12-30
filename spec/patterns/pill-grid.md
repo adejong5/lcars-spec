@@ -23,8 +23,10 @@ Sets out many controls of one system so that each can be found again.
 - A grid that mixes pills that act and pills that only show something.
 
 **Shown in:** [`tng-descent-p2`](../../library/stills/tng-descent-p2.md), for the rows and the columns.
+Also [`voy-think-tank-1`](../../library/stills/voy-think-tank-1.md), for pills that are round at both ends.
 
 **Differs in:** the same image. The colors are mixed without groups, and one column of pills is flat on the
 left, beside a column of small blocks. In [`tng-the-big-goodbye-1`](../../library/stills/tng-the-big-goodbye-1.md), the pills that start a column are flat on the left.
+In [`voy-think-tank-1`](../../library/stills/voy-think-tank-1.md), each of four pills has its own color.
 
 **From:** LCARdS for the numbers and the groups. Duotronic for grids of one to three columns.

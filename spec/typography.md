@@ -66,6 +66,7 @@ about 3 to 4% of the screen's height in the *Picard* look, and 6 to 7% in the cl
   [`tng-descent-p1`](../library/stills/tng-descent-p1.md). Its title is a little smaller, at about 5%.
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md) has a larger one, at about 9%.
   [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md), at about 7%.
+  Also [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md), at about 7.5%.
 
 ### T5. Text is never smaller than its reader can see
 
@@ -121,6 +122,7 @@ left-aligned when the value comes first.
   [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
   [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md), for the titles, the sidebars and the readout rows.
   [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), for the names on its console and its sidebar.
+  [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md), for the title, the sidebar and the pills.
 - **Differs in:** [`tng-descent-p2`](../library/stills/tng-descent-p2.md), whose pills have their names low on the left.
 
 ### T8. Long labels are shortened, never shrunk

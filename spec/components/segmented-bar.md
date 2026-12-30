@@ -22,5 +22,6 @@ Breaks a long bar into pieces of different color and length.
 [`tng-encounter-at-farpoint-1`](../../library/stills/tng-encounter-at-farpoint-1.md),
 [`ds9-emissary-1`](../../library/stills/ds9-emissary-1.md),
 [`ds9-emissary-2`](../../library/stills/ds9-emissary-2.md).
+Also [`voy-think-tank-1`](../../library/stills/voy-think-tank-1.md).
 
 **From:** LCARdS, which uses two to four. Duotronic, which uses five.

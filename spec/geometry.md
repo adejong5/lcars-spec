@@ -35,6 +35,7 @@ Both of an elbow's curves must be circular, not elliptical.
 - **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md), and [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
   with outer curves of about a third. [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md), with about two thirds.
   [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md), with about 0.6.
+  Also [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md).
 
 ### G3. The inner curve is about half the outer curve
 
@@ -46,6 +47,7 @@ An elbow's inner curve should have a radius of about half its outer curve.
 - **Differs in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md), whose inner curve is about 0.7 of the outer one.
 - **Shown in:** [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
   [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md).
+  Also [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md).
 
 ### G4. A thin band keeps its width round the bend
 
@@ -109,6 +111,7 @@ is an exception.
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
   [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
   [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](../library/stills/ds9-emissary-2.md).
+  Also [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md), at about 7 times.
 
 ## What the sources use
 

@@ -22,5 +22,6 @@ Does one thing when pressed.
 - A word for the state, such as ON ([B2](README.md#showing-the-state)).
 
 **Shown in:** [`tng-descent-p2`](../../library/stills/tng-descent-p2.md).
+Also [`voy-think-tank-1`](../../library/stills/voy-think-tank-1.md), with the names at the lower right.
 
 **From:** Duotronic, LCARdS, ESP32, Web and R.

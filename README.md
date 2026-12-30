@@ -49,7 +49,7 @@ Every chapter has a first draft. [Conformance](spec/conformance.md) lists what a
 | [Vocabulary](spec/vocabulary.md) | Draft. The names of the parts of a screen |
 | [Themes](themes/README.md) | Ten themes with color values, six colors matched to an image |
 | [Design skill](skills/lcars-design/README.md) | First version. Lets an AI agent design and review screens with this specification |
-| [Library](library/README.md) | Seven images and one clip from *The Next Generation* and *Deep Space Nine*, described and measured. More are wanted |
+| [Library](library/README.md) | Eight images and two clips from *The Next Generation*, *Deep Space Nine* and *Voyager*, described and measured. More are wanted |
 
 ## Feedback
 

@@ -132,6 +132,7 @@ still flat. So is a map, chart or schematic that does not move.
   its own engine shades each elbow slightly from corner to corner.
 - **Shown in:** [`ds9-starship-down-1`](../library/stills/ds9-starship-down-1.md), for an animation. The rings of its scan
   fade from their outer edge to black, and the rest of the screen is flat.
+  So are the spheres on the map in [`voy-think-tank-1`](../library/stills/voy-think-tank-1.md).
 
 ### L5. Free ends are round, joined ends are square
 
