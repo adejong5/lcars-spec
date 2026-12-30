@@ -19,6 +19,8 @@ Puts the numbers that matter beside the title, in space that would otherwise be 
 - A box around the table.
 - Numbers that mean nothing. That is a [cascade as filler](cascade-filler.md).
 
-**Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md), with the table below the title and not beside it.
+**Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md),
+[`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and
+[`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), each with the table below the title and not beside it.
 
 **From:** LCARdS.

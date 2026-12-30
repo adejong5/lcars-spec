@@ -19,6 +19,8 @@ Parts the title from the content with two bars, one above the other.
 - More than a wide gap between the two bars ([S1](../spacing.md#s1-two-gap-sizes-narrow-and-wide)). They then read as two frames.
 - Content between the bars and the title that belongs to the main display.
 
-**Shown in:** [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md).
+**Shown in:** [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md),
+[`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md),
+[`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md).
 
 **From:** LCARdS and Duotronic, whose main layout has this header.

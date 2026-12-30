@@ -22,6 +22,8 @@ Each image has a page, with the picture at the top and what it shows and measure
 | [`tng-descent-p2`](stills/tng-descent-p2.md) | B | *The Next Generation* | "Descent" and "Interface" | – | A grid of pills on both sides of a tall block, with large numbers | Pill, pill grid | The same listing | 1466 × 592 |
 | [`tng-the-big-goodbye-1`](stills/tng-the-big-goodbye-1.md) | A | *The Next Generation* | "The Big Goodbye" | Not known | The holodeck control panel | Bezel, text bar, bar, sidebar, title in a bar | Screen grab, marked yourprops.com | 694 × 530 |
 | [`tng-encounter-at-farpoint-1`](stills/tng-encounter-at-farpoint-1.md) | A | *The Next Generation* | "Encounter at Farpoint" | Not known | An analysis display among others on a wall | Data screen, split header, segmented bar, sidebar, levels, map | Screen grab | 1436 × 1080 |
+| [`ds9-emissary-1`](stills/ds9-emissary-1.md) | A | *Deep Space Nine* | "Emissary" | Not known | A runabout's navigation scan, beside a column of pills | Data screen, split header, segmented bar, sidebar, number table, map, pill | Screen capture | 1404 × 1080 |
+| [`ds9-emissary-2`](stills/ds9-emissary-2.md) | A | *Deep Space Nine* | "Emissary" | Not known | A runabout's systems allocation, beside the same pills | Bar chart, data screen, split header, segmented bar, sidebar, number table, pill | Screen capture | 1404 × 1080 |
 
 ## Clips
 

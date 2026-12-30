@@ -18,4 +18,7 @@ Holds one piece of content between two facing pieces, open at the sides.
 - Two brackets of different shape around one thing.
 - A bracket around a control. It marks something to read or look at.
 
+**Differs in:** [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), a classic screen whose three nested
+brackets stand on their sides, open at the top and the bottom.
+
 **From:** R, CSS and Duotronic for the shape. LCARdS for the *Picard* form.

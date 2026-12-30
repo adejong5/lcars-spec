@@ -21,6 +21,7 @@ Shows where things are, and picks one of them out.
 - Every point named in large text.
 
 **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md),
-[`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md).
+[`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md),
+[`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md).
 
 **From:** Duotronic for the planet and its reticle. LCARdS for the rings, the sweeping line and the names. The point about pins is this specification's own.

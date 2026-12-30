@@ -23,4 +23,8 @@ Does one thing when pressed.
 
 **Shown in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md).
 
+**Differs in:** [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and
+[`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), where a large number splits each pill in two. With the
+number, a pill is almost five times as wide as it is tall. The names are low on the left.
+
 **From:** Duotronic, LCARdS, ESP32, Web and R.

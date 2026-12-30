@@ -25,6 +25,8 @@ Sets out many controls of one system so that each can be found again.
 **Shown in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md), for the rows, the columns and the large numbers.
 
 **Differs in:** the same image. The pills next to a vertical gap are flat on that side, and the colors
-are mixed without groups. In [`tng-the-big-goodbye-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-the-big-goodbye-1.md), the pills that start a column are flat on the left.
+are mixed without groups. In [`tng-the-big-goodbye-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-the-big-goodbye-1.md), the pills that start a column are flat on the left. In
+[`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md),
+every pill has a number of its own, set in a break in the pill, and the colors are mixed without groups.
 
 **From:** LCARdS for the numbers and the groups. Duotronic for grids of one to three columns.

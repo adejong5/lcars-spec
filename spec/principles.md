@@ -80,7 +80,9 @@ The background must be pure black, and content must sit on black, not on colored
 - **Standing:** Adopted.
 - **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md),
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
-  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md).
+  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
+  [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md).
+- **Differs in:** the last of these, where the area inside each bracket is dark gray.
 
 ### L2. Elbows make the frame
 
@@ -95,7 +97,8 @@ halves.
   [settled conflicts](#settled-conflicts).
 - **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md),
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
-  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md).
+  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
+  [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md).
 
 ### L3. Black gaps part the pieces
 
@@ -107,7 +110,8 @@ Long bars and sidebars should be split into pieces of different lengths.
 - **Standing:** Adopted. The size of the gap is left to the measures chapters.
 - **Shown in:** [`tng-descent-p1`](../library/stills/tng-descent-p1.md),
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
-  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md).
+  [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
+  [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md).
 
 ### L4. Color is flat
 
@@ -133,7 +137,8 @@ edge of the screen, should be square.
 - **From:** ESP32 and Duotronic for the cap. ESP32 for the joined end. LCARdS for the edge of
   the screen.
 - **Standing:** Adopted, as a combination of the three.
-- **Shown in:** [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md).
+- **Shown in:** [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
+  and [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), where a number splits each pill.
 
 ### L6. Text is condensed capitals
 
