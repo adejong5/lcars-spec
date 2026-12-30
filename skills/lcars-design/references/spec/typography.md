@@ -53,7 +53,6 @@ any project ship it. Tungsten may be used by those who have it.
 - **From:** LCARdS for both. Its guide measures blocks of about 64 by 24 pixels, and its standard
   button is 56 pixels tall with 16-pixel text. Duotronic for the button, at 24%.
 - **Standing:** Adopted. Button text was a [settled conflict](#settled-conflicts).
-- **Shown in:** [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), for the names on its pills.
 
 ### T4. A screen has one large title
 
@@ -106,7 +105,7 @@ should all have the same width.
 - **Standing:** Adopted. The equal decimal places are this specification's own.
 - **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md), in the tables at its left and right.
   [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md), in the numbers at the left.
-  [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), in the numbers between the pills.
+  [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), in the numbers of its readout rows.
 - **Differs in:** `tng-descent-p1`, whose upper table lines up on the left.
 
 ### T7. Text sits on the right
@@ -120,7 +119,9 @@ right-aligned.
 - **Shown in:** [`tng-descent-p1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p1.md),
   [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md),
   [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md), [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), for the titles and the sidebars.
-- **Differs in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md), [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), whose pills have their names low on the left.
+- **Differs in:** [`tng-descent-p2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-descent-p2.md), whose pills have their names low on the left.
+  [`ds9-emissary-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), whose readout rows
+  have their codes on the left, next to the number.
 
 ### T8. Long labels are shortened, never shrunk
 

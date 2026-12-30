@@ -1,6 +1,6 @@
 # Runabout systems allocation, from "Emissary"
 
-![A runabout panel: a monitor titled SPACECRAFT SYSTEMS PRIORITY ALLOCATION with five bars made of cells, beside a column of blue and gray pills with large numbers](ds9-emissary-2.jpg)
+![A runabout panel: a monitor titled SPACECRAFT SYSTEMS PRIORITY ALLOCATION with five bars made of cells, beside a column of blue and gray readouts with large numbers](ds9-emissary-2.jpg)
 
 From *Star Trek: Deep Space Nine*, "Emissary". © CBS Studios Inc.
 
@@ -11,14 +11,14 @@ From *Star Trek: Deep Space Nine*, "Emissary". © CBS Studios Inc.
 | **Series or film** | *Deep Space Nine* |
 | **Episode** | "Emissary", season 1, episode 1 |
 | **Time** | Not known |
-| **Example of** | Bar chart, data screen, split header, segmented bar, sidebar, number table, pill |
+| **Example of** | Bar chart, data screen, split header, segmented bar, sidebar, number table, readout row |
 | **Captured from** | Screen capture, with the player's black bars at the sides cut off |
 | **Size** | 1404 × 1080 pixels |
 
 ## What it shows
 
 The same kind of panel as in [`ds9-emissary-1`](ds9-emissary-1.md), closer up and slightly tilted. The
-column of pills has the same numbers and colors.
+column of readouts has the same numbers and colors.
 
 - **Header of the monitor:** the same as in the other image, with the title SPACECRAFT SYSTEMS PRIORITY
   ALLOCATION.
@@ -43,6 +43,6 @@ The monitor is blurred, so its measures are rough.
 
 As in the other image, **the blending on the monitor is no evidence about flat color
 ([L4](../../spec/principles.md#l4-color-is-flat))**. The sidebar here goes from yellow through green to orange,
-across blocks and within them, and the bars fade from violet to pink. The pills beside the monitor are flat.
+across blocks and within them, and the bars fade from violet to pink. The readouts beside the monitor are flat.
 
-The pills are blue, about `#355388`, and gray, about `#696B72`.
+The readouts are blue, about `#355388`, and gray, about `#696B72`.

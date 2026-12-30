@@ -82,7 +82,6 @@ The background must be pure black, and content must sit on black, not on colored
   [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
   [`tng-encounter-at-farpoint-1`](../library/stills/tng-encounter-at-farpoint-1.md),
   [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md).
-- **Differs in:** the last of these, where the area inside each bracket is dark gray.
 
 ### L2. Elbows make the frame
 
@@ -138,7 +137,7 @@ edge of the screen, should be square.
   the screen.
 - **Standing:** Adopted, as a combination of the three.
 - **Shown in:** [`tng-the-big-goodbye-1`](../library/stills/tng-the-big-goodbye-1.md),
-  and [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), where a number splits each pill.
+  and [`ds9-emissary-1`](../library/stills/ds9-emissary-1.md), in its readout rows.
 
 ### L6. Text is condensed capitals
 
