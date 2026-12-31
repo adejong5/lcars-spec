@@ -84,7 +84,7 @@
     "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776"
   },
   "tng-encounter-at-farpoint-1": {
-    "spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance": "9628b70e7c50",
+    "spec/color.md#c6-levels-read-as-low-medium-and-high-at-a-glance": "3715c667ab0f",
     "spec/components/banner.md": "04f7326aac80",
     "spec/components/elbow.md": "9a8ebd7594b0",
     "spec/components/level-meter.md": "2ee329fc85ed",
@@ -145,6 +145,6 @@
     "spec/principles.md#l4-color-is-flat": "8bddba3f3376",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
     "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776",
-    "spec/vocabulary.md": "641dd8bfa5c5"
+    "spec/vocabulary.md": "e65fe3ad5978"
   }
 }

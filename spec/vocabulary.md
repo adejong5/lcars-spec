@@ -68,7 +68,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Role** | A job a color does on a screen, such as the frame, text, the accent or an alert | role | role | `lcars-ui-*` and `lcars-card-*` variables | ESP32: color role. Rulebook: meaning |
 | **Theme** | An assignment of palette colors to roles | theme | theme | theme | ESP32, SDK, R: theme |
 | **Look** | The style of one production era, covering proportions and density as well as color | – | look | – | ESP32: series. Web: era |
-| **Level colors** | The colors that grade a value as low, medium or high. They belong to the theme | level colors | – | – | Rulebook: alert colors |
+| **Level colors** | The colors that grade a value as low, medium or high. They belong to the theme, except in a range of colors on a slider or gauge | level colors | – | – | Rulebook: alert colors |
 | **State colors** | The colors that show whether a thing is on, off or unavailable. They belong to the theme | toggle colors | state colors | – | – |
 
 ## Screens
