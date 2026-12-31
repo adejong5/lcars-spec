@@ -41,7 +41,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Gap** | The black space between two neighboring parts | gap | gap | – | ESP32: gap. Web: gap. Rulebook: frame gap. Modern: seam |
 | **Divider** | A thin black line that splits one colored part in two | divider | – | – | CSS: divider |
 | **Content area** | The space inside the frame, where everything that is not frame goes | content | canvas | – | ESP32: content area |
-| **Main display** | The largest single display in the content area | – | main display | – | – |
+| **Main display** | The largest part of the content area: a single display, or an even group of sliders, charts or pictures | – | main display | – | – |
 | **Bezel** | A smaller frame of elbows around a group inside the content area | bezel | frame | a stack of `header-*`, `middle-*` and `footer-*` cards | Rulebook: thin-line frame |
 | **Contained** | Said of a bezel that has a column on both its left and its right. A bezel can also have a column on the left only, on the right only, or on neither side | – | – | contained (`*-contained`), beside `*-left`, `*-right` and `*-open` | – |
 | **Bracket** | A pair of facing elbows that hold content between them, open on the other two sides | bracket frame | bracket frame | – | Rulebook: bracket. R: bracket. CSS: bracket |

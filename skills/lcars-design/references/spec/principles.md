@@ -170,7 +170,8 @@ colors.
 ### L8. Many small parts surround one large one
 
 A screen should be built from many small parts of fixed size around one main display that takes
-the remaining space.
+the remaining space. The main display may be a group of sliders, charts or pictures
+([Y1](layouts/README.md#regions)).
 
 - **Why:** LCARdS finds that this matters more than color, and that parts too big and too few
   are what most often make a screen look fan-made.

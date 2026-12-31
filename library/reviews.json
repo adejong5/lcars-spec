@@ -34,6 +34,7 @@
     "spec/geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width": "199f26030319",
     "spec/geometry.md#g3-the-inner-curve-is-about-half-the-outer-curve": "39f50ef27259",
     "spec/geometry.md#g9-an-elbow-is-two-to-nine-times-as-wide-as-its-bar-is-high": "409fcbd85424",
+    "spec/layouts/README.md": "23b449567c33",
     "spec/layouts/data-screen.md": "cc08e6a220af",
     "spec/looks.md#k4-there-are-two-looks": "2ed56c605a13",
     "spec/looks.md#the-two-profiles": "e3d708f6cb16",
@@ -144,6 +145,6 @@
     "spec/principles.md#l4-color-is-flat": "8bddba3f3376",
     "spec/typography.md#t4-a-screen-has-one-large-title": "56d41e0caaad",
     "spec/typography.md#t7-text-sits-on-the-right": "917ab47be776",
-    "spec/vocabulary.md": "5b30d5a6f413"
+    "spec/vocabulary.md": "641dd8bfa5c5"
   }
 }
