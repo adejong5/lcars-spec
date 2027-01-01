@@ -46,7 +46,7 @@ The current control and the current page must look visibly different from the ot
 
 ### X7. On a readout, color is never the only sign
 
-A state or a level on a readout must also be shown by a word, a number, a shape or a place. A control
+A state or a level on a [readout](vocabulary.md#the-parts) must also be shown by a word, a number, a shape or a place. A control
 shows its state without text ([B2](components/README.md#showing-the-state)). Gold beside
 red-orange and pale blue beside lilac are the pairs most easily confused.
 

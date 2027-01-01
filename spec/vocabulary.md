@@ -53,7 +53,8 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Component** | A reusable part with a defined look and job | component | card | card | ESP32, R: widget. SDK: element. Web, Modern: component |
 | **Pill** | A shape with both ends fully rounded | pill | pill, lozenge | lozenge (`button-lozenge`) | ESP32: pill button. Web, Rulebook, Modern: pill. R: pill. SDK: oval, round button |
 | **Control** | A component that acts when pressed or moved | control | control | button | Rulebook: control, operable. Web: button |
-| **Readout** | A component that shows a value and does nothing when pressed | read-only display, readout | readout, reading | – | Rulebook, Web: readout. ESP32: value and label, status row |
+| **Readout** | A component that shows a state and does nothing when pressed | read-only display, readout | readout, reading | – | Rulebook, Web: readout. ESP32: value and label, status row |
+| **State** | What a thing is at the moment: on, off or unavailable, another word such as open or charging, or a number such as a temperature | state | state | – | – |
 | **Text bar** | A bar that carries a section's title | text bar | header bar with a title | header card with a heading | Web: title bar. SDK: title. R: header |
 | **Banner** | The title of the whole screen | banner | header text | header text | Web: title |
 | **Name** | The text that says what a component is | name | name | – | Rulebook: label |
@@ -69,7 +70,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Theme** | An assignment of palette colors to roles | theme | theme | theme | ESP32, SDK, R: theme |
 | **Look** | The style of one production era, covering proportions and density as well as color | – | look | – | ESP32: series. Web: era |
 | **Level colors** | The colors that grade a value as low, medium or high. They belong to the theme, except in a range of colors on a slider or gauge | level colors | – | – | Rulebook: alert colors |
-| **State colors** | The colors that show whether a thing is on, off or unavailable. They belong to the theme | toggle colors | state colors | – | – |
+| **State colors** | The colors that show whether a thing is on, off or unavailable. They belong to the theme. Other states need no color of their own | toggle colors | state colors | – | – |
 
 ## Screens
 
@@ -124,5 +125,5 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 |---|---|---|
 | Are a sweep and an elbow the same thing? | No. A sweep is the whole band, and an elbow is one turn in it | LCARdS's display sweep runs along the top, down the side and back along the bottom, so one sweep can hold two elbows |
 | Do name and label match LCARdS's fields? | Name does. LCARdS splits the secondary text into two fields, `state` and `label`, and both are labels here | LCARdS's `label` holds a code by default, and a code is already one of the things a label can carry |
-| Does one term cover level colors and state colors? | No. Each has its own term | A level grades a value as low, medium or high. A state is on, off or unavailable |
+| Does one term cover level colors and state colors? | No. Each has its own term | Level colors grade a value as low, medium or high. State colors show on, off or unavailable |
 | Upper and lower, or top and bottom? | Upper and lower, for a frame's bars and elbows | Duotronic LCARS uses them. Its two elbows can sit one above the other near the top of a screen, where "bottom" would mislead |
