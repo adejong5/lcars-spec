@@ -53,7 +53,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](https://github.com/adej
 | **Component** | A reusable part with a defined look and job | component | card | card | ESP32, R: widget. SDK: element. Web, Modern: component |
 | **Pill** | A shape with both ends fully rounded | pill | pill, lozenge | lozenge (`button-lozenge`) | ESP32: pill button. Web, Rulebook, Modern: pill. R: pill. SDK: oval, round button |
 | **Control** | A component that acts when pressed or moved | control | control | button | Rulebook: control, operable. Web: button |
-| **Readout** | A component that shows a value and does nothing when pressed | read-only display, readout | readout, reading | – | Rulebook, Web: readout. ESP32: value and label, status row |
+| **Readout** | A component that shows a state and does nothing when pressed | read-only display, readout | readout, reading | – | Rulebook, Web: readout. ESP32: value and label, status row |
 | **Text bar** | A bar that carries a section's title | text bar | header bar with a title | header card with a heading | Web: title bar. SDK: title. R: header |
 | **Banner** | The title of the whole screen | banner | header text | header text | Web: title |
 | **Name** | The text that says what a component is | name | name | – | Rulebook: label |
