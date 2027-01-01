@@ -669,7 +669,7 @@ def measure(d, args):
         shades = [hexa(c) for c in rest if shade_of(c, palette | shared)]
         other = [hexa(c) for c in rest if not shade_of(c, palette | shared)]
         if other:
-            say("CHECK", "L7", f"Not in {args.theme}: {', '.join(other)}")
+            say("CHECK", "L7", f"Not in {args.theme}: {', '.join(other)}. Only a picture, or the range of colors on a slider or gauge, may use these")
         else:
             say("PASS", "L7", f"Every color is in {args.theme}, or a darker shade of one")
         if shades:

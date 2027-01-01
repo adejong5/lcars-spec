@@ -161,16 +161,18 @@ use mixed case.
 
 Every color on a screen should come from its theme's palette. A theme changes which color
 plays a role, never what the role means. A [picture of a real thing](#l4-color-is-flat) keeps its own
-colors.
+colors. The range of colors on a slider or gauge may come from outside the palette
+([C6](color.md#c6-levels-read-as-low-medium-and-high-at-a-glance)).
 
 - **Why:** a few related colors, repeated, hold a dense screen together.
 - **From:** LCARdS, Duotronic, HA-LCARS, Web.
-- **Standing:** Adopted.
+- **Standing:** Adopted. The exemptions are the maintainer's.
 
 ### L8. Many small parts surround one large one
 
 A screen should be built from many small parts of fixed size around one main display that takes
-the remaining space.
+the remaining space. The main display may be a group of sliders, charts or pictures
+([Y1](layouts/README.md#regions)).
 
 - **Why:** LCARdS finds that this matters more than color, and that parts too big and too few
   are what most often make a screen look fan-made.

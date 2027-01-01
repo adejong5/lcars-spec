@@ -6,9 +6,12 @@ level colors and state colors are defined in the [vocabulary](vocabulary.md#colo
 rule is in [Conventions](conventions.md).
 
 Three rules elsewhere come first. The background is black
-([L1](principles.md#l1-the-background-is-black)), every color comes from the theme's palette
+([L1](principles.md#l1-the-background-is-black)), colors come from the theme's palette
 ([L7](principles.md#l7-colors-come-from-one-named-palette)), and color is given by role
 ([P3](principles.md#p3-color-is-assigned-by-role)).
+
+That color is never the only sign on a readout is a rule on accessibility,
+[X7](accessibility.md#x7-on-a-readout-color-is-never-the-only-sign). Its id was C7.
 
 ## Roles
 
@@ -85,29 +88,23 @@ reader should see at once which one is low and which is high, without a key. Two
 Three colors with no clear order do not. The colors must change in flat steps, as separate blocks, and
 not blend into each other.
 
+**A slider or gauge may use a range of colors instead,** from the color of its low value to the color of its
+high one. A pill slider may take dozens of shades, such as from green to red. These colors need not come
+from the theme. The range still changes in flat steps, one color to each pill or block.
+
 A theme that sets no level colors can use Duotronic's: `ice` (`#99CCFF`), `gold` (`#FFAA00`) and `mars`
 (`#FF2200`).
 
 - **Why:** the order carries the meaning. A reader who has never seen the screen can still tell a high
   reading from a low one.
 - **From:** Duotronic for the order from cool to hot. Web for the flat steps. ESP32 marks good, warning
-  and error the same way, with blue, gold and red. The order from dark to light is the maintainer's.
+  and error the same way, with blue, gold and red. The order from dark to light, and
+  the range of colors, are the maintainer's.
 - **Standing:** Adopted. Whether every theme shares the same three colors, and whether a gauge may
   blend, were [settled conflicts](#settled-conflicts).
 - **Shown in:** [`tng-encounter-at-farpoint-1`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/tng-encounter-at-farpoint-1.md), whose
   level bars step from a dark violet to a bright yellow, and whose map goes from dark blue through
   violet to yellow.
-
-### C7. On a readout, color is never the only sign
-
-A state or a level on a readout must also be shown by a word, a number, a shape or a place. A control
-shows its state without text ([B2](components/README.md#showing-the-state)). Gold beside
-red-orange and pale blue beside lilac are the pairs most easily confused.
-
-- **Why:** many people cannot tell some of these colors apart, and a screen may be seen in poor
-  light.
-- **From:** Web. The maintainer for the exception.
-- **Standing:** Adopted.
 
 ## Text and contrast
 
@@ -146,7 +143,7 @@ in one of them needs white text, and they should not be used for text on black:
 During an alert, the frame, the second frame colors, the accent and the data colors should all move
 to the alert's color, as [C10](#c10-there-are-five-alerts) describes. They should stay different
 shades, so that the parts can still be told apart. Level colors shift too, so a gauge depends on
-[C7](#c7-on-a-readout-color-is-never-the-only-sign) during an alert. Controls that can be used must still meet
+[X7](accessibility.md#x7-on-a-readout-color-is-never-the-only-sign) during an alert. Controls that can be used must still meet
 [C8](#c8-usable-controls-have-a-contrast-of-at-least-45-to-1).
 
 - **Why:** the alert has to be seen from anywhere in the room, whichever part of the screen is in
@@ -210,5 +207,5 @@ The maintainer's choices, with the positions that were considered.
 | What a color family means | ESP32 fixes it by job: warm for the frame, blue for data, purple for the accent. Web fixes it by department, such as gold for command and blue for science. LCARdS, HA-LCARS and Duotronic let each theme choose | Each theme chooses (C3) |
 | What an alert recolors | LCARdS, Duotronic and ESP32 change every color. HA-LCARS keeps some parts silver. Web changes the golds and the pale blue, and leaves the rest | Every color shifts (C9) |
 | Which alerts there are | LCARdS and Duotronic have red, yellow, blue, gray and black. HA-LCARS has red, yellow and blue. ESP32 and Web have only red | All five (C10) |
-| Level colors | Duotronic's guide fixes one set for every theme, but three of its own themes change them | Each theme may choose, if the order is clear at a glance (C6) |
+| Level colors | Duotronic's guide fixes one set for every theme, but three of its own themes change them | Each theme may choose, if the order is clear at a glance. A slider or gauge may use a range of colors from outside the theme (C6) |
 | Graded gauges | Duotronic's pill gauge blends its fill from low to high. Web forbids gradients everywhere | Flat steps, with no blend (C6) |

@@ -84,7 +84,7 @@ each mode, and each result counts as one check:
 | ☐ | Every part is filled with flat color: no gradient, shadow, bevel or glow, except in a picture of a real thing or an animation that shows information | [L4](principles.md#l4-color-is-flat) |
 | ☐ | The curves are circular, and every cap is a half circle | [G2](geometry.md#g2-the-outer-curve-is-a-third-to-two-thirds-of-the-bar-width), [G6](geometry.md#g6-a-cap-is-half-a-circle) |
 | ☐ | Nothing touches an elbow's inner curve | [S2](spacing.md#s2-content-clears-the-inner-curve) |
-| ☐ | There is a banner, and one part is clearly the largest, unless the screen is a tile wall | [Y1](layouts/README.md#regions) |
+| ☐ | There is a banner, and one part is clearly the largest, unless the screen is a tile wall. An even group of sliders, charts or pictures counts as one part | [Y1](layouts/README.md#regions) |
 
 ### Text
 
@@ -102,8 +102,8 @@ each mode, and each result counts as one check:
 |---|---|---|
 | ☐ | The theme has a color for every role | [C1](color.md#c1-a-theme-fills-these-roles) |
 | ☐ | Alert and level colors are not used as decoration, and alert colors mean the same everywhere | [P3](principles.md#p3-color-is-assigned-by-role) |
-| ☐ | Levels can be told apart at a glance as low, medium and high, and change in flat steps | [C6](color.md#c6-levels-read-as-low-medium-and-high-at-a-glance) |
-| ☐ | Every state and level on a readout is also shown by a word, a number, a shape or a place | [C7](color.md#c7-on-a-readout-color-is-never-the-only-sign) |
+| ☐ | Levels can be told apart at a glance as low, medium and high, and change in flat steps. A slider or gauge may run through a range of colors, from the theme or not | [C6](color.md#c6-levels-read-as-low-medium-and-high-at-a-glance) |
+| ☐ | Every state and level on a readout is also shown by a word, a number, a shape or a place | [X7](accessibility.md#x7-on-a-readout-color-is-never-the-only-sign) |
 
 ### Motion, if anything moves
 

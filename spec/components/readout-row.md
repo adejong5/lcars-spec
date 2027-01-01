@@ -19,7 +19,7 @@ Shows one named value on a line. Rows stack into a panel of instruments.
 **Avoid**
 
 - Values that start at a different place on each row.
-- A level shown only by color. The number carries it too ([C7](../color.md#c7-on-a-readout-color-is-never-the-only-sign)).
+- A level shown only by color. The number carries it too ([X7](../accessibility.md#x7-on-a-readout-color-is-never-the-only-sign)).
 
 **Shown in:** [`tng-descent-p2`](../../library/stills/tng-descent-p2.md), with the name first and a small block after the
 value. [`ds9-emissary-1`](../../library/stills/ds9-emissary-1.md) and [`ds9-emissary-2`](../../library/stills/ds9-emissary-2.md), with

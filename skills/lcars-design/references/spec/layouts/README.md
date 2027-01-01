@@ -29,11 +29,15 @@ If none fits, start from the standard layout. Any layout can be drawn in either 
 **Y1.** A screen must have a frame with at least one elbow, a banner, and one part that is clearly
 the largest. The tile wall is the exception: its tiles are equal.
 
-- **Why:** the eye needs one place to start.
+The largest part may be a single display, or a group of sliders, charts or pictures. A group counts as
+one part when its members are of one kind, the same size, and set in even rows or columns.
+
+- **Why:** the eye needs one place to start. An even group is seen as one shape before its members are.
 - **From:** [L2](../principles.md#l2-elbows-make-the-frame),
   [L8](../principles.md#l8-many-small-parts-surround-one-large-one) and
-  [T4](../typography.md#t4-a-screen-has-one-large-title), taken together.
-- **Standing:** Adopted.
+  [T4](../typography.md#t4-a-screen-has-one-large-title), taken together. The maintainer for the group.
+- **Standing:** Adopted. What makes a group count as one part is this specification's own.
+- **Shown in:** [`ds9-emissary-2`](https://github.com/adejong5/lcars-spec/blob/main/library/stills/ds9-emissary-2.md), whose five equal bars read as one part.
 
 ### The frame stays
 

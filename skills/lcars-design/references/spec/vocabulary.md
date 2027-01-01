@@ -41,7 +41,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](https://github.com/adej
 | **Gap** | The black space between two neighboring parts | gap | gap | – | ESP32: gap. Web: gap. Rulebook: frame gap. Modern: seam |
 | **Divider** | A thin black line that splits one colored part in two | divider | – | – | CSS: divider |
 | **Content area** | The space inside the frame, where everything that is not frame goes | content | canvas | – | ESP32: content area |
-| **Main display** | The largest single display in the content area | – | main display | – | – |
+| **Main display** | The largest part of the content area: a single display, or an even group of sliders, charts or pictures | – | main display | – | – |
 | **Bezel** | A smaller frame of elbows around a group inside the content area | bezel | frame | a stack of `header-*`, `middle-*` and `footer-*` cards | Rulebook: thin-line frame |
 | **Contained** | Said of a bezel that has a column on both its left and its right. A bezel can also have a column on the left only, on the right only, or on neither side | – | – | contained (`*-contained`), beside `*-left`, `*-right` and `*-open` | – |
 | **Bracket** | A pair of facing elbows that hold content between them, open on the other two sides | bracket frame | bracket frame | – | Rulebook: bracket. R: bracket. CSS: bracket |
@@ -68,7 +68,7 @@ LCARS (Modern). Each is described in [`existing-specs/`](https://github.com/adej
 | **Role** | A job a color does on a screen, such as the frame, text, the accent or an alert | role | role | `lcars-ui-*` and `lcars-card-*` variables | ESP32: color role. Rulebook: meaning |
 | **Theme** | An assignment of palette colors to roles | theme | theme | theme | ESP32, SDK, R: theme |
 | **Look** | The style of one production era, covering proportions and density as well as color | – | look | – | ESP32: series. Web: era |
-| **Level colors** | The colors that grade a value as low, medium or high. They belong to the theme | level colors | – | – | Rulebook: alert colors |
+| **Level colors** | The colors that grade a value as low, medium or high. They belong to the theme, except in a range of colors on a slider or gauge | level colors | – | – | Rulebook: alert colors |
 | **State colors** | The colors that show whether a thing is on, off or unavailable. They belong to the theme | toggle colors | state colors | – | – |
 
 ## Screens
