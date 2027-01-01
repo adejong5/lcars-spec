@@ -1,0 +1,17 @@
+<main id="main">
+<div class="wall">
+<div class="intro"><h1>How LCARS screens are designed</h1><p>{{rules}} rules, {{components}} parts and {{layouts}} layouts, for any toolkit. This screen was made with them. Press a marker to see the rule behind it.</p></div>
+<div class="demo">
+<div class="panel"><div class="screen"><img src="spec/img/example.svg" width="1280" height="800" alt="A finished screen named NIGHT CHECK. It shows doors, air, lights and heating for a house at night. The garage door is open."><div class="spots">{{marks}}</div></div></div>
+<div class="notes">{{spots}}<div class="step" hidden><button type="button" data-step="-1">Previous</button><button type="button" data-step="1" class="solid">Next rule</button></div></div>
+</div>
+</div>
+<section class="made"><h2>How this screen was made</h2><ol>{{steps}}</ol></section>
+<section class="plain"><h2>Read the rules</h2><p class="wide-text">Each rule says what to do, why, and which project or screen it comes from. <a href="rules.html">See all {{rules}} on one page</a>.</p><ul class="chapters">{{chapters}}</ul></section>
+<section class="plain doors"><h2>Build a screen</h2><ul>
+<li><a href="spec/layouts/index.html"><img src="spec/layouts/img/standard.svg" alt="" loading="lazy"><strong>Choose a layout</strong><span>{{layouts}} whole screens, each with the question it answers.</span></a></li>
+<li><a href="spec/components/index.html"><img src="spec/components/img/readout-row.svg" alt="" loading="lazy"><strong>Pick the parts</strong><span>{{components}} components and {{patterns}} patterns, with sizes, states and what to avoid.</span></a></li>
+<li><a href="themes/index.html"><img src="themes/swatches/tng-2369.svg" alt="" loading="lazy"><strong>Take a theme</strong><span>{{themes}} palettes, with values to copy or load as tokens.</span></a></li>
+<li><a href="workbench.html"><img src="spec/img/elbow.svg" alt="" loading="lazy"><strong>Try the sizes</strong><span>Move a size in the workbench, and see which rules pass.</span></a></li>
+</ul><p class="wide-text">When it is done, check it against <a href="spec/conformance.html">Conformance</a>. An AI agent can design and review screens with the <a href="{{repository}}/tree/main/skills/lcars-design">design skill</a>.</p></section>
+</main>
