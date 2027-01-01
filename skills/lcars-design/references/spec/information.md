@@ -44,7 +44,7 @@ beside the title.
 
 If a color marks a system on one screen, such as red-orange for security, it should mark the same
 system on every screen of the set. It must not be the only sign
-([C7](color.md#c7-on-a-readout-color-is-never-the-only-sign)). The colors of alerts and levels are not free for
+([X7](accessibility.md#x7-on-a-readout-color-is-never-the-only-sign)). The colors of alerts and levels are not free for
 this ([P3](principles.md#p3-color-is-assigned-by-role)).
 
 - **Why:** a reader who has learned the color finds the system faster than any arrangement would

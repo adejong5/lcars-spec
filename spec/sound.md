@@ -17,7 +17,7 @@ Each sound must have one meaning, and the set should be small.
 Everything a sound says must also be shown on the screen.
 
 - **Why:** the sound may be off, the room may be loud, and some people do not hear it.
-- **From:** This specification, to match [C7](color.md#c7-on-a-readout-color-is-never-the-only-sign).
+- **From:** This specification, to match [X7](accessibility.md#x7-on-a-readout-color-is-never-the-only-sign).
 - **Standing:** Adopted.
 
 ### U4. These events have sounds

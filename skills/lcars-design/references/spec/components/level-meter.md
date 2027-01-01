@@ -9,7 +9,7 @@ Shows how full or how high one value is, in steps.
 | **Parts** | A column of 10 to 20 short pills, lit from the bottom up, with a name below |
 | **Size** | Narrow and tall. Meters side by side have the same size and the same scale |
 | **Color** | Each lit segment takes the color of its own height on the scale, from low to high ([C6](../color.md#c6-levels-read-as-low-medium-and-high-at-a-glance)). Unlit ones are nearly black |
-| **Text** | A name, and the value as a number ([C7](../color.md#c7-on-a-readout-color-is-never-the-only-sign)) |
+| **Text** | A name, and the value as a number ([X7](../accessibility.md#x7-on-a-readout-color-is-never-the-only-sign)) |
 | **Motion** | Segments light or go out one by one, within a second |
 | **Classic** | Short pills |
 | ***Picard*** | Use the upright [gauge](gauge.md) |
