@@ -1,0 +1,49 @@
+<div class="title"><h1>Workbench</h1><p>Move a size, and the rules answer beside it.</p></div>
+<main id="main">
+<noscript><p class="plain">The workbench needs JavaScript. The limits it uses are in the <a href="tokens/index.html">tokens</a>.</p></noscript>
+<nav class="benches" aria-label="Tools"><a href="#elbow">Elbow</a><a href="#gaps">Gaps</a><a href="#text">Text size</a><a href="#contrast">Contrast</a></nav>
+
+<section class="tool" id="elbow">
+<div class="stage"><svg viewBox="26 30 734 530" role="img" aria-label="An elbow at the sizes you set"><path id="e-arm" fill="#FFCC66"/><path id="e-rest" fill="#CC99CC"/><path id="e-below" fill="#FF9966"/><path id="e-radius" fill="none" stroke="#000" stroke-width="1.5"/><path id="e-marks" fill="none" stroke="#fff" stroke-width="1.5"/><text id="e-tw" y="538" text-anchor="middle"></text><text id="e-th" x="716" text-anchor="end"></text><text id="e-to" fill="#000"></text><text id="e-ti"></text></svg></div>
+<form class="knobs"><h2>Elbow</h2><p>The corner of a frame is set by its bar width and its bar height ({{G1}}).</p>
+<label>Bar width <output></output><input type="range" id="ew" min="60" max="260" step="2" value="174"></label>
+<label>Bar height <output></output><input type="range" id="eh" min="12" max="100" value="30"></label>
+<label>Outer curve, as a share of the bar width <output></output><input type="range" id="eo" min="0.1" max="0.9" step="0.01" value="0.5"></label>
+<label>Inner curve, as a share of the outer curve <output></output><input type="range" id="ei" min="0.1" max="1" step="0.01" value="0.5"></label>
+<fieldset><legend>Start from a source</legend><button type="button" data-elbow="174,30,0.67,0.4">“Farpoint” display</button><button type="button" data-elbow="240,28,0.67,0.38">Duotronic</button><button type="button" data-elbow="150,30,0.5,0.5">CSS framework</button><button type="button" data-elbow="150,90,0.47,0.5">Web</button></fieldset></form>
+<div class="checks" aria-live="polite">
+<article id="c-g9"><p>{{G9}} Bar width to bar height <b></b></p><strong></strong><div class="scale"><i></i><u></u></div><p>Should be from two to nine times. A band that is equally thin all round is an exception ({{G4}}).</p></article>
+<article id="c-g2"><p>{{G2}} Outer curve to bar width <b></b></p><strong></strong><div class="scale"><i></i><u></u></div><p>Should be a third to two thirds. Half is usual. Both curves must be circular.</p></article>
+<article id="c-g3"><p>{{G3}} Inner curve to outer curve <b></b></p><strong></strong><div class="scale"><i></i><u></u></div><p>Should be about half. The rule gives no exact range, so this page accepts 0.38 to 0.62.</p></article></div>
+<div class="sizes"><div><h3>Use these sizes</h3><p>They are ratios, so they hold on any display. Multiply all four by the same number for a larger or smaller frame.</p></div><div><pre id="e-code" tabindex="0"></pre><button type="button" data-copy="e-code">Copy</button></div></div>
+</section>
+
+<section class="tool" id="gaps">
+<div class="stage"><svg viewBox="0 0 734 420" role="img" aria-label="Part of a frame with the gaps you set"><g id="g-draw"></g></svg></div>
+<form class="knobs"><h2>Gaps</h2><p>The narrow gap parts the pieces of one bar or stack. The wide gap parts separate bars and columns.</p>
+<label>Narrow gap <output></output><input type="range" id="gn" min="2" max="20" value="6"></label>
+<label>Wide gap <output></output><input type="range" id="gw" min="2" max="60" value="16"></label></form>
+<div class="checks" aria-live="polite"><article id="c-s1"><p>{{S1}} Wide gap to narrow gap <b></b></p><strong></strong><div class="scale"><i></i><u></u></div><p>Should be two to four times. Any other size on the same screen reads as a mistake.</p></article></div>
+</section>
+
+<section class="tool" id="text">
+<div class="stage"><svg id="t-draw" viewBox="0 0 1280 800" role="img" aria-label="Your display, with text at the sizes worked out"></svg></div>
+<form class="knobs"><h2>Text size</h2><p>The size depends on the display, and on how far away it is read ({{T5}}).</p>
+<div class="pair"><label>Width in pixels<input type="number" id="tw" min="100" max="8000" value="1280" inputmode="numeric"></label><label>Height in pixels<input type="number" id="th" min="100" max="8000" value="800" inputmode="numeric"></label><label>Width in millimeters<input type="number" id="tm" min="20" max="5000" value="217" inputmode="numeric"></label><label>Read from, in meters<input type="number" id="td" min="0.2" max="20" step="0.1" value="0.7" inputmode="decimal"></label></div>
+<p class="hint">Use the pixels your design is drawn in. On a phone or a tablet, a browser's pixels are often fewer than the screen's.</p></form>
+<div class="checks" aria-live="polite">
+<article id="c-least"><p>{{T5}} Smallest capitals</p><strong></strong><p></p></article>
+<article id="c-good"><p>{{T5}} Preferred capitals</p><strong></strong><p></p></article>
+<article id="c-title"><p>{{T4}} Title capitals</p><strong></strong><p></p></article>
+<article id="c-touch"><p>{{B5}} Smallest touch area</p><strong></strong><p>At least 8 mm each way.</p></article></div>
+</section>
+
+<section class="tool" id="contrast">
+<div class="stage"><div id="k-draw"><span class="pill">Black text</span><span class="pill white">White text</span><span class="on-black">Text on black</span></div></div>
+<form class="knobs"><h2>Contrast</h2><p>The text of a control that can be used needs at least 4.5 to 1 ({{C8}}).</p>
+<label>Theme<select id="kt"></select></label><fieldset><legend>Color</legend><div id="k-colors"></div></fieldset></form>
+<div class="checks" aria-live="polite">
+<article id="c-black"><p>{{C8}} Black text on it <b></b></p><strong></strong><p>It is the same for text in this color on black.</p></article>
+<article id="c-white"><p>{{C8}} White text on it <b></b></p><strong></strong><p>Use black or white, whichever is higher.</p></article></div>
+</section>
+</main>

@@ -1,0 +1,21 @@
+{
+  "spots": [
+    {"rule": "X7", "x": 44, "y": 46.3, "part": "Garage door", "note": "The garage is red, and it also says OPEN."},
+    {"rule": "A8", "x": 51, "y": 71.6, "part": "Nursery", "note": "The nursery reading is dimmed, and says how old it is."},
+    {"rule": "A6", "x": 45, "y": 82.8, "part": "Cellar", "note": "The cellar sensor has sent nothing, so it shows dashes and not a zero."},
+    {"rule": "B3", "x": 54.6, "y": 53, "part": "Lights", "note": "Every light sits in one bezel, with its name at the top."},
+    {"rule": "B2", "x": 81.5, "y": 43.4, "part": "Bedroom light", "note": "A light that is on takes the accent. No pill says ON."},
+    {"rule": "T4", "x": 74, "y": 5, "part": "Title", "note": "NIGHT CHECK is 52 pixels tall, 6.5% of the height."},
+    {"rule": "G9", "x": 4.6, "y": 15.5, "part": "Frame", "note": "The frame here is 128 pixels wide and 24 high, which is 5.3 times."},
+    {"rule": "S1", "x": 21, "y": 24, "part": "Gaps", "note": "8 pixels between pieces, and 16 between bars, columns and frames."},
+    {"rule": "X6", "x": 0.5, "y": 38.4, "part": "Current screen", "note": "NIGHT takes the accent. The other three screens do not."}
+  ],
+  "steps": [
+    {"name": "Ask", "at": "1-the-question", "text": "One question the screen answers"},
+    {"name": "Measure", "at": "2-the-console", "text": "The display, and how far away it is read"},
+    {"name": "Arrange", "at": "3-the-layout-and-the-look", "text": "A layout that fits the question"},
+    {"name": "Frame", "at": "4-the-frame", "text": "Elbows, bars and gaps, as ratios"},
+    {"name": "Fill", "at": "6-the-parts", "text": "A part for each reading and control"},
+    {"name": "Check", "at": "8-the-check", "text": "Every must, then every should"}
+  ]
+}

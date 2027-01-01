@@ -75,6 +75,8 @@ approximate. A color without a source cannot be added.
   copy that the [design skill](skills/lcars-design/README.md) uses.
 - Run `python3 tools/tables.py --check`, `python3 tools/skill.py --check` and `python3 tools/reviews.py`.
   All must print nothing.
+- Run `python3 tools/website.py --check`. It fails if a link on the [website](website/README.md) is broken,
+  or if a new page is in no section of it.
 - Use the words in the [vocabulary](spec/vocabulary.md), and American spelling.
 - Draw your own diagrams, as SVG, in the colors of a theme. If one has text, put the typeface in it with
   `python3 skills/lcars-design/scripts/embed_font.py` and the file's name.
