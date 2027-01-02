@@ -26,14 +26,18 @@ Then open `http://localhost:8000`. Run the first command again after each change
 
 ## Colors
 
-Every page uses one palette, set at the top of `site.css`. It is based on the three uniform colors, and each
-has the same job everywhere. The values were chosen for this website and are not measured from the shows.
+The colors are based on the uniforms, and are set at the top of `site.css`. The values were chosen for this
+website and are not measured from the shows. The band at the top of a page, its links and what is selected
+take the color of its part of the site:
 
-| Color | Used for |
+| Part of the site | Color |
 |---|---|
-| Sciences blue, a teal | The band at the top of a page, links, and what is selected |
-| Operations gold | Markers, the main button, and *should* |
-| Command red | *Must*, and a size that fails its rule |
+| Home page | Command red |
+| Rules, and every page made from a file | Sciences teal |
+| Workbench | Engineering red, which is brighter |
+
+Two colors have the same job on every page: operations gold is for markers and *should*, and command red is for
+*must*.
 
 ## How it is published
 
