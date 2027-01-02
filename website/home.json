@@ -1,14 +1,14 @@
 {
   "spots": [
-    {"rule": "X7", "x": 44, "y": 46.3, "part": "Garage door", "note": "The garage is red, and it also says OPEN."},
-    {"rule": "A8", "x": 51, "y": 71.6, "part": "Nursery", "note": "The nursery reading is dimmed, and says how old it is."},
-    {"rule": "A6", "x": 45, "y": 82.8, "part": "Cellar", "note": "The cellar sensor has sent nothing, so it shows dashes and not a zero."},
-    {"rule": "B3", "x": 54.6, "y": 53, "part": "Lights", "note": "Every light sits in one bezel, with its name at the top."},
-    {"rule": "B2", "x": 81.5, "y": 43.4, "part": "Bedroom light", "note": "A light that is on takes the accent. No pill says ON."},
-    {"rule": "T4", "x": 74, "y": 5, "part": "Title", "note": "NIGHT CHECK is 52 pixels tall, 6.5% of the height."},
+    {"rule": "Y1", "x": 52.6, "y": 85, "part": "Star chart", "note": "One part is clearly the largest: the chart of the sky. Everything else is smaller and sits around it."},
+    {"rule": "A8", "x": 44.2, "y": 4.7, "part": "Cloud", "note": "The cloud reading is dimmed, and says how old it is."},
+    {"rule": "A6", "x": 75.1, "y": 45.1, "part": "Visibility", "note": "The sensor has sent nothing, so it shows dashes and not a zero."},
+    {"rule": "C3", "x": 75.1, "y": 89.9, "part": "Moon", "note": "Readings are blue, and the frame is gold, peach and lilac."},
+    {"rule": "B2", "x": 82.8, "y": 13.5, "part": "Show names", "note": "The names are showing, so the control takes the accent. Red light is off, so it is dim. Neither says ON or OFF."},
+    {"rule": "T4", "x": 74.2, "y": 4.8, "part": "Title", "note": "SKY TONIGHT is 52 pixels tall, 6.5% of the height."},
     {"rule": "G9", "x": 4.6, "y": 15.5, "part": "Frame", "note": "The frame here is 128 pixels wide and 24 high, which is 5.3 times."},
-    {"rule": "S1", "x": 21, "y": 24, "part": "Gaps", "note": "8 pixels between pieces, and 16 between bars, columns and frames."},
-    {"rule": "X6", "x": 0.5, "y": 38.4, "part": "Current screen", "note": "NIGHT takes the accent. The other three screens do not."}
+    {"rule": "S1", "x": 21, "y": 24, "part": "Gaps", "note": "8 pixels between pieces, and 16 between bars and columns."},
+    {"rule": "X6", "x": 0.5, "y": 62.3, "part": "Current screen", "note": "SKY takes the accent. The other three screens do not."}
   ],
   "steps": [
     {"name": "Ask", "at": "1-the-question", "text": "One question the screen answers"},

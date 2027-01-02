@@ -24,6 +24,21 @@ Then open `http://localhost:8000`. Run the first command again after each change
 | `site.css`, `site.js` | The look of every page, the search and the filters |
 | `fonts/` | Antonio and Public Sans, each with its license |
 
+## Colors
+
+The colors are based on the uniforms, and are set at the top of `site.css`. The values were chosen for this
+website and are not measured from the shows. The band at the top of a page, its links and what is selected
+take the color of its part of the site:
+
+| Part of the site | Color |
+|---|---|
+| Home page | Command yellow |
+| Rules, and every page made from a file | Sciences teal |
+| Workbench | Engineering red |
+
+Two colors have the same job on every page: command yellow is for markers and *should*, and engineering red is
+for *must*.
+
 ## How it is published
 
 `.github/workflows/website.yml` checks the website on every pull request, and publishes it when a change
