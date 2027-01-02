@@ -1,6 +1,13 @@
 <main id="main">
+<section class="about">
+<nav aria-label="What is here"><a href="rules.html"><b>{{rules}}</b>Rules</a><a href="spec/components/index.html"><b>{{components}}</b>Parts</a><a href="spec/layouts/index.html"><b>{{layouts}}</b>Layouts</a><a href="themes/index.html"><b>{{themes}}</b>Themes</a></nav>
+<div><h1>LCARS design rules, and an AI skill that applies them</h1>
+<p>LCARS is the design of the computer screens in <em>Star Trek</em>. lcars-spec is {{rules}} rules for it: what each part is, how it is measured, and where the rule comes from. The skill teaches them to an AI agent, which can then design a screen for you or check one you have made.</p>
+<p class="go"><a href="rules.html">Read the rules</a><a href="{{repository}}/tree/main/skills/lcars-design#readme">Get the AI skill</a></p>
+<p class="fine">An unofficial fan project, free to use under the MIT license. It is still a draft.</p></div>
+</section>
 <div class="wall">
-<div class="intro"><h1>How LCARS screens are designed</h1><p>{{rules}} rules, {{components}} parts and {{layouts}} layouts, for any toolkit. This screen was made with them. Press a marker to see the rule behind it.</p></div>
+<div class="intro"><h2>How LCARS screens are designed</h2><p>This screen was made with the rules. Press a marker to see the one behind it.</p></div>
 <div class="demo">
 <div class="panel"><div class="screen"><img src="spec/img/example.svg" width="1280" height="800" alt="A finished screen named SKY TONIGHT. A round chart of the stars overhead has a reticle on the space station, with readings at its right and a sidebar at its left."><div class="spots">{{marks}}</div></div></div>
 <div class="notes">{{spots}}<div class="step" hidden><button type="button" data-step="-1">Previous</button><button type="button" data-step="1" class="solid">Next rule</button></div></div>
