@@ -34,7 +34,7 @@ largest part ([Y1](layouts/README.md#regions)). It is 500 pixels across, the ful
 area, and nothing else on the screen is half as tall. The eye starts there.
 
 The chart is round, so its height sets its size. The width that is left goes to the side readings, which
-take 29% of the screen, more than the layout suggests. The look is classic, and the theme is
+take 22% of the screen, a little more than the layout suggests. The look is classic, and the theme is
 [TNG 2369](../themes/tng-2369.md).
 
 | Role | Color | Used for |
@@ -85,7 +85,7 @@ Each thing is a readout or a control
 | The sky | No | [Map](components/map.md), with rings at a third and two thirds of the way up | The main display |
 | The space station | No | The map's reticle where its next pass is highest, its path, and a line to its readings | On the map |
 | Cloud, wind and temperature | No | [Number table](components/number-table.md) | Beside the title |
-| Air, station and moon | No | [Readout rows](components/readout-row.md), with the unit in the last cap, and each group under a [text bar](components/text-bar.md) | At the right |
+| Air, station and moon | No | [Readout rows](components/readout-row.md), with the unit in the last cap and room for three digits, and each group under a [text bar](components/text-bar.md) | At the right |
 | Red light, names on the chart | Yes | [Toggles](components/toggle.md) | Under the title, as quick controls |
 | The other screens | Yes | Named blocks | In the [sidebar](components/sidebar.md) |
 
@@ -111,7 +111,7 @@ color. The names on the chart are on, so that toggle takes the accent
 
 The screen has 46 blocks, pills and bars, a little under the 50 to 90 of
 [K3](looks.md#k3-a-screen-is-dense-in-either-look), and the chart adds 61 stars. Its largest empty area,
-between the sidebar and the chart, is about 6% of the screen.
+between the sidebar and the chart, is about 7% of the screen.
 
 A drawing can only show that it passes the *Look* level of [Conformance](conformance.md). A working
 version would also have to pass the *Console* checks, such as showing a press at once and

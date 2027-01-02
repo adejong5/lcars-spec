@@ -1,9 +1,9 @@
 {
   "spots": [
-    {"rule": "Y1", "x": 50.3, "y": 85, "part": "Star chart", "note": "One part is clearly the largest: the chart of the sky. Everything else is smaller and sits around it."},
+    {"rule": "Y1", "x": 52.6, "y": 85, "part": "Star chart", "note": "One part is clearly the largest: the chart of the sky. Everything else is smaller and sits around it."},
     {"rule": "A8", "x": 44.2, "y": 4.7, "part": "Cloud", "note": "The cloud reading is dimmed, and says how old it is."},
-    {"rule": "A6", "x": 84.5, "y": 45.1, "part": "Visibility", "note": "The sensor has sent nothing, so it shows dashes and not a zero."},
-    {"rule": "C3", "x": 84.5, "y": 89.9, "part": "Moon", "note": "Readings are blue, and the frame is gold, peach and lilac."},
+    {"rule": "A6", "x": 75.1, "y": 45.1, "part": "Visibility", "note": "The sensor has sent nothing, so it shows dashes and not a zero."},
+    {"rule": "C3", "x": 75.1, "y": 89.9, "part": "Moon", "note": "Readings are blue, and the frame is gold, peach and lilac."},
     {"rule": "B2", "x": 82.8, "y": 13.5, "part": "Show names", "note": "The names are showing, so the control takes the accent. Red light is off, so it is dim. Neither says ON or OFF."},
     {"rule": "T4", "x": 74.2, "y": 4.8, "part": "Title", "note": "SKY TONIGHT is 52 pixels tall, 6.5% of the height."},
     {"rule": "G9", "x": 4.6, "y": 15.5, "part": "Frame", "note": "The frame here is 128 pixels wide and 24 high, which is 5.3 times."},
