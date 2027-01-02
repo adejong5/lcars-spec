@@ -3,8 +3,24 @@
 A skill for AI agents that designs and reviews LCARS screens, following this specification. It works
 for any toolkit: it gives a design sheet and a drawing, and leaves the code to whoever builds the screen.
 
-It is in the [Agent Skills](https://agentskills.io) format. To use it, copy this whole folder to where
-your agent looks for skills. For Claude Code that is `~/.claude/skills/`, or `.claude/skills/` in a project.
+It is in the [Agent Skills](https://agentskills.io) format.
+
+## Install
+
+In Claude Code, add this repository as a plugin marketplace and install the plugin:
+
+```
+/plugin marketplace add adejong5/lcars-spec
+/plugin install lcars-design@lcars-spec
+```
+
+The skill is then `lcars-design:lcars-design`. The plugin has no version number of its own, so each
+commit here is a new version. Claude Code does not update it by itself unless you turn that on for this
+marketplace under `/plugin`, Marketplaces. To update by hand, run `claude plugin marketplace update lcars-spec`, then
+`claude plugin update lcars-design@lcars-spec`.
+
+For another agent, copy this whole folder to where it looks for skills. Claude Code also reads a copy in
+`~/.claude/skills/`, or `.claude/skills/` in a project.
 
 ## What to ask it
 

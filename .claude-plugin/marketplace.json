@@ -1,0 +1,24 @@
+{
+  "name": "lcars-spec",
+  "description": "The LCARS specification for Claude: a skill that designs and reviews LCARS screens with it.",
+  "owner": {
+    "name": "Andrew DeJong",
+    "url": "https://github.com/adejong5"
+  },
+  "plugins": [
+    {
+      "name": "lcars-design",
+      "displayName": "LCARS screen design",
+      "description": "Designs and reviews Star Trek LCARS screens for any toolkit, following lcars-spec: a design sheet and a drawing, and for a review a match percentage and a readme badge.",
+      "source": "./skills/lcars-design",
+      "skills": ["./"],
+      "author": {
+        "name": "Andrew DeJong"
+      },
+      "homepage": "https://github.com/adejong5/lcars-spec/tree/main/skills/lcars-design",
+      "repository": "https://github.com/adejong5/lcars-spec",
+      "license": "MIT",
+      "keywords": ["lcars", "star-trek", "design", "dashboard"]
+    }
+  ]
+}
