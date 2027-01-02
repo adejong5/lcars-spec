@@ -114,10 +114,20 @@ dl.facts dt{display:inline;font-weight:700;color:var(--ink)}dl.facts dt::after{c
 .index strong{display:block}.index i{display:flex;gap:6px;align-items:flex-start}.index .word{margin:0}
 @media(max-width:600px){.index a{grid-template-columns:58px minmax(0,1fr)}.index i{grid-column:2}}
 
-/* Home */
-.wall{background:var(--band);color:var(--on-band);padding:clamp(28px,4vw,56px) var(--side) var(--apart)}
+/* Home. The first section is an elbow: its side holds links, and its bar runs on into the next section. */
+.about{background:var(--band);display:grid;grid-template-columns:clamp(92px,17vw,220px) minmax(0,1fr)}
+.about nav{background:#111;display:flex;flex-direction:column;gap:8px}
+.about nav a{flex:1;min-height:76px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;padding:10px 14px;background:#0b6e73;color:#fff;text-decoration:none;font-weight:600;line-height:1.2}
+.about nav a:nth-child(2){background:var(--engineering)}.about nav a:last-child{background:var(--band);color:#111}
+.about nav::after{content:"";flex:.5;margin-top:-8px;background:var(--band)}.about nav a:hover{text-decoration:underline}
+.about nav b{font:500 clamp(30px,3.4vw,46px)/1 var(--display)}.about nav a:focus-visible{outline-color:currentColor;outline-offset:-5px}
+.about>div{background:#111;color:#fff;border-bottom-left-radius:clamp(36px,5vw,64px);padding:clamp(32px,6vw,84px) var(--side) clamp(48px,6vw,84px) clamp(20px,5vw,64px);display:grid;gap:26px;align-content:center}.about>div :focus-visible{outline-color:#fff}
+.about h1{margin:0;max-width:13em;font:500 clamp(42px,7.4vw,98px)/1.08 var(--display)}.about p{margin:0;max-width:60ch;font-size:clamp(18px,1.6vw,21px);line-height:1.5}
+.about .go{display:flex;flex-wrap:wrap;gap:12px}.about .go a{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:2px solid #fff;color:#fff;text-decoration:none;font-weight:600}
+.about .go a:first-child{background:var(--band);border-color:var(--band);color:#111}.about .go a:hover{background:#fff;border-color:#fff;color:#111}.about .fine{font-size:16px;color:#c3cbce}
+.wall{background:var(--band);color:var(--on-band);padding:clamp(48px,6vw,84px) var(--side) var(--apart)}
 .intro{display:flex;flex-wrap:wrap;gap:12px 48px;align-items:flex-end;justify-content:space-between;margin-bottom:clamp(32px,4vw,56px)}
-.intro h1{margin:0;font:500 clamp(40px,5.6vw,72px)/1.1 var(--display)}.intro p{margin:0;max-width:520px;font-size:18px;line-height:1.5}
+.intro h2{margin:0;font:500 clamp(36px,4.6vw,58px)/1.1 var(--display)}.intro p{margin:0;max-width:520px;font-size:18px;line-height:1.5}
 .demo{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:40px}
 .panel{background:#0d0c0b;border-radius:22px;padding:clamp(10px,1.9vw,26px);box-shadow:0 0 0 7px #59666b,0 0 0 9px #39444a;align-self:start}
 .screen{position:relative}.screen img{display:block;width:100%;height:auto}
