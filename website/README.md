@@ -24,6 +24,17 @@ Then open `http://localhost:8000`. Run the first command again after each change
 | `site.css`, `site.js` | The look of every page, the search and the filters |
 | `fonts/` | Antonio and Public Sans, each with its license |
 
+## Colors
+
+Every page uses one palette, set at the top of `site.css`. It is based on the three uniform colors, and each
+has the same job everywhere. The values were chosen for this website and are not measured from the shows.
+
+| Color | Used for |
+|---|---|
+| Sciences blue | The band at the top of a page, links, and what is selected |
+| Operations gold | Markers, the main button, and *should* |
+| Command red | *Must*, and a size that fails its rule |
+
 ## How it is published
 
 `.github/workflows/website.yml` checks the website on every pull request, and publishes it when a change
