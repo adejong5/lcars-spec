@@ -142,8 +142,8 @@
 <text x="471.57" y="673.425" font-size="23.3" fill="#9999FF" text-anchor="end">SIRIUS</text>
 <text x="556.352" y="471.685" font-size="23.3" fill="#9999FF" text-anchor="end">CAPELLA</text>
 <path d="M1010 240H1004A18 18 0 0 0 1004 276H1010Z" fill="#FFCC66"/>
-<rect x="1018" y="240" width="136" height="36" fill="#CC99CC"/>
-<text x="1236" y="276" font-size="41.9" fill="#FF9900" text-anchor="end">AIR</text>
+<text x="1018" y="276" font-size="41.9" fill="#FF9900" text-anchor="start">AIR</text>
+<rect x="1074" y="240" width="162" height="36" fill="#CC99CC"/>
 <path d="M1244 240H1250A18 18 0 0 1 1250 276H1244Z" fill="#FFCC66"/>
 <path d="M1010 290H1007A21 21 0 0 0 1007 332H1010Z" fill="#CC99CC"/>
 <rect x="1018" y="290" width="120" height="42" fill="#CC99CC"/>
@@ -158,8 +158,8 @@
 <path d="M1208 340H1247A21 21 0 0 1 1247 382H1208Z" fill="#CC99CC"/>
 <text x="1235" y="371" font-size="23.3" fill="#000" text-anchor="middle">km</text>
 <path d="M1010 411H1004A18 18 0 0 0 1004 447H1010Z" fill="#FFCC66"/>
-<rect x="1018" y="411" width="136" height="36" fill="#CC99CC"/>
-<text x="1236" y="447" font-size="41.9" fill="#FF9900" text-anchor="end">ISS</text>
+<text x="1018" y="447" font-size="41.9" fill="#FF9900" text-anchor="start">ISS</text>
+<rect x="1070" y="411" width="166" height="36" fill="#CC99CC"/>
 <path d="M1244 411H1250A18 18 0 0 1 1250 447H1244Z" fill="#FFCC66"/>
 <path d="M1010 461H1007A21 21 0 0 0 1007 503H1010Z" fill="#CC99CC"/>
 <rect x="1018" y="461" width="120" height="42" fill="#CC99CC"/>
@@ -180,8 +180,8 @@
 <path d="M1208 561H1247A21 21 0 0 1 1247 603H1208Z" fill="#CC99CC"/>
 <text x="1235" y="592" font-size="23.3" fill="#000" text-anchor="middle">min</text>
 <path d="M1010 648H1004A18 18 0 0 0 1004 684H1010Z" fill="#FFCC66"/>
-<rect x="1018" y="648" width="116" height="36" fill="#CC99CC"/>
-<text x="1236" y="684" font-size="41.9" fill="#FF9900" text-anchor="end">MOON</text>
+<text x="1018" y="684" font-size="41.9" fill="#FF9900" text-anchor="start">MOON</text>
+<rect x="1112" y="648" width="124" height="36" fill="#CC99CC"/>
 <path d="M1244 648H1250A18 18 0 0 1 1250 684H1244Z" fill="#FFCC66"/>
 <path d="M1010 698H1007A21 21 0 0 0 1007 740H1010Z" fill="#CC99CC"/>
 <rect x="1018" y="698" width="120" height="42" fill="#CC99CC"/>
