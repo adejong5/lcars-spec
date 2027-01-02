@@ -32,12 +32,12 @@ take the color of its part of the site:
 
 | Part of the site | Color |
 |---|---|
-| Home page | Command red |
+| Home page | Command yellow |
 | Rules, and every page made from a file | Sciences teal |
-| Workbench | Engineering red, which is brighter |
+| Workbench | Engineering red |
 
-Two colors have the same job on every page: operations gold is for markers and *should*, and command red is for
-*must*.
+Two colors have the same job on every page: command yellow is for markers and *should*, and engineering red is
+for *must*.
 
 ## How it is published
 
