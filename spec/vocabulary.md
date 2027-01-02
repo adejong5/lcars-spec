@@ -7,18 +7,14 @@ This specification uses American English spellings.
 
 ## How terms were chosen
 
-1. A term that Duotronic LCARS and LCARdS both use is the term.
-2. Where those two differ, one of them is chosen, and the choice is listed under
-   [Where Duotronic LCARS and LCARdS differ](#where-duotronic-lcars-and-lcards-differ).
-3. Where neither has a term, the most common one among the other sources is used.
-
 A term names a thing on the screen, not a class, a card or a function. Names that belong
 to one implementation, such as a project's own navigation blocks, stay in that project.
 
 In the tables, a dash means no term for that thing was found in the source. The other
-sources are LCARS-ESP32 (ESP32), LCARS Web Design (Web), the LCARS rulebook and app guide
-(Rulebook), LCARS SDK (SDK), lcars for R (R), the LCARS CSS framework (CSS) and Modern
-LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/README.md).
+sources are Duotronic LCARS, LCARdS, HA-LCARS, LCARS-ESP32 (ESP32), LCARS Web Design (Web),
+the LCARS rulebook and app guide (Rulebook), LCARS SDK (SDK), lcars for R (R), the LCARS CSS
+framework (CSS) and Modern LCARS (Modern). Each is described in
+[`existing-specs/`](../existing-specs/README.md).
 
 ## The frame
 
@@ -91,21 +87,6 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | **Strobe** | Repeated dimming to a reduced opacity, usually 0%, at around 5–10 Hz. Used on small parts only, never on a whole screen or a large red area | strobe | strobe | – | – |
 | **Pulse** | Repeated increase in brightness, optionally with a very small increase in size, at around 0.4–1 Hz | pulse | pulse | – | – |
 
-## Where Duotronic LCARS and LCARdS differ
-
-| Thing | Term chosen | From | The other term | Why |
-|---|---|---|---|---|
-| A bar split into colored pieces | Segmented bar | LCARdS | bar row | Both projects already call the pieces segments |
-| The rounded end of a bar | Cap | LCARdS | end cap | Shorter, and "endcap" names a different, slanted part in LCARS SDK |
-| One full view | Screen | LCARdS | page | A page is a web idea, and this spec is not tied to the web |
-| A frame around a group | Bezel | Duotronic LCARS | frame | Keeps "frame" for the screen's own frame |
-| Columns of changing numbers | Data cascade | Duotronic LCARS | number cascade | LCARS-ESP32 uses the same term |
-| A bar with a section's title | Text bar | Duotronic LCARS | header bar with a title | One term in place of a description |
-| The screen's title | Banner | Duotronic LCARS | header text | One term in place of a description |
-| A whole-screen arrangement | Layout | Duotronic LCARS | screen archetype | The plainer word, also used by two other sources |
-| A reusable part | Component | Duotronic LCARS | card | A card is a Home Assistant idea |
-| The space inside the frame | Content area | Duotronic LCARS | canvas | LCARS-ESP32 uses the same term |
-
 ## Words this spec does not use
 
 | Word | Use instead | Why |
@@ -118,12 +99,3 @@ LCARS (Modern). Each is described in [`existing-specs/`](../existing-specs/READM
 | panel | console for the device, section for a group | Sources use it for both |
 | radius | outer curve, inner curve | Says which corner |
 | header, footer | upper bar, lower bar | Says where it is without implying a web page |
-
-## Settled questions
-
-| Question | Answer | Why |
-|---|---|---|
-| Are a sweep and an elbow the same thing? | No. A sweep is the whole band, and an elbow is one turn in it | LCARdS's display sweep runs along the top, down the side and back along the bottom, so one sweep can hold two elbows |
-| Do name and label match LCARdS's fields? | Name does. LCARdS splits the secondary text into two fields, `state` and `label`, and both are labels here | LCARdS's `label` holds a code by default, and a code is already one of the things a label can carry |
-| Does one term cover level colors and state colors? | No. Each has its own term | Level colors grade a value as low, medium or high. State colors show on, off or unavailable |
-| Upper and lower, or top and bottom? | Upper and lower, for a frame's bars and elbows | Duotronic LCARS uses them. Its two elbows can sit one above the other near the top of a screen, where "bottom" would mislead |
