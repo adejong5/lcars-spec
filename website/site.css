@@ -1,13 +1,13 @@
 @font-face{font-family:Antonio;src:url(fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}
 @font-face{font-family:"Public Sans";src:url(fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
 /* One palette for every page: the three uniform colors, with black and white.
-   Sciences blue is the page's band, its links and what is selected. Operations gold is a marker or a
+   Sciences blue, a teal, is the page's band, its links and what is selected. Operations gold is a marker or a
    "should". Command red is a "must" or a failed check. */
 :root{color-scheme:light dark;
---sciences:#14566e;--operations:#e0a93b;--command:#a31f34;--black:#111;--on-dark:#fff;
---ground:#fff;--ink:#111;--soft:#454b4e;--line:#d3d9db;--rule:#111;--link:#14607a;--panel:#eaeff1;--miss:#f6dade;
+--sciences:#0b6e73;--operations:#e0a93b;--command:#a31f34;--black:#111;--on-dark:#fff;
+--ground:#fff;--ink:#111;--soft:#454b4e;--line:#d3d9db;--rule:#111;--link:#0b6e73;--panel:#eaeff1;--miss:#f6dade;
 --side:clamp(16px,4vw,56px);--apart:clamp(72px,10vw,136px);--display:Antonio,"Arial Narrow",sans-serif}
-@media(prefers-color-scheme:dark){:root{--sciences:#114a5f;--ground:#111415;--ink:#eef2f3;--soft:#b4bec2;--line:#384145;--rule:#829096;--link:#85cbe3;
+@media(prefers-color-scheme:dark){:root{--sciences:#095a5e;--ground:#111415;--ink:#eef2f3;--soft:#b4bec2;--line:#384145;--rule:#829096;--link:#7fd3d3;
 --panel:#1d2426;--black:#070808;--miss:#54141f}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
@@ -129,7 +129,7 @@ dl.facts dt{display:inline;font-weight:700;color:var(--ink)}dl.facts dt::after{c
 .made{background:var(--black);color:var(--on-dark);padding:var(--apart) var(--side)}.made h2,.plain h2{margin:0 0 28px;font:500 36px/1.2 var(--display)}
 .made ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 6px}
 .made li{margin:0}.made a{display:block;color:inherit;text-decoration:none;line-height:1.45;padding-right:14px}.made a::before{content:"";display:block;height:14px;margin:0 -14px 12px 0;background:var(--command)}
-.made li:nth-child(3n+2) a::before{background:var(--operations)}.made li:nth-child(3n) a::before{background:#3f93b0}.made li:first-child a::before{border-radius:7px 0 0 7px}.made li:last-child a::before{border-radius:0 7px 7px 0}
+.made li:nth-child(3n+2) a::before{background:var(--operations)}.made li:nth-child(3n) a::before{background:#2a9a9f}.made li:first-child a::before{border-radius:7px 0 0 7px}.made li:last-child a::before{border-radius:0 7px 7px 0}
 .made strong{display:block;font:400 26px/1.3 var(--display)}.made a:hover strong{text-decoration:underline}
 @media(max-width:860px){.made ol{grid-template-columns:repeat(2,minmax(0,1fr))}.made ol a::before{border-radius:0!important}}
 .plain{padding:var(--apart) var(--side) 0}.plain:last-child{padding-bottom:var(--apart)}.wide-text{max-width:70ch;margin:0 0 32px;font-size:18px}

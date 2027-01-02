@@ -31,7 +31,7 @@ has the same job everywhere. The values were chosen for this website and are not
 
 | Color | Used for |
 |---|---|
-| Sciences blue | The band at the top of a page, links, and what is selected |
+| Sciences blue, a teal | The band at the top of a page, links, and what is selected |
 | Operations gold | Markers, the main button, and *should* |
 | Command red | *Must*, and a size that fails its rule |
 
