@@ -308,8 +308,7 @@ def shell(path, title, body, description="", current="", kind=""):
 <nav aria-label="Site"><ul>{menu}</ul></nav>
 <form action="{up}rules.html" role="search"><label for="find">Find</label><input id="find" name="q" type="search" placeholder="Rule, part or id"></form></header>
 {body}
-<footer class="foot"><div><p>An unofficial specification, and a draft. It changes as rules are tested.</p>
-<p><a href="{up}existing-specs/index.html">Sources</a> <a href="{up}badge/index.html">Badge</a> <a href="{REPOSITORY}">Repository</a> <a href="{REPOSITORY}/issues/new">Send a correction</a> <a href="{REPOSITORY}#attributions">Attributions</a> <a href="{REPOSITORY}#license">License</a></p></div>
+<footer class="foot"><div><p><a href="{up}existing-specs/index.html">Sources</a> <a href="{up}badge/index.html">Badge</a> <a href="{REPOSITORY}">Repository</a> <a href="{REPOSITORY}/issues/new">Send a correction</a> <a href="{REPOSITORY}#attributions">Attributions</a> <a href="{REPOSITORY}#license">License</a></p></div>
 <div class="small">{disclaimer}</div></footer>
 </body>
 </html>
